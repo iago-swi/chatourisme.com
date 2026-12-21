@@ -1,5 +1,9 @@
 # Journal des versions
 
+## 1.4.0, 21 décembre 2026
+
+- Dans les carnets de voyage, un petit drapeau indique le pays de chaque récit : la Turquie pour Istanbul, le Monténégro pour Kotor. Celui de la Grèce est prêt pour les prochains récits.
+
 ## 1.3.0, 21 décembre 2026
 
 - En haut de page, le bateau ne fait plus un petit aller-retour : il traverse toute l'image de gauche à droite, passe derrière le chat, puis revient par la gauche. En bas de page, il rentre dans l'autre sens.
