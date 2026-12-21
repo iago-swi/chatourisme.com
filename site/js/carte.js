@@ -3,29 +3,29 @@ const LANGUE = document.documentElement.lang.slice(0, 2);
 const TEXTES = {
   fr: {
     categories: { chats: "Chats", manger: "Manger et boire", vue: "Vues et jolis coins", visiter: "À visiter" },
-    aVerifier: "Pas encore visité, à vérifier sur place.",
-    nonVisite: "pas encore visité",
+    aVerifier: "Pas visité.",
+    nonVisite: "pas visité",
     googleMaps: "Ouvrir dans Google Maps",
     credit: "© contributeurs"
   },
   en: {
     categories: { chats: "Cats", manger: "Food and drink", vue: "Views and pretty spots", visiter: "Sights" },
-    aVerifier: "Not visited yet, still to be checked.",
-    nonVisite: "not visited yet",
+    aVerifier: "Not visited.",
+    nonVisite: "not visited",
     googleMaps: "Open in Google Maps",
     credit: "© contributors to"
   },
   de: {
     categories: { chats: "Katzen", manger: "Essen und Trinken", vue: "Schöne Ecken", visiter: "Sehenswertes" },
-    aVerifier: "Noch nicht besucht, muss noch überprüft werden.",
-    nonVisite: "noch nicht besucht",
+    aVerifier: "Nicht besucht.",
+    nonVisite: "nicht besucht",
     googleMaps: "In Google Maps öffnen",
     credit: "© Mitwirkende von"
   },
   it: {
     categories: { chats: "Gatti", manger: "Mangiare e bere", vue: "Panorami e begli angoli", visiter: "Da visitare" },
-    aVerifier: "Non ancora visitato, da verificare sul posto.",
-    nonVisite: "non ancora visitato",
+    aVerifier: "Non visitato.",
+    nonVisite: "non visitato",
     googleMaps: "Apri in Google Maps",
     credit: "© contributori di"
   }
