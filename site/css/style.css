@@ -1,4 +1,4 @@
-/* Chatourisme 1.1 : l'affiche de voyage */
+/* Chatourisme 1.1.1 : l'affiche de voyage */
 :root {
   --encre: #1D2740;        /* mur du quai, texte */
   --doux: #58627A;         /* texte secondaire */
@@ -8,7 +8,7 @@
   --eau: #4F7F88;
   --brume: #EDF2F2;
   --trait: #D8DEE2;
-  --roux: #B85F1F;
+  --roux: #B35C1E;         /* 4,7:1 sur blanc */
   --roux-clair: #F0A15C;
   --blanc: #FFFFFF;
 

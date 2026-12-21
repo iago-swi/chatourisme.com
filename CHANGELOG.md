@@ -1,5 +1,9 @@
 # Journal des versions
 
+## 1.1.1, 21 décembre 2026
+
+- L'orange des dates, des heures et des liens est un peu plus foncé, pour rester lisible par tous sur fond blanc (contraste de 4,7 au lieu de 4,47).
+
 ## 1.1.0, 21 décembre 2026
 
 - Le site existe aussi en italien, sous le nom Turismiao : accueil, carte, récits et les 64 lieux.
