@@ -1,5 +1,11 @@
 # Journal des versions
 
+## 1.3.0, 21 décembre 2026
+
+- En haut de page, le bateau ne fait plus un petit aller-retour : il traverse toute l'image de gauche à droite, passe derrière le chat, puis revient par la gauche. En bas de page, il rentre dans l'autre sens.
+- Sur téléphone aussi, le bateau traverse l'en-tête, avec un bouton pour le mettre en pause.
+- La boucle animée de l'en-tête est neuve (la queue du chat, l'eau, deux mouettes) et ne pèse pas plus que l'ancienne.
+
 ## 1.2.0, 21 décembre 2026
 
 Le premier séjour à Istanbul, en avril 2024, entre dans le site.

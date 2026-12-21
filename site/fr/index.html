@@ -29,11 +29,14 @@
 <body>
 
 <header class="hero">
-  <picture class="affiche">
-    <source media="(max-width: 52rem)" srcset="../images/affiche/jour-mobile.webp" width="1080" height="1920">
-    <img src="../images/affiche/jour-2400.webp" srcset="../images/affiche/jour-1400.webp 1400w, ../images/affiche/jour-2400.webp 2400w" sizes="100vw" width="2400" height="1350" alt="Affiche illustrée : un chat roux, de dos sur un quai, regarde le soleil se coucher sur le Bosphore" fetchpriority="high">
-  </picture>
-  <video class="film" data-src="../images/affiche/jour" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
+  <div class="scene">
+    <picture>
+      <source media="(max-width: 52rem)" srcset="../images/affiche/jour-mobile.webp" width="1080" height="1920">
+      <img src="../images/affiche/jour-2400.webp" srcset="../images/affiche/jour-1400.webp 1400w, ../images/affiche/jour-2400.webp 2400w" sizes="100vw" width="2400" height="1350" alt="Affiche illustrée : un chat roux, de dos sur un quai, regarde le soleil se coucher sur le Bosphore" fetchpriority="high">
+    </picture>
+    <video class="film" data-src="../images/affiche/jour" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
+    <div class="traversee"><div class="bateau"><img src="../images/affiche/bateau-jour.webp" width="991" height="388" alt=""></div></div>
+  </div>
   <div class="entete"><a class="marque" href="./">Chatourisme</a><nav class="menu" aria-label="Menu principal"><a href="./#carnets">Carnets</a><a href="./carte.html">Carte</a><a href="./a-propos.html">À propos</a></nav><nav class="langues" aria-label="Langues"><a href="../en/" lang="en" hreflang="en">English</a> <a href="../de/" lang="de" hreflang="de">Deutsch</a> <a href="../it/" lang="it" hreflang="it">Italiano</a></nav></div>
   <div class="hero-texte">
     <h1>Chatourisme</h1>
