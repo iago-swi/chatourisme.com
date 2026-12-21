@@ -1,4 +1,4 @@
-/* Chatourisme 1.1.1 : l'affiche de voyage */
+/* Chatourisme 1.2 : l'affiche de voyage */
 :root {
   --encre: #1D2740;        /* mur du quai, texte */
   --doux: #58627A;         /* texte secondaire */
@@ -155,10 +155,14 @@ img { display: block; max-width: 100%; height: auto; }
 .etape h2 { font-size: clamp(1.45rem, 2vw, 1.85rem); line-height: 1.2; }
 .etape time { display: block; margin-bottom: 0.15rem; font: 500 1.0625rem/1.4 var(--texte); color: var(--roux); }
 .etape p { margin-top: 0.8rem; }
+.etape-texte a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 0.25em; }
+.etape-texte a:hover { color: var(--roux); }
 /* Même hauteur pour toutes les photos d'une rangée, sans les recadrer : largeur proportionnelle au format */
 .photos { display: flex; gap: 0.75rem; align-items: flex-start; }
 .photos figure { flex: var(--r, 0.75) 1 0; min-width: 0; }
 .photos.seule figure { max-width: 30rem; }
+/* Plusieurs rangées de photos pour une même étape */
+.pile { display: grid; gap: 0.75rem; min-width: 0; }
 .photos.quatre { flex-wrap: wrap; }
 .photos.quatre figure { flex-basis: 40%; }
 .photos img { width: 100%; background: var(--brume); }
@@ -273,6 +277,7 @@ img { display: block; max-width: 100%; height: auto; }
   .planche { margin-inline: calc(-1 * var(--marge)); padding-inline: var(--marge); overflow-x: auto; scroll-snap-type: x proximity; scroll-padding-inline: var(--marge); scrollbar-width: none; }
   .planche img { flex: none; width: auto; height: 12.5rem; scroll-snap-align: start; }
   .etape-texte { position: static; }
+  .pile { gap: 1.25rem; }
   .photos:not(.quatre) { flex-direction: column; gap: 1.25rem; }
   .photos:not(.quatre) figure { flex: none; width: 100%; max-width: none; }
   .visionneuse img { padding: 4rem 0.5rem 0.5rem; }

@@ -9,3 +9,4 @@ archive/*.zip
 # Fichiers de travail des tests
 .playwright-mcp/
 .shot.js
+.impeccable/
