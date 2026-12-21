@@ -1,4 +1,4 @@
-/* Chatourisme 1.2 : l'affiche de voyage */
+/* Chatourisme 1.3 : l'affiche de voyage */
 :root {
   --encre: #1D2740;        /* mur du quai, texte */
   --doux: #58627A;         /* texte secondaire */
@@ -47,8 +47,26 @@ img { display: block; max-width: 100%; height: auto; }
 .langues { margin-left: auto; }
 
 /* ── L'affiche ─────────────────────────────────────────────── */
-.hero { position: relative; display: flex; flex-direction: column; --h: max(36rem, min(100svh, 72rem)); height: var(--h); overflow: hidden; background: #BE9797; }
-.affiche, .affiche img, .hero .film { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 60% 100%; }
+.hero { position: relative; display: flex; flex-direction: column; --h: max(36rem, min(100svh, 72rem)); height: var(--h); overflow: hidden; background: #BE9797; container-type: size; }
+/* La scène : l'image, le film qui la recouvre et le bateau qui la traverse partagent les mêmes coordonnées.
+   Sans unités de conteneur, on ne garde que l'image, recadrée. */
+.scene, .scene > img, .scene > picture > img, .scene .film { position: absolute; inset: 0; width: 100%; height: 100%; }
+.scene > img, .scene > picture > img, .scene .film { object-fit: cover; object-position: 60% 100%; }
+.traversee { display: none; }
+@supports (width: 1cqw) {
+  /* La scène garde son format et couvre son cadre, comme le ferait « object-fit: cover » */
+  .scene { --l: max(100cqw, 100cqh * var(--format, 16 / 9)); inset: auto auto var(--bas, 0px) calc((100cqw - var(--l)) * var(--cadrage, 0.6)); width: var(--l); height: auto; aspect-ratio: var(--format, 16 / 9); }
+  .traversee { display: block; position: absolute; inset: 0; overflow: hidden; -webkit-mask: var(--masque) 0 0 / 100% 100% no-repeat; mask: var(--masque) 0 0 / 100% 100% no-repeat; }
+  /* Positions en pourcentage de la largeur du bateau : --repos est sa place sans animation, --arrivee le bord opposé de la scène */
+  .bateau { position: absolute; left: 0; top: var(--haut); width: var(--large); translate: var(--repos) 0; animation: var(--trajet) 110s linear var(--depart) infinite paused; }
+  .bateau img { width: 100%; transform-origin: 50% 78%; animation: houle 5.6s ease-in-out infinite alternate paused; }
+  .vu:not(.arret) .bateau, .vu:not(.arret) .bateau img { animation-play-state: running; }
+}
+@keyframes aller { from { translate: -100% 0; } to { translate: var(--arrivee) 0; } }
+@keyframes retour { from { translate: var(--arrivee) 0; } to { translate: -104% 0; } }
+@keyframes houle { from { rotate: -0.35deg; translate: 0 0.4%; } to { rotate: 0.35deg; translate: 0 -0.4%; } }
+/* Le jour, le bateau part vers la droite et passe derrière le chat */
+.hero .scene { --bas: calc(-1 * var(--descente, 0px)); --masque: url(../images/affiche/masque-jour.png); --trajet: aller; --haut: 54.12%; --large: 26.08%; --repos: 85%; --arrivee: 384%; --depart: -42s; }
 .film { opacity: 0; transition: opacity 0.8s ease-out; pointer-events: none; }
 .film.pret { opacity: 1; }
 .hero .entete, .hero-texte { position: relative; }
@@ -119,21 +137,8 @@ img { display: block; max-width: 100%; height: auto; }
 
 /* ── Fin : la même affiche, la nuit ────────────────────────── */
 .fin { position: relative; display: flex; flex-direction: column; justify-content: space-between; height: min(88svh, 52rem); min-height: 32rem; overflow: hidden; background: var(--nuit); color: var(--blanc); container-type: size; }
-/* Sans unités de conteneur : l'image seule, recadrée */
-.scene, .scene > img, .scene .film { position: absolute; inset: 0; width: 100%; height: 100%; }
-.scene > img, .scene .film { object-fit: cover; object-position: 60% 100%; }
-.traversee { display: none; }
-@supports (width: 1cqw) {
-  /* La scène garde son format 16:9 et couvre le pied de page : image, film et bateau partagent les mêmes coordonnées */
-  .scene { --l: max(100cqw, 100cqh * 16 / 9); inset: auto auto 0 calc((100cqw - var(--l)) * var(--cadrage, 0.6)); width: var(--l); height: auto; aspect-ratio: 16 / 9; }
-  .traversee { display: block; position: absolute; inset: 0; overflow: hidden; -webkit-mask: url(../images/affiche/masque-chat.png) 0 0 / 100% 100% no-repeat; mask: url(../images/affiche/masque-chat.png) 0 0 / 100% 100% no-repeat; }
-  /* Le bateau mesure 26,08 % de la scène : 384 % de sa largeur le placent au bord droit, 121 % à sa place d'origine */
-  .bateau { position: absolute; left: 0; top: 54.28%; width: 26.08%; translate: 121% 0; animation: traversee 110s linear var(--depart, -59s) infinite paused; }
-  .bateau img { width: 100%; transform-origin: 30% 78%; animation: houle 5.6s ease-in-out infinite alternate paused; }
-  .vu:not(.arret) .bateau, .vu:not(.arret) .bateau img { animation-play-state: running; }
-}
-@keyframes traversee { from { translate: 384% 0; } to { translate: -104% 0; } }
-@keyframes houle { from { rotate: -0.35deg; translate: 0 0.4%; } to { rotate: 0.35deg; translate: 0 -0.4%; } }
+/* La nuit, il revient vers la gauche */
+.fin .scene, .perdu .scene { --masque: url(../images/affiche/masque-chat.png); --trajet: retour; --haut: 54.28%; --large: 26.08%; --repos: 121%; --arrivee: 384%; --depart: -59s; }
 .fin-texte, .fin-bas { position: relative; padding-inline: var(--bord); }
 .fin-texte { padding-top: clamp(2.5rem, 6vw, 5rem); }
 .fin h2 { font-size: clamp(2.2rem, 4.4vw, 4rem); line-height: 1.05; }
@@ -236,7 +241,7 @@ img { display: block; max-width: 100%; height: auto; }
 
 /* ── Page introuvable : le même quai, sans le chat ─────────── */
 .perdu { height: 100svh; min-height: 34rem; justify-content: flex-start; }
-.perdu .traversee { -webkit-mask: none; mask: none; }
+.perdu .scene { --masque: none; }
 .perdu h1 { font-size: clamp(2.2rem, 4.4vw, 4rem); line-height: 1.05; }
 .marque-perdu { margin-bottom: clamp(1.5rem, 4vw, 3rem); font: 400 1.3rem/1.4 var(--titre); }
 .marque-perdu a { color: inherit; text-decoration: none; }
@@ -251,7 +256,8 @@ img { display: block; max-width: 100%; height: auto; }
 @media (min-width: 52.01rem) {
   /* Écran large et bas : on montre plus de ciel pour que l'accroche reste au-dessus des minarets */
   .hero { --descente: max(0px, min(156px + 36.84vw - var(--h) * 0.835, 56.25vw - var(--h))); }
-  .hero .affiche img, .hero .film { object-position: 60% calc(100% + var(--descente)); }
+  /* Sans unités de conteneur, c'est le recadrage de l'image qui applique ce décalage */
+  @supports not (width: 1cqw) { .hero .scene > picture > img, .hero .film { object-position: 60% calc(100% + var(--descente)); } }
   .entete-partage { background: var(--eau); }
   .entete-partage .billet-ouverture { left: auto; width: 45%; object-position: 50% 30%; }
   .entete-partage .entete, .entete-partage .billet-titre { width: 55%; background: none; }
@@ -259,11 +265,14 @@ img { display: block; max-width: 100%; height: auto; }
   .entete-partage h1 { font-size: clamp(2.1rem, 3.9vw, 3.6rem); }
 }
 @media (max-width: 52rem) {
-  .affiche img { object-position: 50% 100%; }
+  /* Sur téléphone, l'affiche de jour est une autre image, en hauteur */
+  .hero .scene { --format: 9 / 16; --cadrage: 0.5; --masque: url(../images/affiche/masque-jour-mobile.png); --haut: 70.99%; --large: 37.96%; --repos: 20%; --arrivee: 264%; --depart: -36s; }
+  .hero .scene > picture > img { object-position: 50% 100%; }
+  .hero .pause { bottom: 5rem; }
   .entete { gap: 0.1rem 1.25rem; }
   .menu, .langues { gap: 1.1rem; }
-  .fin { --cadrage: 0.79; --depart: -14s; }
-  .scene > img { object-position: 79% 100%; }
+  .fin .scene { --cadrage: 0.79; --depart: -14s; }
+  .fin .scene > img { object-position: 79% 100%; }
   .mot .cadre, .ecran-grille, .escale-grille, .recit, .etape, .apropos-grille { grid-template-columns: minmax(0, 1fr); }
   .portrait { max-width: 24rem; }
   .tourismes { grid-column: 1; grid-row: auto; margin-top: 2rem; }
