@@ -1,4 +1,4 @@
-/* Chatourisme 1.3 : l'affiche de voyage */
+/* Chatourisme 1.4 : l'affiche de voyage */
 :root {
   --encre: #1D2740;        /* mur du quai, texte */
   --doux: #58627A;         /* texte secondaire */
@@ -123,6 +123,8 @@ img { display: block; max-width: 100%; height: auto; }
 .recits { margin-top: 1.75rem; border-bottom: 1px solid var(--trait); }
 .recit { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: 1rem clamp(2rem, 5vw, 5rem); align-items: end; padding-block: 1.75rem; border-top: 1px solid var(--trait); color: inherit; text-decoration: none; }
 .recit-date { font-weight: 500; font-size: 1.0625rem; color: var(--roux); }
+/* Le pays du récit : un drapeau à la hauteur des chiffres, cerné d'un filet pour que le blanc se détache */
+.drapeau { display: inline-block; width: auto; height: 0.74em; margin-right: 0.55em; vertical-align: -0.04em; outline: 1px solid rgb(29 39 64 / 0.18); }
 .recit h3 { margin-top: 0.2rem; font-size: clamp(1.3rem, 1.8vw, 1.65rem); }
 .recit:hover h3 { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.22em; }
 .recit h3 + p { margin-top: 0.4rem; color: var(--doux); }
