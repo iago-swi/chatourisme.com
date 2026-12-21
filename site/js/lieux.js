@@ -1,7 +1,7 @@
 // Les lieux d'Istanbul, tirés des cartes My Maps de Philippe.
 // Pour ajouter un lieu : copier un bloc de cinq lignes, puis changer les coordonnées et, pour chaque langue, le nom et la note.
 // Types possibles : "chats", "manger", "vue", "visiter"
-// vu : true = déjà visité (vert dans My Maps), false = à vérifier sur place
+// vu : true = déjà visité (vert dans My Maps), false = pas visité
 const LIEUX = [
   // ── Chats ──
   { type: "chats", vu: true, lat: 41.0325816, lon: 28.9843668,

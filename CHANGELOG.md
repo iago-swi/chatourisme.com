@@ -1,5 +1,10 @@
 # Journal des versions
 
+## 1.4.1, 21 décembre 2026
+
+- L'adresse du site est chatourisme.com : les pages l'indiquent maintenant partout, au pied de l'accueil comme dans les informations lues par les moteurs de recherche et les réseaux sociaux. Elles annonçaient encore tourismeow.com, qui n'existe pas.
+- Sur la carte, les lieux où je ne suis pas allé portent la mention « pas visité », plus courte qu'avant.
+
 ## 1.4.0, 21 décembre 2026
 
 - Dans les carnets de voyage, un petit drapeau indique le pays de chaque récit : la Turquie pour Istanbul, le Monténégro pour Kotor. Celui de la Grèce est prêt pour les prochains récits.
