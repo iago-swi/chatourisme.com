@@ -1,0 +1,15 @@
+Archive du projet Chatourisme
+=============================
+
+Rien de ce dossier ne sert au site actuel (version 1.0, à la racine du projet).
+Tout est gardé pour mémoire et peut être supprimé sans rien casser.
+
+versions/      Anciennes versions complètes du site : v0.1, v0.1.1 et les quatre
+               designs v0.2 (a, b, c, d), qui n'ont pas été retenus.
+maquettes/     Les quatre premières maquettes d'accueil de la version 0.2.
+comparaison/   La page « trois IA, un seul site » mise en ligne sur
+               temp.noth.ch/chatourisme. Les designs de ChatGPT et de Gemini
+               n'existent que sur le serveur : ne remplacez pas leurs dossiers
+               en ligne par ceux d'ici, qui sont vides.
+kit-contenu/   Textes, lieux et images préparés pour ChatGPT et Gemini.
+*.zip          Paquets d'envoi de la page de comparaison.

@@ -1,0 +1,12 @@
+assets : tout ce que vous me fournissez pour le site
+===================================================
+
+Ce dossier est un dépôt de travail. Rien d'ici ne va sur le serveur :
+seul le dossier « site » est à mettre en ligne.
+
+images/       Images et illustrations (portrait, captures d'écran, dessins).
+photos/       Photos d'appareil photo ou de smartphone, un dossier par voyage.
+              Les originaux contiennent des coordonnées GPS : les copies
+              réduites et nettoyées pour le site sont dans site/images.
+POIs/         Lieux exportés de Google My Maps (fichiers .kmz).
+GPS tracks/   Traces GPS des balades (fichiers .gpx et .kml).

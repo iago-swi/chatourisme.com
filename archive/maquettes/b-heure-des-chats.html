@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maquette B, l'heure des chats</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@200..500&display=swap">
+<style>
+*{box-sizing:border-box;margin:0}
+body{font:400 16px/1.5 "Albert Sans",sans-serif;background:var(--ciel,#dce8ec);color:var(--texte,#17212b);transition:background-color .5s linear,color .3s linear;overflow-x:hidden}
+a{color:inherit}
+.page{position:relative;height:100svh;min-height:620px;overflow:hidden}
+header{position:absolute;z-index:3;inset:0 0 auto;display:flex;justify-content:space-between;padding:26px clamp(20px,3.4vw,52px)}
+.marque{font-weight:500;font-size:18px;text-decoration:none}nav{display:flex;gap:26px}nav a{text-decoration:none}nav a:hover{text-decoration:underline;text-underline-offset:5px}
+svg.arc{position:absolute;inset:0;width:100%;height:100%}
+.arc path{fill:none;stroke:currentColor;stroke-width:1;opacity:.45;vector-effect:non-scaling-stroke}
+.soleil{position:absolute;z-index:2;width:26px;height:26px;margin:-13px 0 0 -13px;border-radius:50%;background:var(--astre,#F2A33C);box-shadow:0 0 0 7px color-mix(in srgb,var(--astre,#F2A33C) 25%,transparent);pointer-events:none}
+.fenetre{position:absolute;left:50%;bottom:17.5%;translate:-50% 0;height:63%;aspect-ratio:3/4;overflow:hidden;background:#0002}
+.fenetre img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .45s ease-out}.fenetre img.on{opacity:1}
+.gauche,.droite{position:absolute;width:calc(50% - 63svh*.375 - clamp(40px,6vw,96px))}
+.gauche{bottom:17.5%;left:clamp(20px,3.4vw,52px)}.droite{top:19.5%;right:clamp(20px,3.4vw,52px)}.droite>*{margin-left:clamp(0px,1.4vw,24px)}
+h1{font-weight:300;font-size:clamp(26px,2.5vw,38px);line-height:1.2;letter-spacing:-.015em;text-wrap:balance;max-width:13em}
+.gauche p{margin-top:14px;max-width:32ch}
+.b{display:inline-block;margin-top:24px;border:1px solid currentColor;border-radius:99px;padding:9px 20px 10px;text-decoration:none}.b:hover{background:var(--texte);color:var(--ciel)}
+time{display:block;font-weight:200;font-size:clamp(46px,5.4vw,82px);line-height:1;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.lieu{font-weight:500;margin-top:14px}
+.heures{position:absolute;inset:auto 0 0;height:13%;border-top:1px solid color-mix(in srgb,currentColor 45%,transparent)}
+.heures span{position:absolute;top:12px;translate:-50% 0;font-size:13px;font-variant-numeric:tabular-nums;opacity:.8}
+.heures b{position:absolute;top:-4px;width:7px;height:7px;margin-left:-3.5px;border-radius:50%;background:currentColor}
+input{position:absolute;z-index:2;inset:auto 0 3%;width:100%;height:15%;opacity:0;cursor:ew-resize}
+input:focus-visible~.heures{outline:2px solid currentColor;outline-offset:-4px}
+.aide{position:absolute;bottom:3%;left:0;right:0;text-align:center;font-size:14px;opacity:.85}
+@media (max-width:860px){
+ nav a:nth-child(-n+2){display:none}
+ .fenetre{height:auto;width:56%;bottom:auto;top:calc(26px + 50px);}
+ .gauche,.droite{width:auto;left:20px;right:20px;bottom:auto}
+ .droite{top:calc(76px + 75vw + 14px);display:flex;align-items:baseline;gap:14px;justify-content:center}.droite .lieu{margin:0}.droite .mot{display:none}time{font-size:40px}
+ .gauche{top:calc(76px + 75vw + 72px);text-align:center}.gauche h1{font-size:25px;margin-inline:auto}.gauche p{display:none}.b{margin-top:16px}
+ .heures span:nth-of-type(even){display:none}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body><div class="page">
+<header><a class="marque" href="#">Chatourisme</a><nav><a href="#">Journées</a><a href="#">Carte</a><a href="#" lang="en">English</a><a href="#" lang="de">Deutsch</a></nav></header>
+<svg class="arc" viewBox="0 0 24 100" preserveAspectRatio="none" aria-hidden="true"><path id="arc"/></svg>
+<div class="soleil"></div>
+<div class="fenetre" id="fenetre"></div>
+<div class="gauche"><h1 id="titre"></h1><p id="phrase"></p><a class="b" href="#">Passer la journée avec eux</a></div>
+<div class="droite"><time id="heure"></time><p class="lieu" id="lieu"></p><p class="mot" id="mot"></p></div>
+<input id="curseur" type="range" min="0" max="1439" step="1" aria-label="Heure de la journée à Istanbul">
+<div class="heures" id="heures"><p class="aide">Faites glisser le soleil</p></div>
+</div>
+<script>
+const P=[
+["07:57","h0757","Ortaköy","La mosquée est encore allumée."],
+["08:20","h0820","Ortaköy","Deux pêcheurs, un contremaître sur le toit."],
+["10:47","h1047","Kuzguncuk","Sur le coffret électrique, au soleil."],
+["12:38","h1238","Saint-Sauveur-in-Chora","Il visite le plafond."],
+["13:22","h1322","Débarcadère d’Üsküdar","Titres de transport, s’il vous plaît."],
+["14:42","h1442","Bazar des livres","Chimie organique en dessous, chat au-dessus."],
+["14:49","h1449","Embarcadère de Fener","Il attend le bateau de toutes ses forces."],
+["15:22","h1522","Cimetière de Şehzade","Il a fallu six minutes pour cette pose."],
+["15:32","h1532","İnciburnu","Vue sur les cargos."],
+["16:04","h1604","Une épicerie de Beyoğlu","L’inventaire, les yeux fermés."],
+["19:02","h1902","Mosquée Şehzade","Il rentre, ou il sort. Il n’a rien dit."],
+["19:46","h1946","Place Beyazıt","Le tram passe, ils regardent le tram passer."]];
+const m=s=>+s.slice(0,2)*60+ +s.slice(3), $=i=>document.getElementById(i);
+const ciel=[[0,"#0C1430"],[360,"#151E45"],[430,"#4A3A66"],[480,"#D98E86"],[540,"#F1CDB0"],[660,"#DCE9ED"],[840,"#E3ECEA"],[940,"#DFE5DD"],[1010,"#EBBF9F"],[1060,"#A85C78"],[1110,"#3A3263"],[1200,"#141C40"],[1439,"#0C1430"]];
+const hex=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16));
+function couleur(t){for(let i=1;i<ciel.length;i++)if(t<=ciel[i][0]){const[a,A]=ciel[i-1],[b,B]=ciel[i],k=(t-a)/(b-a),x=hex(A),y=hex(B);return x.map((v,j)=>Math.round(v+(y[j]-v)*k))}}
+// Soleil d'Istanbul en décembre : lever 8 h 23, coucher 17 h 37. L'horizon est la ligne des heures (87 %).
+const L=503,C=1057,H=87,A=matchMedia("(max-width:860px)").matches?13:74; const y=t=>{const mid=(L+C)/2,d=(C-L)/2;return H-A*(Math.cos((t-mid)/720*Math.PI)-Math.cos(d/720*Math.PI))/(1-Math.cos(d/720*Math.PI))};
+$("arc").setAttribute("d",Array.from({length:97},(_,i)=>`${i?"L":"M"}${i/4} ${y(i*15).toFixed(2)}`).join(""));
+for(const p of [...P,["nuit","nuit"]]){const i=new Image;i.src=`img/${p[1]}.webp`;i.alt="";i.id="i-"+p[1];$("fenetre").append(i)}
+for(let h=2;h<24;h+=2){const s=document.createElement("span");s.style.left=h/24*100+"%";s.textContent=h+" h";$("heures").append(s)}
+for(const p of P){const b=document.createElement("b");b.style.left=m(p[0])/14.4+"%";$("heures").append(b)}
+function montrer(t){
+ const nuit=t<440||t>1245, p=P.reduce((a,b)=>Math.abs(m(b[0])-t)<Math.abs(m(a[0])-t)?b:a), [r,g,b]=couleur(t), clair=(r*.299+g*.587+b*.114)>140, R=document.documentElement.style;
+ R.setProperty("--ciel",`rgb(${r} ${g} ${b})`);R.setProperty("--texte",clair?"#17212B":"#F4F1EC");R.setProperty("--astre",t>L-25&&t<C+25?"#F0912F":"#E9E6DA");
+ document.querySelectorAll("#fenetre img").forEach(i=>i.classList.toggle("on",i.id==="i-"+(nuit?"nuit":p[1])));
+ const s=document.querySelector(".soleil").style;s.left=t/14.4+"%";s.top=Math.min(y(t),96)+"%";
+ $("heure").textContent=`${Math.floor(t/60)} h ${String(t%60).padStart(2,"0")}`;
+ $("lieu").textContent=nuit?"Partout":p[2];$("mot").textContent=nuit?"La plupart dorment. Les autres ne disent pas ce qu’ils font.":p[3];
+ $("titre").textContent=nuit?"À Istanbul, il est l’heure de dormir.":"Il est l’heure d’aller voir des chats.";
+ $("phrase").textContent=nuit?"Revenez à l’aube, ou avancez le soleil.":"À chaque heure d’Istanbul, un chat est quelque part, occupé à ne rien faire.";
+ $("curseur").setAttribute("aria-valuetext",$("heure").textContent+", "+$("lieu").textContent)}
+const q=new URLSearchParams(location.search).get("t"), z=new Intl.DateTimeFormat("fr",{timeZone:"Europe/Istanbul",hour:"2-digit",minute:"2-digit",hour12:false}).formatToParts(new Date()).filter(x=>x.type!=="literal").map(x=>+x.value);
+const t0=q?m(q):z[0]*60+z[1];$("curseur").value=t0;montrer(t0);$("curseur").addEventListener("input",e=>montrer(+e.target.value));
+</script></body></html>

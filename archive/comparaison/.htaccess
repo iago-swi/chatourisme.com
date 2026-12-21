@@ -1,0 +1,4 @@
+# Page de travail : ne pas l'afficher dans les moteurs de recherche
+<IfModule mod_headers.c>
+  Header set X-Robots-Tag "noindex, nofollow"
+</IfModule>

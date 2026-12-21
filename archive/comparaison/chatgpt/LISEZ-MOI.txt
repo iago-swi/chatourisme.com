@@ -1,0 +1,12 @@
+Designs de ChatGPT
+
+Dépose ici les designs, numérotés dans l'ordre d'affichage (1 à 8).
+Ils apparaîtront tout seuls dans la colonne ChatGPT.
+
+  1.html              une page web
+  1/index.html        ou un dossier, si la page a plusieurs fichiers
+  1.jpg               ou une simple image (jpg, png ou webp)
+
+Si tu mets 1.html ET 1.jpg, l'image sert d'aperçu et la page s'ouvre au clic.
+Le titre affiché est celui de la page web (balise <title>).
+Pour donner un titre à une image, modifie la liste TITRES dans chatourisme/index.html.

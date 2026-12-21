@@ -1,0 +1,172 @@
+/* Chatourisme 0.2 : structure commune aux quatre habillages.
+   Les couleurs et les polices viennent des variables définies dans css/style.css de chaque site. */
+:root {
+  --marge: clamp(1.25rem, 3.4vw, 3.25rem);
+  --large: 88rem;
+  --bord: max(var(--marge), calc((100vw - var(--large)) / 2 + var(--marge)));
+  --souffle: clamp(4rem, 8vw, 8rem);
+}
+*, *::before, *::after { box-sizing: border-box; }
+body, h1, h2, h3, p, ul, ol, dl, dd, figure { margin: 0; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body { font: 400 1.0625rem/1.55 var(--texte); color: var(--encre); background: var(--fond); -webkit-font-smoothing: antialiased; }
+h1, h2, h3 { font-family: var(--titre); font-weight: var(--graisse, 400); text-wrap: balance; }
+h2 { font-size: clamp(1.6rem, 2.4vw, 2.25rem); line-height: 1.18; }
+h3 { font-size: 1.25rem; line-height: 1.3; }
+p { text-wrap: pretty; max-width: 38em; }
+img, video { display: block; max-width: 100%; height: auto; }
+a { color: inherit; text-underline-offset: 0.3em; text-decoration-thickness: 1px; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+.cadre { padding-inline: var(--bord); }
+.bouton { display: inline-block; padding: 0.6em 1.15em 0.65em; background: var(--encre); color: var(--fond); text-decoration: none; font-size: 1rem; line-height: 1.35; }
+.bouton:hover { background: var(--accent); color: var(--sur-accent); }
+.lien:hover { color: var(--accent); }
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem 1.4rem; margin-top: 1.75rem; }
+
+/* ── En-tête ── */
+.entete { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.2rem 1.6rem; padding: 1.4rem var(--bord); font-size: 1rem; }
+.entete a { text-decoration: none; }
+.entete a:hover { text-decoration: underline; }
+.marque { font-size: 1.3rem; margin-right: auto; }
+.menu, .langues { display: flex; flex-wrap: wrap; gap: 0.2rem 1.6rem; }
+
+/* ── Accueil ── */
+.mot .cadre { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); grid-template-rows: auto auto 1fr; column-gap: clamp(2rem, 7vw, 7rem); }
+.mot, .ecran, .escale, .carnets, .approche { padding-block: var(--souffle); }
+.intro { margin-top: 0.9rem; }
+.definition { display: grid; align-content: start; gap: 0.9rem; margin-top: 2rem; }
+.tourismes { grid-column: 2; grid-row: 1 / 4; list-style: none; padding: 0; }
+.tourismes li { display: flex; align-items: baseline; justify-content: space-between; gap: 1.5rem; padding-block: 0.45rem; border-bottom: 1px solid var(--trait); }
+.nom { display: flex; font: var(--graisse, 400) clamp(1.35rem, 2vw, 1.8rem)/1.25 var(--titre); }
+.nom > :first-child { width: 3.6em; text-align: right; }
+.tourismes b { font-weight: inherit; }
+.tourismes .chat .nom > :first-child, .tourismes b { color: var(--accent); }
+.but { text-align: right; }
+:lang(en) .nom > :first-child { width: 2.9em; }
+:lang(de) .nom > :first-child { width: 3.5em; }
+.ecran-grille, .escale-grille { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: clamp(2rem, 6vw, 6rem); align-items: center; }
+.escale-grille { align-items: start; }
+.ecran h2 + p, .escale h2 + p { margin-top: 1rem; }
+.ecran p + p { margin-top: 0.85rem; }
+.ecran h3 { margin: 1.75rem 0 0.35rem; }
+.escale dl { margin-block: 1.5rem; }
+.escale dt { padding-top: 0.65rem; border-top: 1px solid var(--trait); font-weight: 600; }
+.escale dd { margin-bottom: 0.75rem; }
+.carte svg { display: block; width: 100%; background: var(--eau); }
+.carte .terre { fill: var(--terre); stroke: var(--cote, none); stroke-width: 1.4; }
+.carte .eaux { fill: var(--nom-eau); font: italic 400 22px var(--texte); }
+.carte .pattes { fill: var(--accent); }
+.carte .lieux { fill: var(--encre-carte, var(--encre)); font: 500 25px var(--texte); paint-order: stroke; stroke: var(--terre); stroke-width: 4px; stroke-linejoin: round; }
+.carte figcaption { margin-block: 0.65rem 1.1rem; }
+.carnets { scroll-margin-top: 1rem; }
+.recits { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(1.25rem, 2.6vw, 2.5rem); margin-top: 1.75rem; }
+.recit { color: inherit; text-decoration: none; }
+.recit img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 30%; }
+.recit h3 { margin-top: 0.9rem; }
+.recit:hover h3 { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.22em; }
+.recit p { margin-top: 0.3rem; }
+.approche-grille > div { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem clamp(1.5rem, 4vw, 3.5rem); margin-top: 1.1rem; }
+.fin-bas { display: flex; flex-wrap: wrap; gap: 0.25rem 1.5rem; margin-top: 2.5rem; font-size: 1rem; max-width: none; }
+
+/* ── Récits ── */
+.billet h1 { font-size: clamp(2rem, 3.6vw, 3.4rem); line-height: 1.1; max-width: 15em; }
+.fil { margin-bottom: 0.6rem; }
+.chapo { max-width: 32em; font-size: 1.25rem; line-height: 1.5; }
+.billet-ouverture { width: 100%; }
+.etape { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 9fr); gap: 1.25rem clamp(2rem, 5vw, 5rem); margin-top: clamp(3.5rem, 7vw, 6.5rem); }
+.etape-texte { position: sticky; top: 2rem; align-self: start; }
+.etape h2 { font-size: clamp(1.4rem, 1.9vw, 1.75rem); line-height: 1.2; }
+.etape time { display: block; margin-bottom: 0.15rem; font: 400 1rem/1.4 var(--texte); color: var(--accent); }
+.etape p { margin-top: 0.75rem; }
+/* Largeur proportionnelle au format : même hauteur dans la rangée, aucun recadrage */
+.photos { display: flex; gap: 0.75rem; align-items: flex-start; }
+.photos figure { flex: var(--r, 0.75) 1 0; min-width: 0; }
+.photos.seule figure { max-width: 30rem; }
+.photos.quatre { flex-wrap: wrap; }
+.photos.quatre figure { flex-basis: 40%; }
+.photos img { width: 100%; }
+.photos figcaption { margin-top: 0.45rem; font-size: 0.9375rem; line-height: 1.4; }
+.agrandir { display: block; width: 100%; padding: 0; border: 0; background: none; cursor: zoom-in; }
+.refaire { margin-block: clamp(4rem, 8vw, 7rem) clamp(2.5rem, 5vw, 4rem); padding-top: 1.75rem; border-top: 1px solid var(--trait); }
+.refaire h2 { margin-bottom: 0.7rem; }
+.refaire p + p { margin-top: 0.85rem; }
+.refaire .bouton { margin-top: 1.4rem; }
+.suite { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.25rem 1rem; margin-bottom: clamp(3rem, 6vw, 5rem); max-width: none; }
+.suite a { font: var(--graisse, 400) 1.4rem/1.3 var(--titre); }
+.suite a:hover { color: var(--accent); }
+
+.visionneuse { width: 100vw; height: 100dvh; max-width: none; max-height: none; margin: 0; padding: 0; border: 0; background: var(--vue-fond, #fff); color: var(--vue-encre, #15181A); }
+.visionneuse[open] { display: grid; grid-template-rows: minmax(0, 1fr) auto; }
+.visionneuse img { width: 100%; height: 100%; padding: 1.5rem 4.5rem 0.5rem; object-fit: contain; }
+.visionneuse p { padding: 0.5rem 1.5rem 1.25rem; margin-inline: auto; text-align: center; }
+.visionneuse button { position: absolute; width: 3rem; height: 3rem; border: 0; background: none; color: inherit; font: 300 2rem/1 var(--texte); cursor: pointer; }
+.visionneuse button:hover { color: var(--accent); }
+.visionneuse .fermer { top: 0.75rem; right: 0.75rem; }
+.visionneuse .avant { left: 0.75rem; top: 50%; }
+.visionneuse .apres { right: 0.75rem; top: 50%; }
+
+/* ── Carte interactive ── */
+.page-carte { --bord: var(--marge); display: flex; flex-direction: column; height: 100svh; }
+.carte-titre { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.4rem 2.25rem; padding: 0 var(--marge) 1rem; }
+.carte-titre h1 { font-size: clamp(1.4rem, 2vw, 1.8rem); line-height: 1.2; }
+.filtres { display: flex; flex-wrap: wrap; gap: 0.35rem 1.4rem; font-size: 1rem; }
+.filtre { display: flex; align-items: center; gap: 0.45em; cursor: pointer; }
+.filtre input { width: 1.05em; height: 1.05em; margin: 0; accent-color: var(--teinte); }
+.filtre::after { content: ""; width: 0.6em; height: 0.6em; border-radius: 50%; background: var(--teinte); }
+.filtre-chats, .repere-chats { --teinte: var(--c-chats); }
+.filtre-manger, .repere-manger { --teinte: var(--c-manger); }
+.filtre-vue, .repere-vue { --teinte: var(--c-vue); }
+.filtre-visiter, .repere-visiter { --teinte: var(--c-visiter); }
+.carte-corps { flex: 1; min-height: 0; display: grid; grid-template-columns: minmax(0, 1fr) 20rem; border-top: 1px solid var(--trait); }
+#carte { min-height: 20rem; background: var(--eau); font-family: var(--texte); }
+#carte .leaflet-tile-pane { filter: var(--tuiles); }
+.carte-liste { overflow-y: auto; padding: 1rem 1.5rem 2rem; border-left: 1px solid var(--trait); font-size: 1rem; }
+.carte-liste h2 { font-size: 1.2rem; margin-bottom: 0.35rem; }
+.carte-liste section + section { margin-top: 1.5rem; }
+.carte-liste ul { list-style: none; padding: 0; }
+.carte-liste button { width: 100%; padding: 0.3rem 0; border: 0; background: none; color: inherit; font: inherit; line-height: 1.4; text-align: left; cursor: pointer; }
+.carte-liste button:hover { color: var(--accent); text-decoration: underline; text-underline-offset: 0.25em; }
+.carte-liste small { font-size: 0.9em; color: var(--doux); white-space: nowrap; }
+.repere { border-radius: 50%; background: var(--teinte); border: 2px solid var(--sur-repere, #fff); }
+.repere-chats { display: grid; place-items: center; }
+.repere-chats svg { width: 64%; fill: var(--sur-repere, #fff); }
+.repere-a-verifier { background: var(--sur-repere, #fff); border: 2px dashed var(--teinte); }
+.repere-chats.repere-a-verifier svg { fill: var(--teinte); }
+.a-verifier { font-style: italic; }
+.leaflet-container .leaflet-popup-content-wrapper, .leaflet-container .leaflet-popup-tip { background: var(--bulle, #fff); color: var(--encre-bulle, #15181A); }
+.leaflet-container .leaflet-popup-content-wrapper { border-radius: 2px; }
+.leaflet-container .leaflet-popup-content { font: 400 1rem/1.45 var(--texte); }
+.leaflet-popup-content h3 { font-size: 1.15rem; }
+.leaflet-container .leaflet-popup-content p { margin: 0.35em 0; }
+.leaflet-container .leaflet-popup-content a { color: var(--lien-bulle, var(--accent)); }
+
+@media (max-width: 54rem) {
+  .entete { gap: 0.1rem 1.1rem; padding-block: 1rem; }
+  .menu, .langues { gap: 0.1rem 1.1rem; }
+  .menu { order: 1; width: 100%; }
+  .mot .cadre, .ecran-grille, .escale-grille, .recits, .approche-grille > div, .etape { grid-template-columns: minmax(0, 1fr); }
+  .tourismes { grid-column: 1; grid-row: auto; margin-top: 1.75rem; }
+  .tourismes li { gap: 1rem; }
+  .nom { font-size: clamp(1.1rem, 5.2vw, 1.5rem); }
+  .but { line-height: 1.3; }
+  .ecran-grille .telephone { order: 2; }
+  .recits { gap: 2.5rem; }
+  .etape-texte { position: static; }
+  .photos:not(.quatre) { flex-direction: column; gap: 1.25rem; }
+  .photos:not(.quatre) figure { flex: none; width: 100%; max-width: none; }
+  .visionneuse img { padding: 4rem 0.5rem 0.5rem; }
+  .visionneuse .avant, .visionneuse .apres { top: auto; bottom: 1rem; }
+  .visionneuse p { padding-inline: 4.5rem; min-height: 4.5rem; }
+  .page-carte { height: auto; }
+  .carte-corps { display: block; }
+  #carte { height: 60svh; }
+  .carte-liste { padding-inline: var(--marge); border: 0; }
+}
+@media (max-width: 54rem) and (min-width: 24rem) {
+  .carte-liste ul { columns: 2; column-gap: 1.5rem; }
+  .carte-liste li { break-inside: avoid; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition: none !important; animation: none !important; }
+}

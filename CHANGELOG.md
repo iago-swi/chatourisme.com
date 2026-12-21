@@ -1,0 +1,41 @@
+# Journal des versions
+
+## 1.1.0, 21 décembre 2026
+
+- Le site existe aussi en italien, sous le nom Turismiao : accueil, carte, récits et les 64 lieux.
+- Nouvelle page « À propos », dans les quatre langues, avec un portrait et quelques lignes de présentation.
+- Nouvelle page pour les adresses introuvables (erreur 404) : le même quai la nuit, sans le chat, dans la langue du visiteur.
+- Tout ce qui va sur le serveur est réuni dans le dossier `site`.
+
+## 1.0.0, 21 décembre 2026
+
+La version à l'affiche illustrée est retenue : c'est la base du site.
+
+- Le pied de page s'anime comme l'en-tête : le chat respire dans son sommeil, l'eau scintille sous la lune et le bateau repasse dans l'autre sens, de droite à gauche. Un bouton met tout en pause.
+- « Carnets de voyage » présente chaque récit sur une ligne, avec ses dates et cinq petites photos jamais recadrées. Sur téléphone, les photos défilent du doigt.
+- La section « Aborder un inconnu » est retirée de l'accueil.
+- Les liens du pied de page ne se replient plus sur les très grands écrans.
+
+## 0.2.0, 17 décembre 2026
+
+Quatre sites complets au choix, avec les mêmes textes et les mêmes photos, en français, anglais et allemand. Aucun n'a été retenu ; ils sont conservés dans `archive/versions/v0.2`.
+
+- **A, le guide de terrain** : dix chats détourés et présentés comme des espèces, sur papier blanc.
+- **B, l'heure des chats** : la page prend la couleur du ciel d'Istanbul, et les récits traversent la journée pendant la lecture.
+- **C, le film** : six séquences filmées sur fond noir, avec les légendes en sous-titres.
+- **D, la carte marine** : les vraies côtes d'Istanbul et des Bouches de Kotor, avec la route qui se trace à mesure qu'on lit.
+
+## 0.1.1, 17 décembre 2026
+
+L'affiche de voyage reste, en plus fine.
+
+- Nouvelle affiche illustrée du Bosphore, animée en douceur sur ordinateur, avec sa version de nuit en bas de page et un cadrage pour téléphone.
+- Titres, textes et marges nettement plus petits. Fini les grands blocs de couleur empilés.
+- La même navigation sur toutes les pages : carnets, carte, langues.
+- Les trois récits sont réunis dans « Carnets de voyage », et chaque récit propose le suivant.
+- Les photos des récits ne sont plus recadrées et s'agrandissent au clic.
+- Carte interactive plus claire, aux couleurs adoucies.
+
+## 0.1.0, 17 décembre 2026
+
+Première version : accueil illustré, carte interactive de 64 lieux, trois récits (un jeudi à Istanbul, Balat et Fener, Kotor), en français, anglais et allemand.

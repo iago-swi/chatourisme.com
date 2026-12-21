@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>404 | Tourismeow</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#1B2440">
+  <!-- Le serveur affiche cette page à la place de n'importe quelle adresse introuvable : ses liens partent donc de la racine du site. -->
+  <base href="/">
+  <script>
+    // Ouverte directement (…/404.html), elle est à côté des autres fichiers : les liens redeviennent relatifs.
+    if (/\/404\.html$/.test(location.pathname)) document.querySelector("base").href = "./";
+  </script>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700&family=Yeseva+One&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<main class="fin perdu">
+  <div class="scene">
+    <img src="images/affiche/nuit-vide-2400.webp" srcset="images/affiche/nuit-vide-1400.webp 1400w, images/affiche/nuit-vide-2400.webp 2400w" sizes="(max-width: 52rem) 250vw, 100vw" width="2400" height="1350" alt="">
+    <div class="traversee"><div class="bateau"><img src="images/affiche/bateau.webp" width="991" height="389" alt=""></div></div>
+  </div>
+  <div class="fin-texte" lang="en">
+    <p class="marque-perdu"><a href="en/">Tourismeow</a></p>
+    <h1>The cat has left. So has the page.</h1>
+    <p>Error 404: this address leads nowhere. As for the cat, nobody knows.</p>
+    <p class="liens"><a class="bouton clair" href="en/">Back to the home page</a><a class="lien" href="en/map.html">Open the map</a></p>
+  </div>
+  <div class="fin-texte" lang="fr" hidden>
+    <p class="marque-perdu"><a href="fr/">Chatourisme</a></p>
+    <h1>Le chat est parti. La page aussi.</h1>
+    <p>Erreur 404&#8239;: cette adresse ne mène nulle part. Lui, on ne sait pas.</p>
+    <p class="liens"><a class="bouton clair" href="fr/">Retour à l’accueil</a><a class="lien" href="fr/carte.html">Ouvrir la carte</a></p>
+  </div>
+  <div class="fin-texte" lang="de" hidden>
+    <p class="marque-perdu"><a href="de/">Tourismiau</a></p>
+    <h1>Die Katze ist weg. Die Seite auch.</h1>
+    <p>Fehler 404: Diese Adresse führt nirgendwohin. Wohin die Katze ging, ist nicht bekannt.</p>
+    <p class="liens"><a class="bouton clair" href="de/">Zur Startseite</a><a class="lien" href="de/karte.html">Karte öffnen</a></p>
+  </div>
+  <div class="fin-texte" lang="it" hidden>
+    <p class="marque-perdu"><a href="it/">Turismiao</a></p>
+    <h1>Il gatto se n’è andato. La pagina pure.</h1>
+    <p>Errore 404: questo indirizzo non porta da nessuna parte. Lui, chissà.</p>
+    <p class="liens"><a class="bouton clair" href="it/">Torna alla pagina iniziale</a><a class="lien" href="it/mappa.html">Apri la mappa</a></p>
+  </div>
+  <button type="button" class="pause" hidden data-pause="Pause the animation" data-lire="Play the animation" aria-label="Pause the animation"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M2 1h3.4v12H2zM8.6 1H12v12H8.6z"/></svg></button>
+</main>
+<script>
+  // Langue : celle de l'adresse demandée (/fr/…), sinon la première langue du navigateur disponible ici, sinon l'anglais.
+  const PAUSE = {"fr": ["Mettre l’animation en pause", "Relancer l’animation"], "en": ["Pause the animation", "Play the animation"], "de": ["Animation anhalten", "Animation abspielen"], "it": ["Metti in pausa l’animazione", "Riavvia l’animazione"]};
+  const adresse = location.pathname.match(/\/(en|fr|de|it)\//);
+  const langue = adresse ? adresse[1] : navigator.languages.map(l => l.slice(0, 2)).find(l => l in PAUSE) || "en";
+  for (const bloc of document.querySelectorAll(".fin-texte")) bloc.hidden = bloc.lang !== langue;
+  document.documentElement.lang = langue;
+  const pause = document.querySelector(".pause");
+  [pause.dataset.pause, pause.dataset.lire] = PAUSE[langue];
+  pause.setAttribute("aria-label", PAUSE[langue][0]);
+</script>
+<script src="js/site.js"></script>
+</body>
+</html>

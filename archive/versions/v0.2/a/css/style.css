@@ -1,0 +1,96 @@
+/* A, le guide de terrain : papier blanc, encre noire, un seul rouge */
+:root {
+  --encre: #15181A; --fond: #fff; --doux: #5C6366; --trait: #15181A; --accent: #B8291F; --sur-accent: #fff;
+  --titre: "Source Serif 4", Georgia, serif; --texte: "Source Serif 4", Georgia, serif; --graisse: 300;
+  --eau: #EDF1F2; --terre: #fff; --cote: #15181A; --nom-eau: #5C6366;
+  --c-chats: #B8291F; --c-manger: #15181A; --c-vue: #3E6C78; --c-visiter: #80725A;
+  --tuiles: grayscale(1) contrast(0.92) brightness(1.08);
+}
+h1, h2 { letter-spacing: -0.012em; }
+.but, dd, .recit p, .carte figcaption, .photos figcaption { color: var(--doux); }
+.escale dt { font-weight: 500; }
+
+/* ── La planche annotée ── */
+.hero { min-height: 100svh; display: grid; grid-template-rows: auto 1fr auto; }
+.planche { display: grid; grid-template-columns: minmax(15rem, 21rem) 1fr; gap: clamp(1.5rem, 5vw, 5rem); align-items: center; padding: 1rem var(--bord); }
+.hero h1 { font-size: clamp(1.9rem, 2.9vw, 2.75rem); line-height: 1.16; }
+.accroche { margin-top: 1.1rem; max-width: 30ch; color: var(--doux); }
+.annotee { position: relative; width: 100%; max-width: min(61rem, 125svh); justify-self: center; padding: 11% 13% 9% 9%; }
+.annotee img { width: 100%; }
+.annotee svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; }
+.annotee line { stroke: var(--encre); stroke-width: 1; vector-effect: non-scaling-stroke; animation: parait 0.5s ease-out backwards; animation-delay: calc(0.25s + var(--i) * 0.09s); }
+.note { position: absolute; width: 15ch; font-size: 0.9375rem; line-height: 1.3; animation: parait 0.5s ease-out backwards; animation-delay: calc(0.45s + var(--i) * 0.09s); }
+.note i { display: block; color: var(--doux); }
+@keyframes parait { from { opacity: 0; } }
+.legende-planche { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.1rem 1.5rem; max-width: none; margin: 0 var(--bord); padding: 1rem 0 1.4rem; border-top: 1px solid var(--trait); }
+.legende-planche b { font-weight: 400; font-size: 1.25rem; }
+.legende-planche i { color: var(--accent); }
+.legende-planche span { margin-left: auto; color: var(--doux); }
+
+/* ── Les mots et les planches ── */
+.mot { padding-top: clamp(3.5rem, 6vw, 6rem); }
+.tourismes li { border-color: #C9CECF; }
+.tourismes .chat { border-color: var(--trait); }
+.planches { scroll-margin-top: 1rem; }
+.grille-planches { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: clamp(1.25rem, 2.6vw, 2.75rem); margin-top: 1rem; }
+.espece { grid-column: span 3; display: grid; grid-row: span 2; grid-template-rows: subgrid; margin-top: clamp(2.5rem, 5vw, 4.5rem); }
+.espece img { align-self: end; justify-self: center; width: auto; max-height: 22rem; }
+.espece figcaption { display: grid; align-content: start; margin-top: 1rem; padding-top: 0.6rem; border-top: 1px solid var(--trait); font-size: 0.9375rem; line-height: 1.4; color: var(--doux); }
+.espece b { font-weight: 400; font-size: 1.1875rem; line-height: 1.3; color: var(--encre); }
+.espece i { margin-bottom: 0.4rem; color: var(--accent); }
+.e-noir, .e-roux { grid-column: span 6; }
+.e-noir img, .e-roux img { max-height: 25rem; }
+.e-portillon img { max-height: 14rem; }
+.e-bleu img { max-height: 15rem; }
+.e-livres img { max-height: 19rem; }
+.e-chora { grid-column: span 2; }
+.e-blanc { grid-column: span 3; }
+.e-blanc img { max-height: 11rem; }
+.e-gris { grid-column: span 4; }
+.e-chaton img { max-height: 25rem; }
+
+.telephone { width: min(100%, 25rem); margin-inline: auto; }
+.recit img { aspect-ratio: 3 / 4; }
+.approche { padding-top: 0; }
+.approche .cadre::before { content: ""; display: block; border-top: 1px solid var(--trait); margin-bottom: 1.75rem; }
+
+/* Le chat roux dort sur le filet du pied de page, les pattes dans le vide */
+.fin { padding-block: 13rem 1.5rem; }
+.fin .cadre { position: relative; }
+.fin .cadre::before { content: ""; display: block; border-top: 1px solid var(--trait); margin-bottom: 1.75rem; }
+.dormeur { position: absolute; right: 12%; top: -11.6rem; width: 21rem; }
+.fin h2 { font-size: clamp(1.9rem, 2.9vw, 2.75rem); }
+.fin p { margin-top: 0.5rem; }
+.fin .fin-bas { margin-top: 3rem; color: var(--doux); }
+
+/* ── Récits ── */
+.ouverture-a { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 4fr); gap: clamp(2rem, 6vw, 6rem); align-items: end; padding-block: clamp(1.5rem, 4vw, 3.5rem); }
+.ouverture-a .chapo { margin-top: 1.4rem; }
+.ouverture-a .espece { display: block; grid-area: auto; margin: 0; }
+.ouverture-a .espece img { max-height: 21rem; margin-inline: auto; }
+.fil { color: var(--doux); }
+.billet-ouverture { max-height: 80svh; object-fit: cover; }
+main.cadre { counter-reset: figure; }
+.photos figcaption::before { counter-increment: figure; content: "Fig. " counter(figure) "  "; white-space: pre; font-style: italic; color: var(--accent); }
+:lang(de) .photos figcaption::before { content: "Abb. " counter(figure) "  "; }
+.billet-pied { border-top: 1px solid var(--trait); }
+
+@media (max-width: 54rem) {
+  .hero { min-height: 0; }
+  .planche { grid-template-columns: minmax(0, 1fr); gap: 0.5rem; }
+  .annotee { order: -1; margin-top: 1rem; padding: 22% 4% 5%; }
+  .note { width: 12ch; font-size: 0.8125rem; translate: 0 -2px; }
+  .note:nth-of-type(n + 4), .annotee line:nth-of-type(n + 4) { display: none; }
+  .legende-planche { margin-top: 2rem; }
+  .legende-planche span { margin: 0; }
+  .espece:nth-child(n) { grid-column: span 6; }
+  .e-noir:nth-child(n), .e-roux:nth-child(n) { grid-column: span 12; }
+  .e-noir img, .e-roux img, .e-gris img { max-height: 17rem; }
+  .e-tigre img, .e-livres img, .e-chora img, .e-chaton img { max-height: 15rem; }
+  .telephone { width: 14rem; }
+  .ouverture-a { grid-template-columns: minmax(0, 1fr); }
+  .ouverture-a .espece { display: none; }
+  .fin { padding-top: 9rem; }
+  .dormeur { width: 14rem; top: -7.75rem; right: 4%; }
+  .fin .cadre::before { margin-bottom: 4rem; }
+}

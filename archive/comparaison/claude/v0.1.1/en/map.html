@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Istanbul cat map, Tourismeow</title>
+  <meta name="description" content="Where to see cats in Istanbul: neighbourhoods, mosques, parks and quays, plus places to eat and the best views.">
+  <link rel="canonical" href="https://tourismeow.com/en/map.html">
+  <link rel="alternate" hreflang="fr" href="https://tourismeow.com/fr/carte.html">
+  <link rel="alternate" hreflang="en" href="https://tourismeow.com/en/map.html">
+  <link rel="alternate" hreflang="de" href="https://tourismeow.com/de/karte.html">
+  <link rel="alternate" hreflang="x-default" href="https://tourismeow.com/en/map.html">
+  <meta name="theme-color" content="#FFFFFF">
+  <link rel="icon" href="../images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700&family=Yeseva+One&display=swap">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="page-carte">
+  <header>
+    <div class="entete"><a class="marque" href="./">Tourismeow</a><nav class="menu" aria-label="Main menu"><a href="./#carnets">Travel notes</a><a href="./map.html">Map</a></nav><nav class="langues" aria-label="Languages"><a href="../fr/carte.html" lang="fr" hreflang="fr">Français</a> <a href="../de/karte.html" lang="de" hreflang="de">Deutsch</a></nav></div>
+    <div class="carte-titre"><h1>The cats of Istanbul</h1><div id="filtres" class="filtres" role="group" aria-label="Places to show"></div></div>
+  </header>
+  <main class="carte-corps">
+    <div id="carte" role="region" aria-label="Interactive map of Istanbul"><noscript><p>The map needs JavaScript to load.</p></noscript></div>
+    <nav id="liste" class="carte-liste" aria-label="List of places"></nav>
+  </main>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script src="../js/lieux.js"></script>
+  <script src="../js/carte.js"></script>
+</body>
+</html>

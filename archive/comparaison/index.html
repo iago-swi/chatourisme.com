@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Chatourisme, comparaison des designs</title>
+<style>
+*{box-sizing:border-box;margin:0}
+:root{--encre:#1b2023;--gris:#566066;--fond:#f4f5f5;--trait:#d3d8da;--bord:clamp(16px,2.4vw,40px)}
+body{font:16px/1.45 system-ui,"Segoe UI",sans-serif;color:var(--encre);background:var(--fond)}
+header{padding:var(--bord) var(--bord) 20px}
+h1{font-size:25px;font-weight:600;letter-spacing:-.01em}
+header p,article p{color:var(--gris)}
+main{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 clamp(16px,2vw,32px);padding:0 var(--bord) 64px;align-items:start}
+h2{position:sticky;top:0;z-index:2;font-size:19px;font-weight:600;padding:12px 0 11px;margin-bottom:18px;background:var(--fond);border-bottom:1px solid var(--encre)}
+article{margin-bottom:36px}
+.vue{position:relative;display:block;aspect-ratio:1440/860;overflow:hidden;background:#fff;outline:1px solid var(--trait)}
+.vue:hover{outline:2px solid var(--encre)}
+.vue img{display:block;width:100%;height:100%;object-fit:cover;object-position:top}
+.vue iframe{position:absolute;inset:0 auto auto 0;width:1440px;height:860px;border:0;transform-origin:0 0;pointer-events:none}
+h3{font-size:17px;font-weight:600;margin-top:12px}
+article p{font-size:15px}
+.liens{display:flex;flex-wrap:wrap;gap:4px 18px;margin-top:6px}
+.liens a,button{font:inherit;font-size:15px;color:var(--encre);background:none;border:0;padding:0;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+.liens a:hover,button:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid #2f6fd0;outline-offset:3px}
+.vide{aspect-ratio:1440/860;display:grid;place-items:center;padding:16px;text-align:center;color:var(--gris);border:1px dashed #a9b2b6}
+dialog{margin:auto;border:0;padding:14px 14px 16px;background:var(--encre);color:#fff;border-radius:22px;max-height:none}
+dialog::backdrop{background:#000a}
+.tete{display:flex;justify-content:space-between;gap:16px;padding:0 6px 10px;font-size:15px}.tete button{color:#fff}
+dialog iframe{display:block;width:390px;max-width:calc(100vw - 48px);height:min(800px,calc(100vh - 110px));border:0;border-radius:10px;background:#fff}
+/* Sur téléphone, une colonne par écran : on glisse de l'une à l'autre */
+@media (max-width:820px){
+  main{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:var(--bord)}
+  main>section{flex:0 0 82vw;scroll-snap-align:start}
+  h2{position:static}
+}
+</style>
+</head>
+<body>
+<header>
+  <h1>Chatourisme, trois IA, un seul site</h1>
+  <p>Les designs proposés par Claude, ChatGPT et Gemini à partir des mêmes photos. Cliquez sur un aperçu pour l’ouvrir.</p>
+</header>
+<main>
+  <section id="claude"><h2>Claude</h2></section>
+  <section id="chatgpt"><h2>ChatGPT</h2></section>
+  <section id="gemini"><h2>Gemini</h2></section>
+</main>
+<dialog id="mobile" aria-labelledby="mt"><div class="tete"><span id="mt"></span><button type="button" id="fermer">Fermer</button></div><iframe id="mi" title="Aperçu mobile"></iframe></dialog>
+
+<script>
+// Mes designs : la 1.0 retenue, puis les versions 0.1 et 0.1.1 et les quatre sites 0.2
+const CLAUDE = [
+  { page: "claude/v1.0/fr/index.html",        image: "claude/apercus/v10.jpg", titre: "1.0 La version retenue",    note: "L’affiche, avec le pied de page animé et les carnets en planches." },
+  { page: "claude/v0.1/fr/index.html",        image: "claude/apercus/v01.jpg", titre: "0.1 L’affiche illustrée",   note: "Le site complet, en trois langues." },
+  { page: "claude/v0.1.1/fr/index.html",      image: "claude/apercus/v011.jpg", titre: "0.1.1 L’affiche, en plus fin", note: "Le site complet, redessiné et animé." },
+  { page: "claude/v0.2/a/fr/index.html",      image: "claude/apercus/v02a.jpg", titre: "0.2 A. Le guide de terrain", note: "Le site complet. Dix chats en planches naturalistes." },
+  { page: "claude/v0.2/b/fr/index.html",      image: "claude/apercus/v02b.jpg", titre: "0.2 B. L’heure des chats",   note: "Le site complet. Faites glisser le soleil, la page change de ciel." },
+  { page: "claude/v0.2/c/fr/index.html",      image: "claude/apercus/v02c.jpg", titre: "0.2 C. Le film",             note: "Le site complet. Six séquences filmées, légendes en sous-titres." },
+  { page: "claude/v0.2/d/fr/index.html",      image: "claude/apercus/v02d.jpg", titre: "0.2 D. La carte marine",     note: "Le site complet. La route se trace pendant la lecture." }
+];
+
+// ChatGPT et Gemini : déposer 1.html, 2.html… ou 1.jpg, 2.png… dans leur dossier (voir LISEZ-MOI.txt).
+// Facultatif : un titre par numéro, par exemple  chatgpt: { 1: "Le carnet", 2: "La galerie" }
+const TITRES = {
+  chatgpt: {},
+  gemini: {}
+};
+const MAX = 8;
+
+const el = (nom, props = {}, ...enfants) => { const e = Object.assign(document.createElement(nom), props); e.append(...enfants); return e; };
+
+function carte({ page, image, titre, note }) {
+  const cible = page || image;
+  const vue = el("a", { className: "vue", href: cible });
+  if (image) vue.append(el("img", { src: image, alt: "Aperçu : " + titre, loading: "lazy" }));
+  else {
+    vue.setAttribute("aria-label", "Ouvrir " + titre);
+    const f = el("iframe", { src: page, loading: "lazy", tabIndex: -1, title: "Aperçu : " + titre });
+    vue.append(f);
+    new ResizeObserver(() => { f.style.transform = `scale(${vue.clientWidth / 1440})`; }).observe(vue);
+  }
+  const liens = el("p", { className: "liens" }, el("a", { href: cible, textContent: "Ouvrir en grand" }));
+  if (page) liens.append(el("button", { type: "button", textContent: "Voir en mobile", onclick: () => ouvrirMobile(page, titre) }));
+  return el("article", {}, vue, el("h3", { textContent: titre }), ...(note ? [el("p", { textContent: note })] : []), liens);
+}
+
+const mobile = document.getElementById("mobile"), cadre = document.getElementById("mi");
+function ouvrirMobile(page, titre) { cadre.src = page; document.getElementById("mt").textContent = titre; mobile.showModal(); }
+document.getElementById("fermer").onclick = () => mobile.close();
+mobile.onclick = e => { if (e.target === mobile) mobile.close(); };
+mobile.onclose = () => { cadre.src = "about:blank"; };
+
+async function trouverPage(base) {
+  for (const url of [base + ".html", base + "/index.html"]) {
+    try {
+      const r = await fetch(url);
+      if (r.ok) return { url, titre: new DOMParser().parseFromString(await r.text(), "text/html").title.trim() };
+    } catch { /* page ouverte sans serveur : seules les images peuvent être détectées */ }
+  }
+}
+async function trouverImage(base) {
+  for (const ext of ["jpg", "png", "webp"]) {
+    const ok = await new Promise(f => { const i = new Image(); i.onload = () => f(true); i.onerror = () => f(false); i.src = `${base}.${ext}`; });
+    if (ok) return `${base}.${ext}`;
+  }
+}
+async function remplir(ia, nom) {
+  const section = document.getElementById(ia);
+  const trouves = await Promise.all(Array.from({ length: MAX }, async (_, k) => {
+    const n = k + 1, [page, image] = await Promise.all([trouverPage(`${ia}/${n}`), trouverImage(`${ia}/${n}`)]);
+    return page || image ? { page: page?.url, image, titre: TITRES[ia][n] || page?.titre || `Design ${n}` } : null;
+  }));
+  const designs = trouves.filter(Boolean);
+  designs.forEach(d => section.append(carte(d)));
+  if (!designs.length) section.append(el("p", { className: "vide", textContent: `Les designs de ${nom} arrivent bientôt.` }));
+}
+
+CLAUDE.forEach(d => document.getElementById("claude").append(carte(d)));
+remplir("chatgpt", "ChatGPT");
+remplir("gemini", "Gemini");
+</script>
+</body>
+</html>

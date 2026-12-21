@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>La carte des chats d’Istanbul, Chatourisme</title>
+  <meta name="description" content="Où voir des chats à Istanbul : quartiers, mosquées, parcs et quais, avec des adresses pour manger et les plus belles vues.">
+  <link rel="canonical" href="https://tourismeow.com/fr/carte.html">
+  <link rel="alternate" hreflang="fr" href="https://tourismeow.com/fr/carte.html">
+  <link rel="alternate" hreflang="en" href="https://tourismeow.com/en/map.html">
+  <link rel="alternate" hreflang="de" href="https://tourismeow.com/de/karte.html">
+  <link rel="alternate" hreflang="x-default" href="https://tourismeow.com/en/map.html">
+  <meta name="theme-color" content="#F5F0DC">
+  <link rel="icon" href="../../commun/images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400..600;1,400..600&display=swap">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+  <link rel="stylesheet" href="../../commun/css/base.css">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="page-carte">
+
+  <header>
+    <div class="entete"><a class="marque" href="./">Chatourisme</a><nav class="menu" aria-label="Menu principal"><a href="./#carnets">Routes</a><a href="./carte.html">Carte</a></nav><nav class="langues" aria-label="Langues"><a href="../en/map.html" lang="en" hreflang="en">English</a> <a href="../de/karte.html" lang="de" hreflang="de">Deutsch</a></nav></div>
+    <div class="carte-titre"><h1>Les chats d’Istanbul</h1><div id="filtres" class="filtres" role="group" aria-label="Lieux à afficher"></div></div>
+  </header>
+  <main class="carte-corps">
+    <div id="carte" role="region" aria-label="Carte interactive d’Istanbul"><noscript><p>La carte a besoin de JavaScript pour s’afficher.</p></noscript></div>
+    <nav id="liste" class="carte-liste" aria-label="Liste des lieux"></nav>
+  </main>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+<script src="../../commun/js/lieux.js"></script>
+<script src="../../commun/js/carte.js"></script>
+<script src="../js/design.js"></script>
+</body>
+</html>

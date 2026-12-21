@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chatourisme, les designs à comparer</title>
+<style>
+*{box-sizing:border-box;margin:0}
+body{padding:clamp(24px,4vw,56px);font:16px/1.5 system-ui,"Segoe UI",sans-serif;color:#1b2023;background:#f4f5f5}
+h1{font-size:27px;font-weight:600;letter-spacing:-.01em}
+h2{font-size:19px;font-weight:600;margin:48px 0 18px}
+h3{font-size:18px;font-weight:600;margin-top:14px}
+p{color:#525b60}a{color:inherit}
+.grille{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:40px 32px}
+.ancien{max-width:560px}
+img{display:block;width:100%;height:auto;outline:1px solid #0002;transition:outline-color .15s}
+article>a:hover img{outline:2px solid #1b2023}
+.liens{display:flex;gap:20px;margin-top:8px}
+.liens a,button{font:inherit;color:#1b2023;background:none;border:0;padding:0;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+.liens a:hover,button:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid #2f6fd0;outline-offset:3px}
+dialog{margin:auto;border:0;padding:14px 14px 16px;background:#1b2023;color:#fff;border-radius:22px;max-height:none}
+dialog::backdrop{background:#000a}
+.tete{display:flex;justify-content:space-between;gap:16px;padding:0 6px 10px;font-size:15px}.tete button{color:#fff}
+iframe{display:block;width:390px;max-width:calc(100vw - 48px);height:min(800px,calc(100vh - 110px));border:0;border-radius:10px;background:#fff}
+</style>
+</head>
+<body>
+<h1>Les designs à comparer</h1>
+<p>Cinq pistes pour le même site. Cliquez sur une image pour l’ouvrir.</p>
+
+<h2>Version 0.2, quatre maquettes d’accueil</h2>
+<div class="grille">
+<article>
+  <a href="a-guide-de-terrain.html"><img src="apercus/a.jpg" width="1440" height="860" alt="Aperçu : A. Le guide de terrain"></a>
+  <h3>A. Le guide de terrain</h3>
+  <p>Une planche naturaliste par chat, annotée avec sérieux.</p>
+  <p class="liens"><a href="a-guide-de-terrain.html">Ouvrir en grand</a> <button type="button" data-u="a-guide-de-terrain.html" data-t="A. Le guide de terrain">Voir en mobile</button></p>
+</article>
+<article>
+  <a href="b-heure-des-chats.html"><img src="apercus/b.jpg" width="1440" height="860" alt="Aperçu : B. L’heure des chats"></a>
+  <h3>B. L’heure des chats</h3>
+  <p>S’ouvre à l’heure d’Istanbul. Faites glisser le soleil pour changer de photo.</p>
+  <p class="liens"><a href="b-heure-des-chats.html">Ouvrir en grand</a> <button type="button" data-u="b-heure-des-chats.html" data-t="B. L’heure des chats">Voir en mobile</button></p>
+</article>
+<article>
+  <a href="c-film.html"><img src="apercus/c.jpg" width="1440" height="860" alt="Aperçu : C. Le film"></a>
+  <h3>C. Le film</h3>
+  <p>Le chat du tram, en boucle et sous-titré.</p>
+  <p class="liens"><a href="c-film.html">Ouvrir en grand</a> <button type="button" data-u="c-film.html" data-t="C. Le film">Voir en mobile</button></p>
+</article>
+<article>
+  <a href="d-carte-marine.html"><img src="apercus/d.jpg" width="1440" height="860" alt="Aperçu : D. La carte marine"></a>
+  <h3>D. La carte marine</h3>
+  <p>La vraie route du 18 décembre. Survolez une escale.</p>
+  <p class="liens"><a href="d-carte-marine.html">Ouvrir en grand</a> <button type="button" data-u="d-carte-marine.html" data-t="D. La carte marine">Voir en mobile</button></p>
+</article>
+</div>
+
+<h2>Version 0.1, le site complet</h2>
+<article class="ancien">
+  <a href="../versions/v0.1/fr/index.html"><img src="apercus/v01.jpg" width="1440" height="860" alt="Aperçu : L’affiche illustrée"></a>
+  <h3>L’affiche illustrée</h3>
+  <p>Accueil, carte et trois billets, en trois langues.</p>
+  <p class="liens"><a href="../versions/v0.1/fr/index.html">Ouvrir en grand</a> <button type="button" data-u="../versions/v0.1/fr/index.html" data-t="L’affiche illustrée">Voir en mobile</button></p>
+</article>
+
+<dialog id="d" aria-labelledby="dt"><div class="tete"><span id="dt"></span><button type="button" id="f">Fermer</button></div><iframe id="i" title="Aperçu mobile"></iframe></dialog>
+<script>
+const d=document.getElementById("d"),i=document.getElementById("i");
+document.querySelectorAll("[data-u]").forEach(b=>b.onclick=()=>{i.src=b.dataset.u;document.getElementById("dt").textContent=b.dataset.t;d.showModal()});
+document.getElementById("f").onclick=()=>d.close();
+d.onclick=e=>{if(e.target===d)d.close()};d.onclose=()=>i.src="about:blank";
+</script>
+</body>
+</html>

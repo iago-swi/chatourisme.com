@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tourismeow</title>
+  <meta name="description" content="Travelling to see cats. Voyager pour voir des chats. Reisen zu den Katzen.">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="alternate" hreflang="fr" href="https://tourismeow.com/fr/">
+  <link rel="alternate" hreflang="en" href="https://tourismeow.com/en/">
+  <link rel="alternate" hreflang="de" href="https://tourismeow.com/de/">
+  <link rel="alternate" hreflang="x-default" href="https://tourismeow.com/en/">
+  <link rel="stylesheet" href="css/style.css">
+  <script>
+    // Première langue du navigateur disponible ici, sinon anglais.
+    const dispo = ["en", "fr", "de"];
+    const langue = navigator.languages.map(l => l.slice(0, 2)).find(l => dispo.includes(l)) || "en";
+    location.replace(langue + "/");
+  </script>
+</head>
+<body class="choix">
+  <h1>Tourismeow</h1>
+  <p><a href="en/" lang="en">English</a> <a href="fr/" lang="fr">Français</a> <a href="de/" lang="de">Deutsch</a></p>
+</body>
+</html>

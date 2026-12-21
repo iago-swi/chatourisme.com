@@ -1,0 +1,411 @@
+:root {
+  /* Couchant sur le Bosphore, bleus et turquoise des faïences d'Iznik */
+  --ciel: #F9BFB2;
+  --soleil: #FFE6BD;
+  --collines: #E294A0;
+  --ville: #8A5A8C;
+  --mer: #1D66A6;
+  --turquoise: #45B8B0;
+  --nuit: #151F52;
+  --roux: #F08A35;
+  --roux-fonce: #C4571C;
+  --blanc: #FFFFFF;
+  --brume: #D5E8F1;
+
+  --titre: "Yeseva One", "Georgia", serif;
+  --texte: "Alegreya Sans", "Gill Sans", "Trebuchet MS", sans-serif;
+  --marge: clamp(1.25rem, 5vw, 5.5rem);
+  --souffle: clamp(5rem, 11vw, 10rem);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+body, h1, h2, h3, p, ul, dl, dd, figure { margin: 0; }
+
+body {
+  font-family: var(--texte);
+  font-size: clamp(1.2rem, 1.05rem + 0.5vw, 1.45rem);
+  line-height: 1.5;
+  color: var(--nuit);
+  background: var(--blanc);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+h1, h2, h3 { font-family: var(--titre); font-weight: 400; text-wrap: balance; }
+h2 { font-size: clamp(2.5rem, 5.6vw, 5rem); line-height: 1.04; letter-spacing: -0.01em; }
+h3 { font-size: clamp(1.5rem, 2.2vw, 2rem); line-height: 1.2; }
+p { text-wrap: pretty; max-width: 34em; }
+
+.cadre { max-width: 90rem; margin-inline: auto; padding-inline: var(--marge); }
+.defs { position: absolute; width: 0; height: 0; }
+
+/* ── Décor partagé ─────────────────────────────────────────── */
+.d-astre { fill: var(--c-astre); }
+.d-loin { fill: var(--c-loin); }
+.d-ville { fill: var(--c-ville); }
+.d-mer { fill: var(--c-mer); }
+.d-reflet { fill: var(--c-reflet); }
+.d-reflet-astre { fill: var(--c-astre); }
+.d-bateau { fill: var(--c-bateau); }
+.d-cheminee { fill: var(--roux); }
+.d-hublots { fill: var(--c-hublots); }
+
+/* ── Hero ──────────────────────────────────────────────────── */
+.hero {
+  --c-astre: var(--soleil);
+  --c-loin: var(--collines);
+  --c-ville: var(--ville);
+  --c-mer: var(--mer);
+  --c-reflet: var(--turquoise);
+  --c-bateau: var(--blanc);
+  --c-hublots: var(--nuit);
+  position: relative;
+  z-index: 1;
+  height: 100svh;
+  min-height: 40rem;
+  max-height: 70rem;
+  background: var(--ciel);
+}
+.hero-decor, .fin-decor { position: absolute; inset: 0; width: 100%; height: 100%; }
+.hero-texte { position: relative; padding: clamp(1.25rem, 3.5vh, 2.5rem) var(--marge) 0; }
+.hero h1 {
+  font-size: clamp(3rem, min(14.6vw, 24svh), 15rem);
+  line-height: 1;
+  letter-spacing: -0.025em;
+  margin-left: -0.04em;
+}
+.hero-accroche {
+  font-size: clamp(1.25rem, 1.9vw, 1.8rem);
+  font-weight: 500;
+  line-height: 1.35;
+  max-width: 28em;
+  margin-top: 0.6em;
+}
+
+.cachet {
+  position: absolute;
+  right: calc(var(--marge) + 1vw);
+  top: calc(100% - 3.5rem);
+  width: clamp(8.5rem, 12vw, 12rem);
+  transform: rotate(-12deg);
+}
+.cachet circle { fill: none; stroke: var(--nuit); stroke-width: 3; }
+.cachet text { fill: var(--nuit); }
+.cachet-tour { font: 500 17px var(--texte); }
+.cachet-patte { fill: var(--nuit); }
+
+.chat-hero {
+  --h: min(62vh, 40rem);
+  position: absolute;
+  right: 21%;
+  bottom: calc(var(--h) * -170 / 640);
+  height: var(--h);
+  overflow: visible;
+}
+.roux, .roux-plein { fill: var(--roux); }
+.rayures { fill: none; stroke: var(--roux-fonce); stroke-width: 12; stroke-linecap: round; }
+.rayures.fines { stroke-width: 8; }
+.rayures.contour { stroke-width: 5; stroke-linejoin: round; }
+.moustaches { stroke: var(--blanc); stroke-width: 2.5; stroke-linecap: round; }
+.queue-poil, .queue-anneaux { fill: none; stroke-width: 36; }
+.queue-poil { stroke: var(--roux); stroke-linecap: round; }
+.queue-anneaux { stroke: var(--roux-fonce); stroke-dasharray: 12 26; stroke-dashoffset: -60; }
+
+.queue { transform-origin: 270px 462px; animation: queue 5s ease-in-out infinite; }
+.oreille { transform-origin: 156px 100px; animation: oreille 9s linear infinite; }
+@keyframes queue { 0%, 100% { transform: rotate(5deg); } 50% { transform: rotate(-9deg); } }
+@keyframes oreille { 0%, 92%, 96%, 100% { transform: none; } 94%, 98% { transform: rotate(-9deg); } }
+
+/* ── Il manquait un mot ────────────────────────────────────── */
+.mot { background: var(--nuit); color: var(--blanc); padding-block: var(--souffle); }
+.intro { font-size: 1.2em; margin-top: 0.8em; max-width: 24em; }
+
+.tourismes { list-style: none; padding: 0; margin-block: clamp(3rem, 6vw, 5.5rem); }
+.tourismes li {
+  display: flex;
+  align-items: baseline;
+  gap: 0 clamp(1.5rem, 4vw, 4rem);
+  font-size: clamp(2rem, 5vw, 4.6rem);
+  line-height: 1.22;
+}
+.nom { display: flex; font-family: var(--titre); }
+.nom > :first-child { width: 3.95em; text-align: right; color: var(--turquoise); }
+.but { font-size: max(0.42em, 1.15rem); color: var(--brume); }
+.tourismes .chat .nom > :first-child, .tourismes .chat b { color: var(--roux); font-weight: 400; }
+.tourismes .chat .but { color: var(--blanc); font-weight: 700; }
+
+.definition { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem clamp(2rem, 6vw, 6rem); }
+
+/* ── Sortir les chats de l'écran ───────────────────────────── */
+.ecran { background: var(--ciel); padding-block: var(--souffle); }
+.ecran-grille {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: clamp(2rem, 6vw, 6rem);
+  align-items: center;
+}
+.ecran h2 + p { margin-top: 1.5em; }
+.ecran p + p { margin-top: 1em; }
+.ecran h3 { margin: 2em 0 0.5em; }
+.telephone { width: 100%; max-height: 42rem; }
+.tel-coque, .tel-tache { fill: var(--nuit); }
+.tel-ecran { fill: var(--turquoise); }
+.tel-coeur { fill: var(--blanc); }
+.tel-chat, .tel-pattes { fill: var(--blanc); }
+.tel-rose { fill: var(--collines); }
+.tel-yeux { fill: var(--roux); }
+.tel-pupilles { fill: var(--nuit); }
+.tel-trait { fill: none; stroke: var(--nuit); stroke-width: 3.5; stroke-linecap: round; stroke-linejoin: round; }
+.tel-queue { fill: none; stroke: var(--blanc); stroke-width: 34; stroke-linecap: round; }
+.tel-queue-bout { fill: none; stroke: var(--nuit); stroke-width: 34; stroke-linecap: round; }
+
+/* ── Première escale ───────────────────────────────────────── */
+.escale { padding-block: var(--souffle); }
+.escale-grille {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: clamp(2.5rem, 6vw, 6rem);
+  align-items: start;
+}
+.escale h2 + p { margin-top: 1.5em; }
+.escale dl { margin-block: 2em; }
+.escale dt { font-family: var(--titre); font-size: 1.25em; line-height: 1.25; }
+.escale dd { margin-bottom: 1em; }
+.carte svg { display: block; width: 100%; background: var(--mer); }
+.terre { fill: var(--brume); }
+.eaux { fill: var(--blanc); font: 500 28px var(--texte); }
+.pattes { fill: var(--roux-fonce); }
+.lieux { fill: var(--nuit); font: 400 31px var(--titre); }
+.carte figcaption { margin-top: 0.75em; font-size: 0.9em; }
+
+/* ── Le premier billet ─────────────────────────────────────── */
+.premier { background: var(--nuit); color: var(--blanc); }
+.premier-grille { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 6fr); gap: clamp(2rem, 6vw, 6rem); align-items: center; padding-block: clamp(3rem, 6vw, 6rem); }
+.premier img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; object-position: 50% 12%; }
+.premier p { margin-top: 1.2em; }
+.premier .bouton { background: var(--roux); color: var(--nuit); }
+.premier .bouton:hover { background: var(--soleil); }
+
+.autres-billets { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(2rem, 6vw, 6rem); padding-bottom: clamp(3rem, 6vw, 6rem); }
+.carte-billet { color: inherit; text-decoration: none; }
+.premier .carte-billet img { aspect-ratio: 4 / 3; object-position: 50% 45%; }
+.carte-billet h3 { margin-top: 0.8em; font-size: clamp(1.6rem, 2.6vw, 2.4rem); }
+.carte-billet:hover h3 { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 0.15em; }
+.premier .carte-billet p { margin-top: 0.4em; }
+
+/* ── Aborder un inconnu ────────────────────────────────────── */
+.approche { background: var(--brume); padding-block: var(--souffle); }
+.approche-grille { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 2rem clamp(2rem, 6vw, 6rem); }
+.approche p + p { margin-top: 1.2em; }
+
+/* ── Fin : le même décor, la nuit ──────────────────────────── */
+.fin {
+  --c-astre: #F3E9C9;
+  --c-loin: #26387F;
+  --c-ville: #0F1740;
+  --c-mer: #1A3F85;
+  --c-reflet: #3567B0;
+  --c-bateau: #B9CBE8;
+  --c-hublots: #FFD27A;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: min(100svh, 60rem);
+  color: var(--blanc);
+  background: #314A9B;
+}
+.fin-texte { position: relative; width: 100%; padding-top: clamp(3rem, 7vw, 6rem); padding-bottom: 22rem; }
+.fin h2 { font-size: clamp(3.2rem, 11vw, 10.5rem); line-height: 1; letter-spacing: -0.02em; }
+.fin-texte p { margin-top: 0.9em; font-size: 1.15em; }
+.fin-mur { position: relative; background: var(--nuit); padding-block: 1.5rem; }
+.fin-mur p { max-width: 90rem; font-size: 1rem; }
+.chat-dort {
+  position: absolute;
+  right: 14%;
+  bottom: 100%;
+  width: clamp(15rem, 30vw, 27rem);
+  margin-bottom: calc(clamp(15rem, 30vw, 27rem) * -14 / 520);
+}
+.chat-dort .queue-poil, .chat-dort .queue-anneaux { stroke-width: 30; }
+.dort-trait { fill: none; stroke: var(--nuit); stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; }
+.dort-nez { fill: var(--nuit); }
+
+/* ── Écrans larges et bas : le décor descend pour laisser la place au texte ── */
+@media (min-width: 52.01rem) {
+  .hero-decor, .fin-decor {
+    --descente: max(0px, 40vw - 72.5svh + 1rem);
+    translate: 0 var(--descente);
+    clip-path: inset(0 0 var(--descente) 0);
+  }
+}
+
+/* ── Petits écrans ─────────────────────────────────────────── */
+@media (max-width: 52rem) {
+  .ecran-grille, .escale-grille, .premier-grille, .autres-billets, .approche-grille, .definition { grid-template-columns: minmax(0, 1fr); }
+  .telephone { max-height: 25rem; }
+  .ecran-grille > :last-child { order: -1; }
+  .hero h1 { font-size: max(3rem, 14.6vw); }
+  .chat-hero { --h: min(50vh, 26rem); right: 2%; }
+  /* Cadre sur la mosquée, avec l'astre derrière elle et sans le ferry */
+  .hero-decor, .fin-decor { width: auto; aspect-ratio: 16 / 9; right: auto; left: 50%; translate: -27%; }
+  .hero, .fin { overflow-x: clip; }
+  .d-astre, .d-reflet-astre { transform: translate(-620px, -40px); }
+  .d-reflet-astre { transform: translateX(-620px); }
+  .d-bateau, .d-cheminee, .d-hublots { display: none; }
+  .cachet { right: auto; left: var(--marge); top: calc(100% + 1.25rem); }
+  .tourismes li { flex-direction: column; font-size: clamp(1.9rem, 10vw, 3.6rem); margin-bottom: 0.45em; line-height: 1.1; }
+  .nom > :first-child { width: 3.8em; }
+  .but { padding-left: 3.8em; }
+  .chat-dort { right: 6%; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .queue, .oreille { animation: none; }
+}
+
+/* Le titre de fin s'aligne sur celui du hero */
+.fin .cadre { max-width: none; }
+
+/* ── Page carte ────────────────────────────────────────────── */
+.bouton {
+  display: inline-block;
+  margin-top: 1.25rem;
+  padding: 0.6em 1.3em 0.7em;
+  background: var(--nuit);
+  color: var(--blanc);
+  font-weight: 700;
+  text-decoration: none;
+  border-radius: 2em;
+}
+.bouton:hover { background: var(--mer); }
+:focus-visible { outline: 3px solid var(--roux); outline-offset: 3px; }
+
+.page-carte { display: flex; flex-direction: column; height: 100svh; font-size: 1.15rem; }
+.carte-entete {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.5rem 1.6rem;
+  padding: 0.9rem var(--marge) 1rem;
+  background: var(--nuit);
+  color: var(--blanc);
+}
+.marque { margin-right: 0; color: var(--ciel); font-family: var(--titre); font-size: 1.3rem; text-decoration: none; }
+.marque:hover { text-decoration: underline; }
+.carte-entete h1 { font-size: clamp(1.6rem, 2.6vw, 2.3rem); line-height: 1.1; }
+.filtres { display: flex; flex-wrap: wrap; gap: 0.4rem 1.1rem; flex-basis: 100%; font-size: 1.05rem; }
+.carte-entete .langues { margin-left: auto; }
+.filtre { display: flex; align-items: center; gap: 0.45em; cursor: pointer; }
+.filtre input { width: 1.15em; height: 1.15em; margin: 0; accent-color: var(--teinte); }
+.filtre-chats, .repere-chats { --teinte: var(--roux); }
+.filtre-manger, .repere-manger { --teinte: #E0566F; }
+.filtre-vue, .repere-vue { --teinte: var(--turquoise); }
+.filtre-visiter, .repere-visiter { --teinte: #A77BC9; }
+.filtre::after { content: ""; width: 0.7em; height: 0.7em; border-radius: 50%; background: var(--teinte); }
+
+.carte-corps { flex: 1; min-height: 0; display: grid; grid-template-columns: minmax(0, 1fr) 21rem; }
+#carte { min-height: 20rem; background: var(--brume); font-family: var(--texte); }
+.carte-liste { overflow-y: auto; padding: 1.25rem 1.5rem 2rem; }
+.carte-liste h2 { font-size: 1.5rem; margin-bottom: 0.4rem; }
+.carte-liste section + section { margin-top: 1.75rem; }
+.carte-liste ul { list-style: none; padding: 0; }
+.carte-liste button {
+  width: 100%;
+  padding: 0.35rem 0;
+  border: 0;
+  background: none;
+  color: var(--nuit);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+.carte-liste button:hover { color: var(--roux-fonce); text-decoration: underline; }
+
+.repere { border-radius: 50%; background: var(--teinte); border: 2px solid var(--blanc); box-shadow: 0 1px 4px rgb(21 31 82 / 0.5); }
+.repere-chats { display: grid; place-items: center; border-color: var(--nuit); }
+.repere-chats svg { width: 68%; fill: var(--nuit); }
+.repere-a-verifier { background: var(--blanc); border: 3px dashed var(--teinte); }
+.repere-chats.repere-a-verifier svg { fill: var(--roux-fonce); }
+.carte-liste small { font-size: 0.82em; color: #59618A; white-space: nowrap; }
+.a-verifier { font-style: italic; }
+.leaflet-container .leaflet-popup-content { font: 400 1.05rem/1.4 var(--texte); color: var(--nuit); }
+.leaflet-popup-content h3 { font-size: 1.3rem; }
+.leaflet-container .leaflet-popup-content p { margin: 0.4em 0; }
+.leaflet-container .leaflet-popup-content a { color: var(--mer); font-weight: 500; }
+
+@media (max-width: 52rem) {
+  .page-carte { height: auto; }
+  .carte-corps { display: block; }
+  #carte { height: 62svh; }
+  .carte-liste { padding-inline: var(--marge); }
+  .carte-liste ul { columns: 2; column-gap: 1.5rem; }
+  .carte-liste li { break-inside: avoid; }
+}
+
+/* ── Langues ───────────────────────────────────────────────── */
+.langues { display: flex; gap: 1.1em; font-size: 1.05rem; font-weight: 500; }
+.langues a { color: inherit; text-underline-offset: 0.2em; }
+.hero .langues { position: absolute; z-index: 1; top: 0.7rem; right: var(--marge); }
+:lang(en) .tourismes .nom > :last-child { min-width: 6.08em; }
+:lang(de) .tourismes .nom > :last-child { min-width: 5.79em; }
+@media (max-width: 52rem) {
+  /* « tourismeow » dépasse à droite : on resserre la colonne des préfixes */
+  :lang(en) .tourismes li { font-size: clamp(1.75rem, 9.4vw, 3.6rem); }
+  :lang(en) .tourismes .nom > :first-child { width: 2.85em; }
+  :lang(de) .tourismes li { font-size: clamp(1.7rem, 9vw, 3.6rem); }
+  :lang(de) .tourismes .nom > :first-child { width: 3.6em; }
+  :lang(de) .tourismes .nom > :last-child { min-width: 0; }
+  :lang(en) .tourismes .nom > :last-child { min-width: 0; }
+}
+.choix { display: grid; place-content: center; min-height: 100svh; text-align: center; background: var(--ciel); }
+.choix h1 { font-size: clamp(3rem, 12vw, 9rem); }
+.choix a { color: inherit; margin-inline: 0.6em; }
+
+/* ── Billets de blog ───────────────────────────────────────── */
+.billet-entete { position: relative; display: flex; flex-direction: column; justify-content: space-between; min-height: min(88svh, 54rem); background: var(--nuit); color: var(--blanc); }
+.billet-entete > :not(img) { position: relative; padding-inline: var(--marge); }
+.billet-ouverture { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 30% 45%; }
+.billet-barre { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; padding-block: 1rem 3rem; background: linear-gradient(rgb(21 31 82 / 0.6), transparent); }
+.billet-entete .marque { color: var(--blanc); font-size: 1.6rem; }
+.billet-titre { padding-block: 9rem clamp(1.5rem, 4vw, 3.5rem); background: linear-gradient(transparent, rgb(21 31 82 / 0.85)); }
+.billet h1 { font-size: clamp(2.7rem, 7.4vw, 7rem); line-height: 1.02; max-width: 12em; }
+.chapo { font-size: 1.25em; padding-top: clamp(2.5rem, 6vw, 5rem); max-width: 32em; }
+
+.etape { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: 1.5rem clamp(2rem, 5vw, 5rem); margin-top: clamp(4rem, 9vw, 8rem); }
+.etape-texte { align-self: start; position: sticky; top: 2rem; }
+.etape h2 { font-size: clamp(1.9rem, 3vw, 2.8rem); line-height: 1.1; }
+.etape time { display: block; color: var(--roux-fonce); }
+.etape p { margin-top: 1em; }
+.photos { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; align-items: start; }
+.photos.seule { grid-template-columns: minmax(0, 32rem); }
+.photos img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 4; object-fit: cover; background: var(--brume); }
+.photos.trois { grid-template-columns: repeat(3, 1fr); }
+.photos.trois img { object-position: 50% 0; }
+.photos figcaption { margin-top: 0.5em; font-size: 0.9em; }
+
+.refaire { margin-block: clamp(5rem, 10vw, 9rem); }
+.refaire h2 { font-size: clamp(2rem, 4vw, 3.5rem); margin-bottom: 0.6em; }
+.refaire p + p { margin-top: 1em; }
+.billet-pied { background: var(--nuit); color: var(--blanc); padding-block: 1.5rem; }
+.billet-pied a { color: inherit; font-family: var(--titre); }
+
+@media (max-width: 52rem) {
+  .etape { grid-template-columns: minmax(0, 1fr); }
+  .etape-texte { position: static; }
+  .photos, .photos.trois { grid-template-columns: minmax(0, 1fr); }
+  .photos.quatre { grid-template-columns: 1fr 1fr; gap: 1.25rem 0.75rem; }
+}
+
+.fil { display: inline-block; margin-left: 1.2rem; font-weight: 500; }
+/* En-tête pour une photo verticale : le titre à gauche, la photo à droite */
+@media (min-width: 52.01rem) {
+  .entete-partage { background: var(--mer); }
+  .entete-partage .billet-ouverture { left: auto; width: 45%; object-position: 50% 30%; }
+  .entete-partage .billet-barre, .entete-partage .billet-titre { background: none; }
+  .entete-partage .billet-barre, .entete-partage .billet-titre { width: 55%; padding-right: 2rem; }
+  .entete-partage h1 { font-size: clamp(2.7rem, 5.6vw, 5.6rem); }
+}
+@media (max-width: 52rem) {
+  .fil { display: block; margin-left: 0; }
+}

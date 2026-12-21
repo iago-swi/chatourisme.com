@@ -1,0 +1,110 @@
+/* D, la carte marine : papier, bleus de fond, magenta des routes */
+:root {
+  --encre: #1C2B39; --fond: #FBFDFD; --doux: #3F5566; --trait: #A9B8C2; --accent: #A81E6A; --sur-accent: #fff;
+  --titre: "STIX Two Text", Georgia, serif; --texte: "STIX Two Text", Georgia, serif; --graisse: 400;
+  --eau: #D3E8F1; --terre: #F5F0DC; --cote: #1C2B39; --nom-eau: #2E6480;
+  --c-chats: #A81E6A; --c-manger: #8A5A12; --c-vue: #2E6480; --c-visiter: #4C5F38;
+  --vue-fond: #FBFDFD; --vue-encre: #1C2B39; --tuiles: saturate(0.6) sepia(0.12) brightness(1.03);
+  --double: 3px double var(--encre);
+}
+.marque { font-weight: 600; font-size: 1.25rem; }
+.bouton { background: var(--accent); color: #fff; }
+.bouton:hover { background: var(--encre); }
+dd, .recit p, .photos figcaption, .carte figcaption, .osm { color: var(--doux); }
+
+/* ── La carte ── */
+.cadre-marin { position: relative; overflow: hidden; border: 1px solid var(--encre); outline: 5px double var(--encre); outline-offset: 2px; background: var(--fond); }
+.marine { display: block; width: 100%; height: 100%; --k: 1; }
+.marine .terre { fill: var(--terre); stroke: var(--encre); stroke-width: 1.4; vector-effect: non-scaling-stroke; }
+.marine .f2, .marine .f1 { fill: none; stroke-linejoin: round; }
+.marine .f2 { stroke: #D3E8F1; stroke-width: 74; }
+.marine .f1 { stroke: #AFD4E4; stroke-width: 30; }
+.marine .grille line { stroke: var(--encre); stroke-width: 0.5; opacity: 0.35; vector-effect: non-scaling-stroke; }
+.marine .mer text { font-style: italic; font-size: calc(22px * var(--k)); fill: var(--nom-eau); letter-spacing: 0.06em; }
+.marine .mer .corne { font-size: calc(16px * var(--k)); letter-spacing: 0; }
+.marine .sondes text { font-size: calc(14px * var(--k)); fill: var(--encre); opacity: 0.8; text-anchor: middle; }
+.marine .route, .marine .faite { fill: none; stroke: var(--accent); vector-effect: non-scaling-stroke; }
+.marine .route { stroke-width: 2; stroke-dasharray: 8 5; }
+.billet .marine .route { stroke-width: 1.5; opacity: 0.55; }
+.marine .faite { stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+.rose line, .rose circle { stroke: var(--accent); stroke-width: 0.8; fill: none; }
+.rose text { fill: var(--accent); font-size: 12px; text-anchor: middle; }
+.feu { outline: none; }
+.feu[role] { cursor: pointer; }
+.feu .zone { fill: transparent; }
+.feu .eclat { fill: var(--accent); opacity: 0.4; transform: rotate(38deg); }
+.feu .etoile { fill: var(--accent); }
+.feu text { font-size: 17px; font-weight: 600; fill: var(--encre); paint-order: stroke; stroke: rgb(255 255 255 / 0.85); stroke-width: 4px; stroke-linejoin: round; }
+/* Dans les récits, seule l'escale en cours est nommée */
+.billet .feu text { opacity: 0; transition: opacity 0.25s ease-out; }
+.billet .feu.on text, .billet[data-recit="2"] .feu text { opacity: 1; }
+.feu.on .zone { stroke: var(--accent); stroke-width: 1.2; }
+.feu.on .eclat { opacity: 0.9; }
+.feu:focus-visible .zone { stroke: var(--encre); stroke-width: 2.5; }
+.osm { font-size: 0.8125rem; }
+
+/* ── Ouverture ── */
+.hero { padding: 14px; }
+.hero .cadre-marin { height: calc(100svh - 28px); min-height: 40rem; }
+.hero .marine { position: absolute; inset: 0; }
+.cartouche { position: absolute; z-index: 2; left: 1.5rem; top: 1.5rem; width: 25rem; padding: 1.1rem 1.5rem 1.4rem; background: var(--fond); border: 1px solid var(--encre); }
+.cartouche .entete { gap: 0.1rem 0.9rem; padding: 0 0 0.6rem; margin-bottom: 1rem; border-bottom: 1px solid var(--encre); font-size: 0.9375rem; }
+.cartouche .menu { order: 1; width: 100%; }
+.cartouche .menu, .cartouche .langues { gap: 0.9rem; }
+.hero h1 { font-size: clamp(1.6rem, 2.1vw, 2rem); line-height: 1.18; }
+.cartouche p { margin-top: 0.65rem; }
+.petit { font-size: 0.9375rem; line-height: 1.4; font-style: italic; color: var(--doux); }
+.cartouche .actions { margin-top: 1.1rem; }
+.escale-photo { position: absolute; z-index: 2; right: 1.5rem; bottom: 1.5rem; width: clamp(11rem, 19vw, 18rem); padding: 8px 8px 10px; background: #fff; border: 1px solid var(--encre); }
+.escale-photo img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; }
+.escale-photo figcaption { margin-top: 0.5rem; min-height: 4.1em; font-size: 0.9375rem; line-height: 1.35; }
+.escale-photo b { display: block; font-weight: 600; }
+
+/* ── Suite de l'accueil ── */
+.tourismes { padding: 0.9rem 1.5rem; border: 1px solid var(--encre); outline: var(--double); outline-offset: 3px; align-self: start; background: #fff; }
+.tourismes li:last-child { border: 0; }
+.but { font-style: italic; color: var(--doux); }
+.ecran { background: var(--terre); }
+.ecran-grille .telephone { width: min(100%, 27rem); padding: 8px; background: #fff; border: 1px solid var(--encre); }
+.recit { padding: 8px 8px 1rem; background: #fff; border: 1px solid var(--encre); }
+.recit h3, .recit p { padding-inline: 0.4rem; }
+.recit:hover h3 { color: var(--accent); }
+.approche { padding-top: 0; }
+.approche-grille { margin-inline: var(--bord); padding: 1.5rem; border: 1px solid var(--accent); }
+.approche h2 { color: var(--accent); }
+.fin { border-top: var(--double); background: var(--eau); padding-block: clamp(3rem, 6vw, 5rem) 1.5rem; }
+.fin h2 { font-size: clamp(1.9rem, 3vw, 2.8rem); }
+.fin p { margin-top: 0.5rem; }
+.fin .fin-bas { margin-top: 3rem; }
+
+/* ── Récits : la route avance avec la lecture ── */
+.billet-entete { border-bottom: 1px solid var(--trait); }
+.route-page { display: grid; grid-template-columns: minmax(0, 9fr) minmax(0, 10fr); align-items: start; }
+.route-page .cadre-marin { position: sticky; top: 14px; height: calc(100svh - 28px); margin: 14px; }
+.route-page .osm { position: absolute; right: 0.5rem; bottom: 0.35rem; padding: 0 0.3rem; background: rgb(251 253 253 / 0.8); }
+.journal { max-width: 52rem; padding: clamp(2rem, 5vw, 4rem) var(--bord) 0 clamp(1.5rem, 3.5vw, 3.5rem); }
+.journal h1 { font-size: clamp(1.9rem, 3vw, 2.9rem); }
+.journal .chapo { margin: 1.1rem 0 2rem; }
+.journal .billet-ouverture { border: 1px solid var(--encre); }
+.journal .etape { display: block; margin-top: clamp(3rem, 6vw, 5.5rem); padding-top: 1.25rem; border-top: 1px solid var(--trait); }
+.journal .etape-texte { position: static; margin-bottom: 1.4rem; }
+.journal .photos.seule figure { max-width: 24rem; }
+.billet-pied { border-top: var(--double); }
+
+@media (max-width: 70rem) {
+  .hero .cadre-marin { height: auto; min-height: 0; }
+  .hero .marine { position: static; height: auto; aspect-ratio: 13 / 10; }
+  .hero .cadre-marin { display: flex; flex-direction: column; }
+  .cartouche { order: -1; position: static; width: auto; border: 0; border-bottom: 1px solid var(--encre); padding: 1rem 1.1rem 1.25rem; }
+  .escale-photo { position: static; width: auto; display: grid; grid-template-columns: 10rem 1fr; gap: 1rem; align-items: end; border: 0; border-top: 1px solid var(--encre); padding: 0.75rem; }
+}
+@media (max-width: 54rem) {
+  .hero, .route-page .cadre-marin { padding: 0; }
+  .hero { padding: 10px; }
+  .route-page { display: block; }
+  .route-page .cadre-marin { z-index: 3; top: 8px; height: 34svh; margin: 8px; }
+  .journal { padding: 1.5rem var(--bord) 0; }
+  .journal .etape { scroll-margin-top: 38svh; }
+  .tourismes { padding-inline: 1rem; }
+  .feu text { font-size: 14px; }
+}

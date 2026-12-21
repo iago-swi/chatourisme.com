@@ -1,0 +1,71 @@
+Tu as déjà proposé un ou plusieurs designs pour mon site sur le chatourisme. Je veux maintenant un site complet et prêt à mettre en ligne.
+
+RÈGLE N° 1 : garde ton design. Typographie, couleurs, mise en page, hero et interactions restent les tiens. Ce message apporte le contenu, pas un style. La version que j'ai déjà (affiche illustrée, titres géants, blocs de couleur) n'est pas un modèle à copier.
+
+Design à terminer : [indique ici son nom ou son numéro]. Si je n'ai rien indiqué, commence par ton design n° 1.
+
+FICHIERS JOINTS
+- CONTENU.md : tous les textes définitifs en français, anglais et allemand, page par page, avec les images, leurs légendes et leurs textes alternatifs.
+- lieux.json : les 64 lieux de la carte, avec coordonnées, catégorie, nom et note en trois langues.
+- images.zip : les photos prêtes pour le web (WebP, sans données GPS). Chaque photo existe en grand (nom.webp) et en 800 px de large (nom-800.webp). Si tu ne peux pas ouvrir le zip, utilise simplement les chemins donnés dans CONTENU.md : j'ajouterai le dossier images/ moi-même.
+Ces trois fichiers font foi. Les POI, traces GPS et photos d'origine que tu as déjà ne servent qu'à mieux comprendre les lieux.
+
+LE SITE
+Un site en trois langues sur l'art de voyager pour aller voir des chats errants. Il s'appelle Chatourisme en français, Tourismeow en anglais et Tourismiau en allemand. Adresse prévue : https://tourismeow.com, avec /fr/, /en/ et /de/.
+
+PAGES À LIVRER, dans chaque langue
+1. Accueil : le jeu de mots sur les tourismes (œnotourisme, cyclotourisme... il manquait un mot), les chats et les réseaux sociaux, l'histoire de Tombili, la présentation d'Istanbul, l'accès à la carte, les trois récits, les conseils pour aborder un chat, la fin de page.
+2. Carte interactive d'Istanbul.
+3. Récit « Un jeudi à Istanbul, de chat en chat » : 9 étapes datées à l'heure près, 17 photos.
+4. Récit « Balat et Fener, la sieste en couleurs » : 6 étapes, 14 photos.
+5. Page « Monténégro, Kotor » : 4 étapes, 5 photos, et l'explication du nombre de chats.
+
+Arborescence :
+index.html (redirige vers la langue du navigateur, sinon vers l'anglais)
+fr/index.html, fr/carte.html, fr/blog/un-jeudi-a-istanbul.html, fr/blog/balat-et-fener.html, fr/montenegro/kotor.html
+en/index.html, en/map.html, en/blog/a-thursday-in-istanbul.html, en/blog/balat-and-fener.html, en/montenegro/kotor.html
+de/index.html, de/karte.html, de/blog/ein-donnerstag-in-istanbul.html, de/blog/balat-und-fener.html, de/montenegro/kotor.html
+css/, js/, images/ partagés par les trois langues
+
+LES TEXTES
+- Reprends-les mot pour mot, dans les trois langues. Ne traduis pas toi-même : les jeux de mots ont été réécrits pour chaque langue.
+- Tu peux ajouter de courts textes propres à ton design (boutons, libellés, annotations). Écris-les alors dans les trois langues.
+- Les passages marqués « illustration de la version 0.1 » sont à remplacer par ton propre visuel. Adapte la légende de la carte illustrée si tu ne la reprends pas.
+- Français : vouvoiement, guillemets « », espace insécable avant : ; ! ? Anglais : orthographe britannique. Allemand : tutoiement, et aucun mot contenant un ß, pour que le texte convienne à la Suisse comme à l'Allemagne.
+- N'invente ni souvenir, ni lieu, ni chiffre. Si une information manque, demande-la-moi.
+
+LA CARTE
+- Leaflet avec un fond OpenStreetMap, attribution visible, à partir de lieux.json.
+- Quatre catégories à filtrer : chats (affichés au départ), manger et boire, vues et jolis coins, à visiter.
+- La liste des lieux à côté de la carte : un clic centre la carte et ouvre la fiche. Chaque fiche montre le nom, la note et un lien vers Google Maps.
+- "vu": true signifie que j'y suis allé, "vu": false que ce n'est pas encore vérifié. La différence doit se voir et être écrite (« pas encore visité »). Ne présente jamais un lieu non vérifié comme une certitude.
+- Centre la vue de départ sur la ville. Büyükada et Yeşilköy sont loin et restent accessibles par la liste.
+
+TECHNIQUE
+- HTML, CSS et JavaScript purs. Ni WordPress, ni framework, ni étape de compilation.
+- Uniquement des liens relatifs : le site doit marcher dans un sous-dossier comme à la racine.
+- Un lien vers les deux autres langues sur chaque page, qui mène à la page équivalente.
+- Titre, description, balises Open Graph et hreflang (fr, en, de, x-default vers l'anglais) sur chaque page.
+- Images avec srcset, dimensions, texte alternatif et chargement différé, sauf la première.
+- Impeccable de 320 à 1920 px de large, utilisable au clavier, contrastes suffisants, prefers-reduced-motion respecté.
+- Pas de « Coming Soon », pas de faux texte, pas de bouton qui ne mène nulle part.
+
+VIE PRIVÉE, sans exception
+- N'utilise que les photos de images.zip. Si tu veux en ajouter une autre, donne-moi son nom et attends mon accord. N'utilise jamais PXL_20251217_033845132.
+- Aucun visage reconnaissable et aucune donnée GPS dans les images publiées.
+- Ne publie aucune trace GPS. Elles révèlent où je loge et où j'habite.
+- L'épicerie du 18 décembre se trouve « à Beyoğlu », sans plus de précision.
+
+LIVRAISON
+- Un dossier complet en zip, nommé d'après le numéro du design (1, 2, 3 ou 4), avec index.html à sa racine. Le <title> de cet index.html est le nom du design.
+- Si tu ne peux pas créer de zip, donne les fichiers un par un, en entier, avec leur chemin. N'abrège jamais par « le reste est identique ».
+- Si c'est trop long pour une seule réponse, livre dans cet ordre : le CSS et le JavaScript, les pages françaises, puis les anglaises, puis les allemandes. Arrête-toi à la fin d'un fichier et attends que je dise « continue ».
+
+AVANT DE ME RÉPONDRE, VÉRIFIE
+- les 15 pages et l'index existent, et chaque lien interne mène à une page réelle
+- les 64 lieux sont sur la carte, dont 35 lieux à chats
+- les 17, 14 et 5 photos sont dans les récits, avec leur légende
+- aucun texte français ne traîne dans les pages anglaises et allemandes
+- ton design d'origine est intact
+
+Termine par la liste de ce que tu n'as pas pu faire ou vérifier.

@@ -1,0 +1,11 @@
+# Sources privées : photos originales avec coordonnées GPS, traces GPS, lieux, portrait.
+# Elles restent sur l'ordinateur. Seule la notice du dossier est publiée.
+assets/*
+!assets/LISEZ-MOI.txt
+
+# Paquets d'envoi, déjà présents sous forme de dossiers dans archive/
+archive/*.zip
+
+# Fichiers de travail des tests
+.playwright-mcp/
+.shot.js
