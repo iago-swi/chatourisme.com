@@ -1,5 +1,15 @@
 # Journal des versions
 
+## 1.2.0, 21 décembre 2026
+
+Le premier séjour à Istanbul, en avril 2024, entre dans le site.
+
+- Nouveau récit : « Kadıköy, les chats du couchant », trois soirs sur les rochers d'İnciburnu, face au soleil.
+- Nouveau récit : « Un mois à Istanbul, trois quartiers », de Sultanahmet à Kadıköy puis à Galata, avec 28 photos.
+- Les deux récits existent en français, anglais, allemand et italien, et ouvrent la liste des carnets sur l'accueil.
+- Carte : deux nouveaux lieux à chats, Kadırga et le mausolée de Yusuf Fahir Baba à Üsküdar. La carte compte maintenant 66 lieux, dont 37 pour les chats.
+- L'accueil et la page « À propos » précisent les deux séjours à Istanbul : tout le mois d'avril 2024, puis une dizaine de jours en décembre 2025.
+
 ## 1.1.1, 21 décembre 2026
 
 - L'orange des dates, des heures et des liens est un peu plus foncé, pour rester lisible par tous sur fond blanc (contraste de 4,7 au lieu de 4,47).
