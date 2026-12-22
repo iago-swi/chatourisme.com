@@ -1,5 +1,11 @@
 # Journal des versions
 
+## 1.5.0, 22 décembre 2026
+
+- Le choix de la langue prend la forme d'une patte de chat, en haut de chaque page : un coussinet rond par langue (FR, EN, DE, IT), sur téléphone comme sur ordinateur.
+- Sur téléphone, le menu du haut tient sur une seule ligne à l'accueil. Sur les autres pages, le nom du site et la patte sont sur une ligne, le menu dessous.
+- Sur téléphone, chaque carnet de l'accueil montre trois photos qui tiennent dans la largeur de l'écran. Elles ne dépassent plus à droite et il n'y a plus rien à faire défiler. Les cinq photos restent sur tablette et sur ordinateur.
+
 ## 1.4.1, 21 décembre 2026
 
 - L'adresse du site est chatourisme.com : les pages l'indiquent maintenant partout, au pied de l'accueil comme dans les informations lues par les moteurs de recherche et les réseaux sociaux. Elles annonçaient encore tourismeow.com, qui n'existe pas.
