@@ -1,5 +1,13 @@
 # Journal des versions
 
+## 1.7.0, 22 décembre 2026
+
+- Le choix de la langue prend moins de place : en haut de page, on ne voit plus que le sigle de la langue affichée et une petite patte de chat. Au survol de la souris, ou d'un toucher sur téléphone, la patte s'agrandit pour choisir.
+- La patte ressemble maintenant à une vraie patte de chat : quatre doigts, un par langue (FR, EN, DE, IT), et le grand coussinet qui porte le mot « Langue ». Le doigt de la langue affichée est en roux.
+- Au pied des pages, les quatre langues sont de simples liens : FR, EN, DE, IT.
+- Le pied de la page d'accueil affiche le numéro de version, par exemple « chatourisme.com v1.7 » : on voit tout de suite quelle version est en ligne.
+- Après une mise à jour, les téléphones et les navigateurs affichent tout de suite la nouvelle mise en page. Jusqu'ici, ils pouvaient garder l'ancienne en mémoire et montrer une page déformée.
+
 ## 1.6.0, 22 décembre 2026
 
 - L'accueil ne montre plus que trois carnets : deux de Turquie et un du Monténégro. Un bouton « Tous les carnets » mène aux autres.
