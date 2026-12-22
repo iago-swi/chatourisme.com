@@ -1,4 +1,4 @@
-/* Chatourisme 1.5 : l'affiche de voyage */
+/* Chatourisme 1.6 : l'affiche de voyage */
 :root {
   --encre: #1D2740;        /* mur du quai, texte */
   --doux: #58627A;         /* texte secondaire */
@@ -133,6 +133,7 @@ img { display: block; max-width: 100%; height: auto; }
 /* ── Carnets de voyage : une planche-contact par récit ─────── */
 .carnets { padding-bottom: var(--souffle); scroll-margin-top: 2rem; }
 .recits { margin-top: 1.75rem; border-bottom: 1px solid var(--trait); }
+.tous { margin-top: 1.75rem; }
 .recit { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: 1rem clamp(2rem, 5vw, 5rem); align-items: end; padding-block: 1.75rem; border-top: 1px solid var(--trait); color: inherit; text-decoration: none; }
 .recit-date { font-weight: 500; font-size: 1.0625rem; color: var(--roux); }
 /* Le pays du récit : un drapeau à la hauteur des chiffres, cerné d'un filet pour que le blanc se détache */
@@ -245,7 +246,16 @@ img { display: block; max-width: 100%; height: auto; }
 .leaflet-container .leaflet-popup-content a { color: var(--roux); font-weight: 500; }
 
 /* ── À propos ──────────────────────────────────────────────── */
-.apropos > header .entete { border-bottom: 1px solid var(--trait); }
+.apropos > header .entete, .tous-carnets > header .entete { border-bottom: 1px solid var(--trait); }
+
+/* ── Tous les carnets, pays par pays ───────────────────────── */
+.tous-carnets main { padding-block: clamp(2.5rem, 6vw, 5.5rem) var(--souffle); }
+.tous-carnets h1 { font-size: clamp(2.1rem, 4vw, 3.4rem); line-height: 1.07; }
+.chapo-liste { margin-top: 0.6rem; color: var(--doux); }
+.pays { margin-top: clamp(2.5rem, 5vw, 4rem); scroll-margin-top: 1.5rem; }
+.pays h2 { font-size: clamp(1.45rem, 2vw, 1.85rem); line-height: 1.2; }
+.pays .recits { margin-top: 1rem; }
+
 .apropos-grille { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 2rem clamp(2rem, 6vw, 6rem); align-items: center; padding-block: clamp(2.5rem, 6vw, 5.5rem); }
 .portrait img { width: 100%; background: #000; }
 .portrait figcaption { margin-top: 0.5rem; font-size: 1rem; color: var(--doux); }

@@ -1,5 +1,11 @@
 # Journal des versions
 
+## 1.6.0, 22 décembre 2026
+
+- L'accueil ne montre plus que trois carnets : deux de Turquie et un du Monténégro. Un bouton « Tous les carnets » mène aux autres.
+- Nouvelle page « Carnets de voyage », dans les quatre langues : tous les récits y sont rangés par pays, chacun sous son drapeau.
+- Dans le menu, « Carnets » ouvre désormais cette page.
+
 ## 1.5.0, 22 décembre 2026
 
 - Le choix de la langue prend la forme d'une patte de chat, en haut de chaque page : un coussinet rond par langue (FR, EN, DE, IT), sur téléphone comme sur ordinateur.
