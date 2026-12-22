@@ -1,5 +1,10 @@
 # Journal des versions
 
+## 1.7.1, 22 décembre 2026
+
+- La patte des langues est plus étroite et redessinée comme une vraie patte de chat : des doigts ovales, plus dressés, et un grand coussinet en triangle arrondi.
+- Plus rien n'est écrit sur le grand coussinet.
+
 ## 1.7.0, 22 décembre 2026
 
 - Le choix de la langue prend moins de place : en haut de page, on ne voit plus que le sigle de la langue affichée et une petite patte de chat. Au survol de la souris, ou d'un toucher sur téléphone, la patte s'agrandit pour choisir.
