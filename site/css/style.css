@@ -1,4 +1,4 @@
-/* Chatourisme 1.6 : l'affiche de voyage */
+/* Chatourisme 1.7 : l'affiche de voyage */
 :root {
   --encre: #1D2740;        /* mur du quai, texte */
   --doux: #58627A;         /* texte secondaire */
@@ -39,27 +39,42 @@ img { display: block; max-width: 100%; height: auto; }
 .lien:hover { text-decoration-thickness: 2px; }
 
 /* ── En-tête commun ────────────────────────────────────────── */
-.entete { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.25rem 2rem; padding: 0.6rem var(--bord); font-size: 1.0625rem; font-weight: 500; }
+.entete { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.25rem 2rem; padding: 1.1rem var(--bord); font-size: 1.0625rem; font-weight: 500; }
 .entete a { color: inherit; text-decoration: none; text-underline-offset: 0.35em; }
 .entete a:hover { text-decoration: underline; text-decoration-thickness: 1px; }
 .marque { font-family: var(--titre); font-weight: 400; font-size: 1.3rem; }
 .menu, .langues { display: flex; gap: 1.5rem; }
 .langues { margin-left: auto; }
-/* Dans l'en-tête, les langues forment une patte de chat : un coussinet rond par langue, le grand coussinet dessous.
-   Tout est en em, la patte suit donc la taille du texte de l'en-tête. Le nom complet reste lu par les lecteurs d'écran. */
-.sigle { display: none; }
-.entete .langues { position: relative; display: block; flex: none; width: 5.25em; height: 3.55em; padding-top: 1em; }
-.entete .langues::before { content: "\200b"; } /* une ligne de texte vide : la patte s'aligne sur le menu */
-.entete .langues::after { content: ""; position: absolute; left: 50%; top: 1.8em; width: 2.5em; height: 1.75em; translate: -50% 0; background: currentColor; -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 50 36'%3E%3Cpath d='M25 1C17 1 12.5 8 8.5 14 3 22 1 27 3.5 31.5c3 5 10.5 4 15 2 2.5-1.100 4.5-1.5 6.5-1.5s4 .4 6.5 1.5c4.5 2 12 3 15-2C49 27 47 22 41.5 14 37.5 8 33 1 25 1Z'/%3E%3C/svg%3E") center / 100% 100% no-repeat; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 50 36'%3E%3Cpath d='M25 1C17 1 12.5 8 8.5 14 3 22 1 27 3.5 31.5c3 5 10.5 4 15 2 2.5-1.100 4.5-1.5 6.5-1.5s4 .4 6.5 1.5c4.5 2 12 3 15-2C49 27 47 22 41.5 14 37.5 8 33 1 25 1Z'/%3E%3C/svg%3E") center / 100% 100% no-repeat; }
-.entete .langues a { position: absolute; top: 0.5em; left: 0; width: 1.65em; height: 1.65em; display: grid; place-items: center; border-radius: 50%; background: currentColor; transition: translate 0.3s var(--vif); }
-.entete .langues a:nth-of-type(2) { top: 0; left: 1.8em; }
-.entete .langues a:nth-of-type(3) { left: 3.6em; }
-.entete .langues a:hover { translate: 0 -0.14em; }
-.entete .sigle { display: block; color: var(--lettre, var(--blanc)); font-size: 0.68em; font-weight: 700; line-height: 1; letter-spacing: 0.03em; }
+/* Dans l'en-tête, les langues forment une patte de chat : quatre doigts, un par langue (celui de la page en roux),
+   et le grand coussinet qui dit de quoi il s'agit. Au repos, on ne voit que le sigle de la langue en cours et une petite patte ;
+   elle s'agrandit au survol, au toucher ou au clavier, et les doigts deviennent alors des liens.
+   Le nom complet de chaque langue reste lu par les lecteurs d'écran. */
+.sigle, .coussin { display: none; }
+.entete .langues { position: relative; z-index: 5; display: block; flex: none; padding-right: 2.6em; cursor: pointer; }
+.entete .langues::before { content: attr(data-ici); transition: opacity 0.2s; }
+.entete .langues:hover::before, .entete .langues:focus-within::before { opacity: 0; } /* la patte ouverte passe par-dessus le sigle */
+.entete .langues:focus-visible { outline-offset: 0.5em; }
+/* La patte est dessinée en grand (6,7 × 4,9 em), puis réduite au tiers depuis son coin : elle ne pousse donc rien en s'ouvrant. */
+.patte { position: absolute; right: 0; top: calc(50% - 0.69em); width: 5.6em; height: 4.06em; font-size: 1.2em; scale: 0.34; transform-origin: 100% 0; transition: scale 0.35s var(--vif) 0.12s; }
+.langues:hover .patte, .langues:focus-within .patte { scale: 1; transition-delay: 0s; }
+.patte > [lang] { position: absolute; top: 0; width: 1.35em; height: 1.5em; display: grid; place-items: center; border-radius: 50%; background: currentColor; rotate: var(--penche); pointer-events: none; transition: translate 0.3s var(--vif); }
+.patte > [lang="fr"] { left: 0; top: 0.85em; --penche: -18deg; }
+.patte > [lang="en"] { left: 1.38em; --penche: -6deg; }
+.patte > [lang="de"] { left: 2.87em; --penche: 6deg; }
+.patte > [lang="it"] { left: 4.25em; top: 0.85em; --penche: 18deg; }
+.langues:hover .patte > a, .langues:focus-within .patte > a { pointer-events: auto; }
+.patte > a:hover { translate: 0 -0.14em; }
+.patte > .ici { background: var(--actif, var(--roux)); }
+.entete .sigle { display: block; rotate: calc(-1 * var(--penche)); color: var(--lettre, var(--blanc)); font-size: 0.62em; font-weight: 700; line-height: 1; letter-spacing: 0.02em; }
 .entete .nom { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.entete .coussin { position: absolute; left: 0.95em; top: 1.6em; width: 3.7em; height: 2.46em; display: grid; place-items: center; padding-top: 0.5em; background: currentColor; -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 434 290'%3E%3Cpath d='M217 0C168 0 140 38 116 76 88 120 44 142 16 186-8 224 8 272 56 286c48 12 96-36 161-36s113 48 161 36c48-14 64-62 40-100-28-44-72-66-100-110C294 38 266 0 217 0Z'/%3E%3C/svg%3E") center / 100% 100% no-repeat; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 434 290'%3E%3Cpath d='M217 0C168 0 140 38 116 76 88 120 44 142 16 186-8 224 8 272 56 286c48 12 96-36 161-36s113 48 161 36c48-14 64-62 40-100-28-44-72-66-100-110C294 38 266 0 217 0Z'/%3E%3C/svg%3E") center / 100% 100% no-repeat; }
+.entete .coussin span { color: var(--lettre, var(--blanc)); font-size: 0.56em; font-weight: 700; line-height: 1; letter-spacing: 0.03em; }
+/* Les lettres n'apparaissent qu'une fois la patte ouverte : en petit, elles seraient illisibles. */
+.entete .sigle, .entete .coussin span { opacity: 0; transition: opacity 0.2s; }
+.langues:hover .sigle, .langues:hover .coussin span, .langues:focus-within .sigle, .langues:focus-within .coussin span { opacity: 1; transition-delay: 0.12s; }
 
 /* ── L'affiche ─────────────────────────────────────────────── */
-.hero { position: relative; display: flex; flex-direction: column; --h: max(36rem, min(100svh, 72rem)); height: var(--h); overflow: hidden; background: #BE9797; container-type: size; }
+.hero { position: relative; display: flex; flex-direction: column; --h: max(36rem, min(100svh, 72rem)); height: var(--h); overflow: hidden; overflow: clip; background: #BE9797; container-type: size; }
 /* La scène : l'image, le film qui la recouvre et le bateau qui la traverse partagent les mêmes coordonnées.
    Sans unités de conteneur, on ne garde que l'image, recadrée. */
 .scene, .scene > img, .scene > picture > img, .scene .film { position: absolute; inset: 0; width: 100%; height: 100%; }
@@ -164,7 +179,7 @@ img { display: block; max-width: 100%; height: auto; }
 /* ── Récits ────────────────────────────────────────────────── */
 .billet-entete { position: relative; display: flex; flex-direction: column; justify-content: space-between; height: min(78svh, 46rem); min-height: 28rem; overflow: hidden; background: var(--nuit); color: var(--blanc); }
 .billet-ouverture { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 30% 45%; }
-.billet-entete .entete { --lettre: var(--nuit); position: relative; background: linear-gradient(rgb(20 27 48 / 0.6), transparent); padding-bottom: 2.5rem; }
+.billet-entete .entete { --lettre: var(--nuit); --actif: var(--roux-clair); position: relative; background: linear-gradient(rgb(20 27 48 / 0.6), transparent); padding-bottom: 2.5rem; }
 .billet-titre { position: relative; padding: 7rem var(--bord) clamp(1.5rem, 3vw, 2.5rem); background: linear-gradient(transparent, rgb(20 27 48 / 0.82)); }
 .billet h1 { max-width: 15em; font-size: clamp(2.1rem, 4.4vw, 4rem); line-height: 1.07; }
 .fil { margin-bottom: 0.5rem; font-weight: 500; }
@@ -197,7 +212,15 @@ img { display: block; max-width: 100%; height: auto; }
 .suite a { font: 400 1.5rem/1.25 var(--titre); color: var(--encre); text-decoration-thickness: 1px; text-underline-offset: 0.22em; }
 .suite a:hover { color: var(--roux); }
 .billet-pied { background: var(--nuit); color: var(--blanc); }
-.billet-pied .entete { --lettre: var(--nuit); padding-block: 1rem; }
+/* Au pied des pages, pas de patte : les quatre sigles en toutes lettres, celui de la page en couleur. */
+.billet-pied .langues { padding-right: 0; cursor: auto; }
+.billet-pied .langues::before { content: none; }
+.billet-pied .patte { position: static; display: flex; gap: 1.1rem; width: auto; height: auto; font-size: 1em; scale: none; }
+.billet-pied .patte > [lang] { position: static; display: inline; width: auto; height: auto; background: none; rotate: none; pointer-events: auto; }
+.billet-pied .patte > a:hover { translate: none; }
+.billet-pied .sigle { display: inline; rotate: none; color: inherit; font-size: 1em; font-weight: 500; letter-spacing: 0; opacity: 1; }
+.billet-pied .ici .sigle { color: var(--roux-clair); }
+.billet-pied .coussin { display: none; }
 
 .visionneuse { width: 100vw; height: 100dvh; max-width: none; max-height: none; margin: 0; padding: 0; border: 0; background: rgb(18 24 43 / 0.96); color: var(--blanc); }
 .visionneuse[open] { display: grid; grid-template-rows: minmax(0, 1fr) auto; }
