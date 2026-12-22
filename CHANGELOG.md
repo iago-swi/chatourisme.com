@@ -1,5 +1,12 @@
 # Journal des versions
 
+## 1.8.2, 22 décembre 2026
+
+- Dans les récits d'Istanbul, un même chat n'est plus montré deux fois de suite. Douze photos presque identiques à leur voisine sont retirées, dont la seconde silhouette devant le soleil à Kadıköy.
+- « Un mois à Istanbul » gagne une troisième vue sans chat : deux maisons pour chats en carton rouge, du côté de Karaköy.
+- Kotor : le récit passe de 4 à 19 photos, sur sept matins et une nuit de juin 2023. On y voit enfin la ville : la baie vue d'en haut avec un paquebot, les remparts éclairés qui montent à la forteresse, la cathédrale Saint-Tryphon, une ruelle sous les parapluies. Chaque chat n'y apparaît qu'une fois, et le chaton reste en tête de page.
+- Les rangées de photos des carnets suivent : elles ne montrent que des photos encore présentes dans les récits.
+
 ## 1.8.1, 22 décembre 2026
 
 - Kotor : le récit dit maintenant ce qu'il en est. J'ai passé trois semaines à Muo, le village d'en face, en juin 2023, et je suis retourné à Kotor de nombreuses fois.
