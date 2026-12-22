@@ -1,5 +1,12 @@
 # Journal des versions
 
+## 1.8.1, 22 décembre 2026
+
+- Kotor : le récit dit maintenant ce qu'il en est. J'ai passé trois semaines à Muo, le village d'en face, en juin 2023, et je suis retourné à Kotor de nombreuses fois.
+- Kotor : le chaton n'apparaît plus deux fois, ni dans le récit ni dans la liste des carnets.
+- « Un mois à Istanbul » montre aussi la ville : la mosquée Süleymaniye au-dessus de la Corne d'Or, et la Mosquée bleue de nuit après la pluie.
+- Dans les carnets, les rangées de photos ne montrent plus seulement des chats : Istanbul y gagne une vue de la Süleymaniye, Kadıköy ses ballons devant la mer.
+
 ## 1.8.0, 22 décembre 2026
 
 - Nouveau billet, fictif celui-là : « Syros, en attendant d'y aller », dans les quatre langues. Il le dit dès la première ligne : le texte est imaginé et les quatre images sont créées par une IA, en attendant le voyage en Grèce prévu pour 2027.
