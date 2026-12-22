@@ -1,5 +1,12 @@
 # Journal des versions
 
+## 1.8.0, 22 décembre 2026
+
+- Nouveau billet, fictif celui-là : « Syros, en attendant d'y aller », dans les quatre langues. Il le dit dès la première ligne : le texte est imaginé et les quatre images sont créées par une IA, en attendant le voyage en Grèce prévu pour 2027.
+- La Grèce a sa rubrique et son drapeau dans les carnets de voyage. L'accueil montre désormais un carnet par pays : Turquie, Grèce, Monténégro.
+- La page « À propos » précise que les photos de chats sont toutes de l'auteur, sauf celles de ce billet.
+- Le drapeau du Monténégro a maintenant le même format que les autres. Il paraissait écrasé parce que le vrai drapeau est deux fois plus large que haut.
+
 ## 1.7.1, 22 décembre 2026
 
 - La patte des langues est plus étroite et redessinée comme une vraie patte de chat : des doigts ovales, plus dressés, et un grand coussinet en triangle arrondi.
