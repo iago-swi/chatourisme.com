@@ -1,0 +1,10 @@
+# Accès au serveur pour outils/mettre-en-ligne.py.
+# Copier ce fichier sous le nom acces.local.toml et le remplir.
+# acces.local.toml reste sur l'ordinateur : il n'est pas publié sur GitHub.
+# Aucun mot de passe ne s'écrit ici : le SSH utilise une clé, le FTP demande le mot de passe à chaque fois.
+
+serveur = "xxxx.ftp.infomaniak.com"        # « Hôte » dans le Manager Infomaniak, rubrique FTP / SSH
+compte = "xxxx_utilisateur"                # compte FTP + SSH
+cle = "~/.ssh/chatourisme_deploy"          # clé privée réservée à la mise en ligne
+dossier = "sites/chatourisme.com"          # dossier du site sur le serveur, et rien au-dessus
+adresse = "https://chatourisme.com"        # pour contrôler la page d'accueil après l'envoi

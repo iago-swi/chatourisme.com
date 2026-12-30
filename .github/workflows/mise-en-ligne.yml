@@ -65,7 +65,9 @@ jobs:
           DEPLOY_USER: ${{ secrets.DEPLOY_USER }}
         run: |
           # --dry-run : rien n'est écrit sur le serveur. --checksum : comparaison par contenu, pas par date.
+          # --exclude : fichiers que l'hébergeur pose lui-même dans le dossier, à ne jamais supprimer.
           rsync --dry-run --recursive --links --checksum --delete --itemize-changes \
+            --exclude=.user.ini --exclude=.well-known/ \
             -e "ssh -i $HOME/.ssh/cle -o IdentitiesOnly=yes -o BatchMode=yes -o StrictHostKeyChecking=yes" \
             site/ "$DEPLOY_USER@$DEPLOY_HOST:$DOSSIER_SERVEUR" | tee differences.txt
 

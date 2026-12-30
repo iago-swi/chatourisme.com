@@ -8,3 +8,6 @@ assets/*
 .playwright-mcp/
 .shot.js
 .impeccable/
+
+# Accès au serveur pour la mise en ligne : restent sur l'ordinateur
+outils/*.local.toml
