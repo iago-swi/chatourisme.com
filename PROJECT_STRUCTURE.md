@@ -21,7 +21,10 @@ nom-du-projet/
 │       └── SOURCES.md     Pour chaque fichier : outil, date, ce que c'est, où il sert
 ├── versions/              Une copie figée de site/ par version publiée : v1.0, v1.1… Inutile si le projet est sur GitHub.
 ├── design-system/         (projets de marque) Le système de design, avec ses images
-├── instagram/             (projets de marque) Carrousels et autres visuels pour les réseaux
+├── social-media/          (projets de marque) Les visuels pour les réseaux, un dossier par réseau
+│   ├── instagram/         Carrousels, stories
+│   ├── facebook/
+│   └── youtube/           Miniatures, bannières, descriptions
 ├── newsletter/            (projets de marque) Modèles d'e-mail
 ├── skills/                (au besoin) Skills Claude rangés avec le projet, non installés
 ├── archive/               Ce qui ne sert plus : pistes abandonnées, maquettes, anciens paquets d'envoi
@@ -78,7 +81,8 @@ site/
 
 ### Les autres livrables d'un projet de marque
 
-- Quand le projet ne produit pas seulement un site (système de design, visuels pour les réseaux, e-mails), chaque livrable a son propre dossier à la racine : `design-system/`, `instagram/`, `newsletter/`.
+- Quand le projet ne produit pas seulement un site (système de design, visuels pour les réseaux, e-mails), chaque livrable a son propre dossier à la racine : `design-system/`, `social-media/`, `newsletter/`.
+- `social-media/` regroupe tous les réseaux, un sous-dossier par réseau (`instagram/`, `facebook/`, `youtube/`…). Il n'y a donc jamais de dossier `instagram/` ou `facebook/` à la racine. La newsletter reste à part : c'est de l'e-mail, pas un réseau.
 - Chacun fonctionne seul, comme `site/` : il contient ses pages et une copie réduite des images qu'il utilise (`images/`, ou `img/` pour un e-mail). Aucun chemin ne sort du dossier, sauf les liens du système de design vers les originaux dans `assets/` (`input/images/` ou `generated/images/`).
 - Ces dossiers ne vont pas sur le serveur du site.
 - Les images générées (par exemple avec Nano Banana) sont des sources : leurs originaux vont dans `assets/generated/images/`. Les documents de référence que je fournis vont dans `assets/input/documents/`.
