@@ -30,7 +30,8 @@ nom-du-projet/
 ├── archive/               Ce qui ne sert plus : pistes abandonnées, maquettes, anciens paquets d'envoi
 ├── CHANGELOG.md           Journal des versions, la plus récente en haut
 ├── PROJECT_STRUCTURE.md   Ce document
-└── .claude/               Réglages de Claude Code pour le projet (aperçu local)
+├── .claude/               Réglages de Claude Code pour le projet (aperçu local)
+└── .github/               (si le projet est sur GitHub) Automatismes, par exemple la mise en ligne
 ```
 
 ## Les règles

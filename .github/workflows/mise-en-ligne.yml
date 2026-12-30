@@ -1,0 +1,87 @@
+# Mise en ligne de site/ chez Infomaniak.
+#
+# Pour l'instant, cet automatisme ne fait qu'un ESSAI À BLANC : il se connecte au serveur,
+# compare le dossier site/ du dépôt avec le dossier du site en ligne et liste les différences.
+# Il n'envoie rien et ne supprime rien. Il ne démarre que si on le lance à la main
+# (onglet Actions de GitHub, ou « gh workflow run mise-en-ligne.yml »).
+#
+# Les accès sont des secrets du dépôt, jamais écrits ici :
+#   DEPLOY_SSH_KEY   clé privée réservée à la mise en ligne
+#   DEPLOY_HOST      nom du serveur
+#   DEPLOY_USER      compte FTP + SSH
+
+name: Mise en ligne
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: mise-en-ligne
+  cancel-in-progress: false
+
+env:
+  # Le seul dossier du serveur que cet automatisme a le droit de regarder.
+  # L'hébergement contient d'autres sites : ne jamais remonter au-dessus.
+  DOSSIER_SERVEUR: sites/chatourisme.com/
+  # Empreinte de la clé du serveur, telle que l'affiche la console SSH d'Infomaniak.
+  EMPREINTE_SERVEUR: "SHA256:Jx3G78ryL6XLZMaukjd1Z5s543OXMCnAhJpiRJ/x0lo"
+
+jobs:
+  essai:
+    name: Essai à blanc (rien n'est envoyé)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Récupérer le dépôt
+        uses: actions/checkout@v4
+
+      - name: Préparer la clé et vérifier l'identité du serveur
+        env:
+          DEPLOY_SSH_KEY: ${{ secrets.DEPLOY_SSH_KEY }}
+          DEPLOY_HOST: ${{ secrets.DEPLOY_HOST }}
+        run: |
+          install -m 700 -d ~/.ssh
+          printf '%s\n' "$DEPLOY_SSH_KEY" | tr -d '\r' > ~/.ssh/cle
+          chmod 600 ~/.ssh/cle
+          ssh-keyscan -T 20 -t ecdsa "$DEPLOY_HOST" > ~/.ssh/known_hosts 2>/dev/null
+          if [ ! -s ~/.ssh/known_hosts ]; then
+            echo "::error::Le serveur ne répond pas sur le port SSH."
+            exit 1
+          fi
+          vue=$(ssh-keygen -lf ~/.ssh/known_hosts | awk '{print $2}' | head -1)
+          echo "Empreinte présentée par le serveur : $vue"
+          echo "Empreinte attendue                 : $EMPREINTE_SERVEUR"
+          if [ "$vue" != "$EMPREINTE_SERVEUR" ]; then
+            echo "::error::L'empreinte du serveur ne correspond pas à celle attendue. Rien n'a été tenté."
+            exit 1
+          fi
+
+      - name: Comparer site/ avec le serveur
+        env:
+          DEPLOY_HOST: ${{ secrets.DEPLOY_HOST }}
+          DEPLOY_USER: ${{ secrets.DEPLOY_USER }}
+        run: |
+          # --dry-run : rien n'est écrit sur le serveur. --checksum : comparaison par contenu, pas par date.
+          rsync --dry-run --recursive --links --checksum --delete --itemize-changes \
+            -e "ssh -i $HOME/.ssh/cle -o IdentitiesOnly=yes -o BatchMode=yes -o StrictHostKeyChecking=yes" \
+            site/ "$DEPLOY_USER@$DEPLOY_HOST:$DOSSIER_SERVEUR" | tee differences.txt
+
+          envoyer=$(grep -c '^<f' differences.txt || true)
+          supprimer=$(grep -c '^\*deleting' differences.txt || true)
+          {
+            echo "## Essai à blanc : rien n'a été envoyé ni supprimé"
+            echo
+            echo "- Fichiers qui seraient envoyés : **$envoyer**"
+            echo "- Fichiers ou dossiers qui seraient supprimés du serveur : **$supprimer**"
+            echo
+            echo '```'
+            cat differences.txt
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Effacer la clé
+        if: always()
+        run: rm -f ~/.ssh/cle
