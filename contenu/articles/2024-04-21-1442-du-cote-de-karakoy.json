@@ -1,0 +1,67 @@
+{
+  "date": "2024-04-21",
+  "heure": "14:42",
+  "tri": "14:42",
+  "fuseau": "+03:00",
+  "pays": "tr",
+  "ville": "Istanbul",
+  "lat": 41.0232,
+  "lon": 28.974,
+  "photos": [
+    {
+      "image": "un-mois-a-istanbul/maisons-rouges",
+      "fr": {
+        "alt": "Deux maisons pour chats en carton rouge, posées devant un mur couvert de graffitis",
+        "legende": "Logement de fonction."
+      },
+      "en": {
+        "alt": "Two red cardboard cat houses in front of a wall covered in graffiti",
+        "legende": "Staff accommodation."
+      },
+      "de": {
+        "alt": "Zwei rote Katzenhäuser aus Karton vor einer Wand voller Graffiti",
+        "legende": "Dienstwohnung."
+      },
+      "it": {
+        "alt": "Due casette per gatti di cartone rosso davanti a un muro coperto di graffiti",
+        "legende": "Alloggio di servizio."
+      }
+    }
+  ],
+  "fr": {
+    "titre": "Du côté de Karaköy",
+    "lieu": "Karaköy",
+    "moment": null,
+    "texte": [
+      "Pas de chat sur cette photo, seulement leur adresse&#8239;: deux maisons en carton rouge, installées par une mairie d’arrondissement, avec un chat dessiné dessus pour qu’il n’y ait pas de malentendu."
+    ],
+    "adresse": "du-cote-de-karakoy"
+  },
+  "en": {
+    "titre": "Near Karaköy",
+    "lieu": "Karaköy",
+    "moment": null,
+    "texte": [
+      "No cat in this picture, only their address: two red cardboard houses put there by a district council, with a cat drawn on them to avoid any misunderstanding."
+    ],
+    "adresse": "near-karakoy"
+  },
+  "de": {
+    "titre": "Bei Karaköy",
+    "lieu": "Karaköy",
+    "moment": null,
+    "texte": [
+      "Keine Katze auf diesem Bild, nur ihre Adresse: zwei rote Kartonhäuser, aufgestellt von einer Bezirksverwaltung, mit einer aufgedruckten Katze, damit es keine Missverständnisse gibt."
+    ],
+    "adresse": "bei-karakoy"
+  },
+  "it": {
+    "titre": "Dalle parti di Karaköy",
+    "lieu": "Karaköy",
+    "moment": null,
+    "texte": [
+      "Nessun gatto in questa foto, solo il loro indirizzo: due casette di cartone rosso, messe lì da un municipio, con un gatto disegnato sopra per evitare malintesi."
+    ],
+    "adresse": "dalle-parti-di-karakoy"
+  }
+}

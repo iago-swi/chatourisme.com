@@ -1,0 +1,67 @@
+{
+  "date": "2024-04-11",
+  "heure": "13:47",
+  "tri": "13:47",
+  "fuseau": "+03:00",
+  "pays": "tr",
+  "ville": "Istanbul",
+  "lat": 41.0527,
+  "lon": 28.9333,
+  "photos": [
+    {
+      "image": "un-mois-a-istanbul/eyup",
+      "fr": {
+        "alt": "Un chat roux et blanc assis sur un muret, sous un arbre aux fleurs mauves",
+        "legende": "13&nbsp;h&nbsp;47. Sous les fleurs."
+      },
+      "en": {
+        "alt": "A ginger-and-white cat sitting on a low wall under a tree with mauve blossom",
+        "legende": "1:47&nbsp;pm. Under the blossom."
+      },
+      "de": {
+        "alt": "Eine rot gefleckte Katze sitzt auf einer Mauer unter einem Baum mit lila Blüten",
+        "legende": "13.47&nbsp;Uhr. Unter den Blüten."
+      },
+      "it": {
+        "alt": "Un gatto rosso e bianco seduto su un muretto, sotto un albero dai fiori lilla",
+        "legende": "13:47. Sotto i fiori."
+      }
+    }
+  ],
+  "fr": {
+    "titre": "Cimetière d’Eyüp",
+    "lieu": "Eyüp",
+    "moment": null,
+    "texte": [
+      "Le cimetière d’Eyüp monte sur la colline, au-dessus de la Corne d’Or. Sous un arbre en fleurs mauves, un chat roux et blanc tient la pose le temps qu’il faut."
+    ],
+    "adresse": "cimetiere-d-eyup"
+  },
+  "en": {
+    "titre": "Eyüp cemetery",
+    "lieu": "Eyüp",
+    "moment": null,
+    "texte": [
+      "Eyüp cemetery climbs the hill above the Golden Horn. Under a tree in mauve blossom, a ginger-and-white cat holds the pose for as long as it takes."
+    ],
+    "adresse": "eyup-cemetery"
+  },
+  "de": {
+    "titre": "Friedhof von Eyüp",
+    "lieu": "Eyüp",
+    "moment": null,
+    "texte": [
+      "Der Friedhof von Eyüp zieht sich den Hügel über dem Goldenen Horn hinauf. Unter einem Baum mit lila Blüten hält eine rot gefleckte Katze still, so lange es nötig ist."
+    ],
+    "adresse": "friedhof-von-eyup"
+  },
+  "it": {
+    "titre": "Cimitero di Eyüp",
+    "lieu": "Eyüp",
+    "moment": null,
+    "texte": [
+      "Il cimitero di Eyüp sale sulla collina, sopra il Corno d’Oro. Sotto un albero dai fiori lilla un gatto rosso e bianco resta in posa per tutto il tempo necessario."
+    ],
+    "adresse": "cimitero-di-eyup"
+  }
+}

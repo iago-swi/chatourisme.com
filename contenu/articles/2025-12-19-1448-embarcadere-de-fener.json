@@ -1,0 +1,67 @@
+{
+  "date": "2025-12-19",
+  "heure": "14:48",
+  "tri": "14:48",
+  "fuseau": "+03:00",
+  "pays": "tr",
+  "ville": "Istanbul",
+  "lat": 41.0303,
+  "lon": 28.9525,
+  "photos": [
+    {
+      "image": "balat-fener/fener-roux",
+      "fr": {
+        "alt": "Un chat roux endormi sur le rebord, les pattes dans le vide",
+        "legende": ""
+      },
+      "en": {
+        "alt": "A ginger cat asleep on the sill with its legs dangling",
+        "legende": ""
+      },
+      "de": {
+        "alt": "Eine rote Katze schläft auf dem Sims, die Beine baumeln herunter",
+        "legende": ""
+      },
+      "it": {
+        "alt": "Un gatto rosso addormentato sul davanzale, con le zampe a penzoloni",
+        "legende": ""
+      }
+    }
+  ],
+  "fr": {
+    "titre": "Embarcadère de Fener",
+    "lieu": "Fener",
+    "moment": null,
+    "texte": [
+      "Au bord de la Corne d’Or, les passagers attendent le bateau. Sur le rebord de la fenêtre, un chat roux l’attend aussi, de toutes ses forces, c’est-à-dire d’aucune."
+    ],
+    "adresse": "embarcadere-de-fener"
+  },
+  "en": {
+    "titre": "Fener pier",
+    "lieu": "Fener",
+    "moment": null,
+    "texte": [
+      "On the edge of the Golden Horn, passengers wait for the boat. On the window sill, a ginger cat is waiting too, with every ounce of his energy, which is to say none."
+    ],
+    "adresse": "fener-pier"
+  },
+  "de": {
+    "titre": "Fähranleger Fener",
+    "lieu": "Fener",
+    "moment": null,
+    "texte": [
+      "Am Goldenen Horn wartet man auf das Boot. Auf dem Fenstersims wartet auch eine rote Katze, mit ganzer Kraft, also mit gar keiner."
+    ],
+    "adresse": "fahranleger-fener"
+  },
+  "it": {
+    "titre": "Imbarcadero di Fener",
+    "lieu": "Fener",
+    "moment": null,
+    "texte": [
+      "In riva al Corno d’Oro i passeggeri aspettano il battello. Sul davanzale della finestra lo aspetta anche un gatto rosso, con tutte le sue forze, cioè nessuna."
+    ],
+    "adresse": "imbarcadero-di-fener"
+  }
+}

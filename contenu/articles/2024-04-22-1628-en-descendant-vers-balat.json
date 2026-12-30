@@ -1,0 +1,67 @@
+{
+  "date": "2024-04-22",
+  "heure": "16:28",
+  "tri": "16:28",
+  "fuseau": "+03:00",
+  "pays": "tr",
+  "ville": "Istanbul",
+  "lat": 41.029,
+  "lon": 28.9455,
+  "photos": [
+    {
+      "image": "un-mois-a-istanbul/sac",
+      "fr": {
+        "alt": "Le chat tigré debout sur un sac posé sur un rebord, la queue dressée, devant le mur bleu",
+        "legende": "16&nbsp;h&nbsp;36. Le sac."
+      },
+      "en": {
+        "alt": "The tabby standing on a bag on a ledge, tail up, in front of the blue wall",
+        "legende": "4:36&nbsp;pm. The bag."
+      },
+      "de": {
+        "alt": "Die getigerte Katze steht mit erhobenem Schwanz auf einer Tasche auf einem Sims, vor der blauen Wand",
+        "legende": "16.36&nbsp;Uhr. Die Tasche."
+      },
+      "it": {
+        "alt": "Il gatto tigrato in piedi su una borsa appoggiata su un davanzale, con la coda dritta, davanti al muro blu",
+        "legende": "16:36. La borsa."
+      }
+    }
+  ],
+  "fr": {
+    "titre": "En descendant vers Balat",
+    "lieu": "Balat",
+    "moment": null,
+    "texte": [
+      "Un chat tigré longe un mur bleu, puis grimpe sur un sac posé là. Le sac n’est pas à lui. Le mur non plus, mais personne ne proteste."
+    ],
+    "adresse": "en-descendant-vers-balat"
+  },
+  "en": {
+    "titre": "On the way down to Balat",
+    "lieu": "Balat",
+    "moment": null,
+    "texte": [
+      "A tabby walks along a blue wall, then climbs onto a bag left there. The bag isn’t its own. Neither is the wall, but nobody objects."
+    ],
+    "adresse": "on-the-way-down-to-balat"
+  },
+  "de": {
+    "titre": "Auf dem Weg hinunter nach Balat",
+    "lieu": "Balat",
+    "moment": null,
+    "texte": [
+      "Eine Getigerte läuft an einer blauen Wand entlang und klettert dann auf eine Tasche, die dort liegt. Die Tasche gehört ihr nicht. Die Wand auch nicht, aber niemand beschwert sich."
+    ],
+    "adresse": "auf-dem-weg-hinunter-nach-balat"
+  },
+  "it": {
+    "titre": "Scendendo verso Balat",
+    "lieu": "Balat",
+    "moment": null,
+    "texte": [
+      "Un gatto tigrato costeggia un muro blu, poi sale su una borsa lasciata lì. La borsa non è sua. Nemmeno il muro, ma nessuno protesta."
+    ],
+    "adresse": "scendendo-verso-balat"
+  }
+}

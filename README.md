@@ -12,6 +12,16 @@ python -m http.server 8140 --directory site
 
 Puis ouvrir http://localhost:8140 dans un navigateur.
 
+## Ajouter un article
+
+```
+python outils/saisie.py
+```
+
+Une page s'ouvre sur l'ordinateur. On y dépose des photos, on tape quelques notes, on vérifie l'endroit sur la carte. Claude rédige l'article en français, on le relit dans la page, puis « Publier » le traduit, fabrique les pages, l'enregistre sur GitHub et l'envoie sur le serveur. Avec `--essai`, tout se passe sur l'ordinateur et rien n'est publié.
+
+Chaque article est une fiche dans `contenu/articles/`. Après une correction à la main dans une fiche, `python outils/fabriquer.py` refait les pages.
+
 ## Mettre le site en ligne
 
 ```
@@ -23,7 +33,8 @@ Sans option, le script fait un essai à blanc : il compare le dossier `site/` du
 ## Ce que contient ce dépôt
 
 - `site/` : le site, tel qu'il est mis en ligne.
-- `outils/` : les scripts du projet, dont la mise en ligne.
+- `contenu/` : une fiche par article, d'où sont fabriquées les pages des articles.
+- `outils/` : les scripts du projet : saisie d'un article, fabrication des pages, mise en ligne.
 - `archive/` : les anciennes versions (jusqu'à la 1.0) et les pistes abandonnées. Les versions suivantes se retrouvent par leur étiquette.
 - `assets/` : la matière première, privée et absente de ce dépôt. `assets/input/` contient ce que l'auteur fournit (photos originales, traces GPS, lieux), `assets/generated/` les originaux des images et vidéos générées.
 

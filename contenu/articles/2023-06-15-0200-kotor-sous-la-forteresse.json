@@ -1,0 +1,105 @@
+{
+  "date": "2023-06-15",
+  "heure": null,
+  "tri": "02:00",
+  "fuseau": "+02:00",
+  "pays": "me",
+  "ville": "Kotor",
+  "lat": 42.4247,
+  "lon": 18.7712,
+  "photos": [
+    {
+      "image": "kotor/remparts",
+      "fr": {
+        "alt": "Les remparts éclairés sur la colline, la nuit, au-dessus des pavés mouillés",
+        "legende": "Les remparts, jusqu’en haut."
+      },
+      "en": {
+        "alt": "The floodlit walls on the hill at night, above wet cobblestones",
+        "legende": "The walls, all the way up."
+      },
+      "de": {
+        "alt": "Die beleuchteten Mauern am Hang, nachts, über nassem Kopfsteinpflaster",
+        "legende": "Die Mauern, bis ganz nach oben."
+      },
+      "it": {
+        "alt": "Le mura illuminate sulla collina, di notte, sopra il selciato bagnato",
+        "legende": "Le mura, fino in cima."
+      }
+    },
+    {
+      "image": "kotor/cathedrale",
+      "fr": {
+        "alt": "La cathédrale Saint-Tryphon éclairée, la nuit, sur une place vide",
+        "legende": "La cathédrale Saint-Tryphon."
+      },
+      "en": {
+        "alt": "The Cathedral of Saint Tryphon lit up at night on an empty square",
+        "legende": "The Cathedral of Saint Tryphon."
+      },
+      "de": {
+        "alt": "Die beleuchtete Kathedrale des heiligen Tryphon, nachts, an einem leeren Platz",
+        "legende": "Die Kathedrale des heiligen Tryphon."
+      },
+      "it": {
+        "alt": "La cattedrale di San Trifone illuminata, di notte, su una piazza vuota",
+        "legende": "La cattedrale di San Trifone."
+      }
+    },
+    {
+      "image": "kotor/roux",
+      "fr": {
+        "alt": "Un chat roux marche sur les pavés, la nuit, dans une lumière orange",
+        "legende": "La ronde de nuit."
+      },
+      "en": {
+        "alt": "A ginger cat walking on the cobblestones at night, in orange light",
+        "legende": "The night watch."
+      },
+      "de": {
+        "alt": "Eine rote Katze läuft nachts über das Pflaster, in orangefarbenem Licht",
+        "legende": "Die Nachtwache."
+      },
+      "it": {
+        "alt": "Un gatto rosso cammina sul selciato, di notte, in una luce arancione",
+        "legende": "La ronda di notte."
+      }
+    }
+  ],
+  "fr": {
+    "titre": "Sous la forteresse",
+    "lieu": "Kotor",
+    "moment": "en pleine nuit",
+    "texte": [
+      "Il a plu. Au-dessus de la ville, les remparts éclairés grimpent jusqu’à la vieille forteresse. En bas, la cathédrale Saint-Tryphon a la place pour elle seule, ou presque&#8239;: un chat roux fait sa ronde."
+    ],
+    "adresse": "kotor-sous-la-forteresse"
+  },
+  "en": {
+    "titre": "Below the fortress",
+    "lieu": "Kotor",
+    "moment": "in the middle of the night",
+    "texte": [
+      "It has rained. Above the town, the floodlit walls climb up to the old fortress. Down below, the Cathedral of Saint Tryphon has the square to itself, or nearly: a ginger cat is doing its rounds."
+    ],
+    "adresse": "kotor-below-the-fortress"
+  },
+  "de": {
+    "titre": "Unter der Festung",
+    "lieu": "Kotor",
+    "moment": "mitten in der Nacht",
+    "texte": [
+      "Es hat geregnet. Über der Stadt ziehen sich die beleuchteten Mauern bis zur alten Festung hinauf. Unten hat die Kathedrale des heiligen Tryphon den Platz für sich allein, oder fast: Eine rote Katze dreht ihre Runde."
+    ],
+    "adresse": "kotor-unter-der-festung"
+  },
+  "it": {
+    "titre": "Sotto la fortezza",
+    "lieu": "Kotor",
+    "moment": "in piena notte",
+    "texte": [
+      "Ha piovuto. Sopra la città, le mura illuminate salgono fino alla vecchia fortezza. In basso, la cattedrale di San Trifone ha la piazza tutta per sé, o quasi: un gatto rosso fa il suo giro."
+    ],
+    "adresse": "kotor-sotto-la-fortezza"
+  }
+}

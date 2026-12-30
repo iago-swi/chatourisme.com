@@ -1,0 +1,86 @@
+{
+  "date": "2025-12-18",
+  "heure": "14:40",
+  "tri": "14:40",
+  "fuseau": "+03:00",
+  "pays": "tr",
+  "ville": "Istanbul",
+  "lat": 41.0102,
+  "lon": 28.9661,
+  "photos": [
+    {
+      "image": "istanbul-18-decembre/sahaflar-livres",
+      "fr": {
+        "alt": "Un chat à poils longs assis sur une pile de livres posée sur un tabouret",
+        "legende": "Chimie organique en dessous, chat au-dessus."
+      },
+      "en": {
+        "alt": "A long-haired cat sitting on a pile of books on a stool",
+        "legende": "Organic chemistry below, cat above."
+      },
+      "de": {
+        "alt": "Eine langhaarige Katze sitzt auf einem Bücherstapel auf einem Hocker",
+        "legende": "Unten organische Chemie, oben Katze."
+      },
+      "it": {
+        "alt": "Un gatto a pelo lungo seduto su una pila di libri appoggiata su uno sgabello",
+        "legende": "Chimica organica sotto, gatto sopra."
+      }
+    },
+    {
+      "image": "istanbul-18-decembre/sahaflar-platane",
+      "fr": {
+        "alt": "Deux chats endormis l’un contre l’autre au pied d’un platane",
+        "legende": "Le rayon des ouvrages reliés."
+      },
+      "en": {
+        "alt": "Two cats asleep against each other at the foot of a plane tree",
+        "legende": "A well-bound pair."
+      },
+      "de": {
+        "alt": "Zwei Katzen schlafen aneinandergeschmiegt am Stamm einer Platane",
+        "legende": "Zwei gut gebundene Exemplare."
+      },
+      "it": {
+        "alt": "Due gatti addormentati l’uno contro l’altro ai piedi di un platano",
+        "legende": "Il reparto dei volumi rilegati."
+      }
+    }
+  ],
+  "fr": {
+    "titre": "Le bazar des livres",
+    "lieu": "Beyazıt",
+    "moment": null,
+    "texte": [
+      "Sahaflar, le marché des libraires, se cache à côté du Grand Bazar. J’y ai photographié quatre chats en six minutes."
+    ],
+    "adresse": "beyazit-le-bazar-des-livres"
+  },
+  "en": {
+    "titre": "The book bazaar",
+    "lieu": "Beyazıt",
+    "moment": null,
+    "texte": [
+      "Sahaflar, the booksellers’ market, is tucked away beside the Grand Bazaar. I photographed four cats there in six minutes."
+    ],
+    "adresse": "beyazit-the-book-bazaar"
+  },
+  "de": {
+    "titre": "Der Bücherbasar",
+    "lieu": "Beyazıt",
+    "moment": null,
+    "texte": [
+      "Sahaflar, der Markt der Buchhändler, liegt versteckt neben dem Gedeckten Basar. Dort habe ich in sechs Minuten vier Katzen fotografiert."
+    ],
+    "adresse": "beyazit-der-bucherbasar"
+  },
+  "it": {
+    "titre": "Il bazar dei libri",
+    "lieu": "Beyazıt",
+    "moment": null,
+    "texte": [
+      "Sahaflar, il mercato dei librai, si nasconde accanto al Gran Bazar. Lì ho fotografato quattro gatti in sei minuti."
+    ],
+    "adresse": "beyazit-il-bazar-dei-libri"
+  }
+}

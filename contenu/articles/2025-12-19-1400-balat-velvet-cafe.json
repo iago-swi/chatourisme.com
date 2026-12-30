@@ -1,0 +1,90 @@
+{
+  "date": "2025-12-19",
+  "heure": "14:00",
+  "tri": "14:00",
+  "fuseau": "+03:00",
+  "pays": "tr",
+  "ville": "Istanbul",
+  "lat": 41.0296,
+  "lon": 28.949,
+  "photos": [
+    {
+      "image": "balat-fener/velvet-coussins",
+      "fr": {
+        "alt": "Un chat tigré endormi sur une pile de coussins verts et fleuris",
+        "legende": "14&nbsp;h&nbsp;00. Il dort."
+      },
+      "en": {
+        "alt": "A tabby cat asleep on a pile of green and flowered cushions",
+        "legende": "2:00&nbsp;pm. He sleeps."
+      },
+      "de": {
+        "alt": "Eine getigerte Katze schläft auf einem Stapel grüner und geblümter Kissen",
+        "legende": "14.00&nbsp;Uhr. Sie schläft."
+      },
+      "it": {
+        "alt": "Un gatto tigrato addormentato su una pila di cuscini verdi e a fiori",
+        "legende": "14:00. Dorme."
+      }
+    },
+    {
+      "image": "balat-fener/velvet-the",
+      "fr": {
+        "alt": "Une tasse de thé orange, le chat endormi à l’arrière-plan",
+        "legende": "14&nbsp;h&nbsp;13. Je bois."
+      },
+      "en": {
+        "alt": "An orange cup of tea, with the sleeping cat in the background",
+        "legende": "2:13&nbsp;pm. I drink."
+      },
+      "de": {
+        "alt": "Eine orangefarbene Teetasse, im Hintergrund die schlafende Katze",
+        "legende": "14.13&nbsp;Uhr. Ich trinke."
+      },
+      "it": {
+        "alt": "Una tazza di tè arancione, il gatto addormentato sullo sfondo",
+        "legende": "14:13. Bevo."
+      }
+    }
+  ],
+  "fr": {
+    "titre": "Velvet Cafe",
+    "lieu": "Balat",
+    "moment": null,
+    "texte": [
+      "La meilleure place est prise. Le chat tigré a empilé les coussins, ou quelqu’un l’a fait pour lui, et il n’a aucune intention de partager.",
+      "Je m’installe à côté avec un thé. Vingt minutes plus tard, un seul de nous deux a bougé."
+    ],
+    "adresse": "balat-velvet-cafe"
+  },
+  "en": {
+    "titre": "Velvet Cafe",
+    "lieu": "Balat",
+    "moment": null,
+    "texte": [
+      "The best seat is taken. The tabby has stacked up the cushions, or someone did it for him, and he has no intention of sharing.",
+      "I sit down next to him with a tea. Twenty minutes later, only one of us has moved."
+    ],
+    "adresse": "balat-velvet-cafe"
+  },
+  "de": {
+    "titre": "Velvet Cafe",
+    "lieu": "Balat",
+    "moment": null,
+    "texte": [
+      "Der beste Platz ist besetzt. Die getigerte Katze hat die Kissen gestapelt, oder jemand hat es für sie getan, und sie hat nicht vor zu teilen.",
+      "Ich setze mich mit einem Tee daneben. Zwanzig Minuten später hat sich nur eine Partei bewegt."
+    ],
+    "adresse": "balat-velvet-cafe"
+  },
+  "it": {
+    "titre": "Velvet Cafe",
+    "lieu": "Balat",
+    "moment": null,
+    "texte": [
+      "Il posto migliore è occupato. Il gatto tigrato ha impilato i cuscini, o qualcuno l’ha fatto per lui, e non ha nessuna intenzione di condividere.",
+      "Mi siedo accanto con un tè. Venti minuti dopo, solo uno di noi due si è mosso."
+    ],
+    "adresse": "balat-velvet-cafe"
+  }
+}

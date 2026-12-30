@@ -1,0 +1,67 @@
+{
+  "date": "2025-12-23",
+  "heure": "11:04",
+  "tri": "11:04",
+  "fuseau": "+03:00",
+  "pays": "tr",
+  "ville": "Istanbul",
+  "lat": 41.027,
+  "lon": 28.952,
+  "photos": [
+    {
+      "image": "balat-fener/corne-d-or",
+      "fr": {
+        "alt": "Vue sur les toits de Fener et la Corne d’Or sous un ciel nuageux",
+        "legende": ""
+      },
+      "en": {
+        "alt": "View over the rooftops of Fener and the Golden Horn under a cloudy sky",
+        "legende": ""
+      },
+      "de": {
+        "alt": "Blick über die Dächer von Fener und das Goldene Horn unter bewölktem Himmel",
+        "legende": ""
+      },
+      "it": {
+        "alt": "Vista sui tetti di Fener e sul Corno d’Oro sotto un cielo nuvoloso",
+        "legende": ""
+      }
+    }
+  ],
+  "fr": {
+    "titre": "Les toits de Fener",
+    "lieu": "Fener",
+    "moment": null,
+    "texte": [
+      "Vue sur les toits de Fener et la Corne d’Or, sous un ciel nuageux. Pas un chat sur la photo."
+    ],
+    "adresse": "les-toits-de-fener"
+  },
+  "en": {
+    "titre": "The rooftops of Fener",
+    "lieu": "Fener",
+    "moment": null,
+    "texte": [
+      "A view over the rooftops of Fener and the Golden Horn, under a cloudy sky. Not a cat in the photo."
+    ],
+    "adresse": "the-rooftops-of-fener"
+  },
+  "de": {
+    "titre": "Die Dächer von Fener",
+    "lieu": "Fener",
+    "moment": null,
+    "texte": [
+      "Blick über die Dächer von Fener und das Goldene Horn, unter bewölktem Himmel. Keine Katze auf dem Foto."
+    ],
+    "adresse": "die-dacher-von-fener"
+  },
+  "it": {
+    "titre": "I tetti di Fener",
+    "lieu": "Fener",
+    "moment": null,
+    "texte": [
+      "Vista sui tetti di Fener e sul Corno d’Oro, sotto un cielo nuvoloso. Nemmeno un gatto nella foto."
+    ],
+    "adresse": "i-tetti-di-fener"
+  }
+}

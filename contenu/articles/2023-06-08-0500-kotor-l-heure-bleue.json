@@ -1,0 +1,105 @@
+{
+  "date": "2023-06-08",
+  "heure": null,
+  "tri": "05:00",
+  "fuseau": "+02:00",
+  "pays": "me",
+  "ville": "Kotor",
+  "lat": 42.4247,
+  "lon": 18.7712,
+  "photos": [
+    {
+      "image": "kotor/porte",
+      "fr": {
+        "alt": "Une porte de la vieille ville et un clocher, à l’aube, lampes allumées",
+        "legende": "Une porte de la vieille ville."
+      },
+      "en": {
+        "alt": "An old town gate and a bell tower at dawn, lamps still lit",
+        "legende": "One of the old town gates."
+      },
+      "de": {
+        "alt": "Ein Tor der Altstadt und ein Glockenturm im Morgengrauen, die Lampen brennen noch",
+        "legende": "Eines der Tore der Altstadt."
+      },
+      "it": {
+        "alt": "Una porta della città vecchia e un campanile all’alba, con le lampade accese",
+        "legende": "Una delle porte della città vecchia."
+      }
+    },
+    {
+      "image": "kotor/parapluies",
+      "fr": {
+        "alt": "Des parapluies de toutes les couleurs suspendus au-dessus d’une ruelle",
+        "legende": "Les parapluies."
+      },
+      "en": {
+        "alt": "Umbrellas of every colour hanging above a lane",
+        "legende": "The umbrellas."
+      },
+      "de": {
+        "alt": "Bunte Regenschirme hängen über einer Gasse",
+        "legende": "Die Regenschirme."
+      },
+      "it": {
+        "alt": "Ombrelli di tutti i colori appesi sopra un vicolo",
+        "legende": "Gli ombrelli."
+      }
+    },
+    {
+      "image": "kotor/ruelle",
+      "fr": {
+        "alt": "Un chat blanc et tigré assis au pied d’un mur, dans une ruelle à l’aube",
+        "legende": "Le passant."
+      },
+      "en": {
+        "alt": "A white and tabby cat sitting at the foot of a wall in a lane at dawn",
+        "legende": "The passer-by."
+      },
+      "de": {
+        "alt": "Eine hell gescheckte Tigerkatze sitzt vor einer Mauer, in einer Gasse im Morgengrauen",
+        "legende": "Der Passant."
+      },
+      "it": {
+        "alt": "Un gatto bianco e tigrato seduto ai piedi di un muro, in un vicolo all’alba",
+        "legende": "Il passante."
+      }
+    }
+  ],
+  "fr": {
+    "titre": "L’heure bleue",
+    "lieu": "Kotor",
+    "moment": "à l’aube",
+    "texte": [
+      "Les lampes d’une des portes de la ville sont encore allumées, une ruelle est couverte de parapluies, et le seul passant a quatre pattes."
+    ],
+    "adresse": "kotor-l-heure-bleue"
+  },
+  "en": {
+    "titre": "Blue hour",
+    "lieu": "Kotor",
+    "moment": "at dawn",
+    "texte": [
+      "The lamps of one of the town gates are still lit, one lane is roofed with umbrellas, and the only passer-by has four legs."
+    ],
+    "adresse": "kotor-blue-hour"
+  },
+  "de": {
+    "titre": "Blaue Stunde",
+    "lieu": "Kotor",
+    "moment": "im Morgengrauen",
+    "texte": [
+      "An einem der Stadttore brennen noch die Lampen, eine Gasse ist mit Regenschirmen überdacht, und der einzige Passant hat vier Pfoten."
+    ],
+    "adresse": "kotor-blaue-stunde"
+  },
+  "it": {
+    "titre": "L’ora blu",
+    "lieu": "Kotor",
+    "moment": "all’alba",
+    "texte": [
+      "Le lampade di una delle porte della città sono ancora accese, un vicolo è coperto di ombrelli, e l’unico passante ha quattro zampe."
+    ],
+    "adresse": "kotor-l-ora-blu"
+  }
+}

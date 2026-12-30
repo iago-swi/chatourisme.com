@@ -1,0 +1,67 @@
+{
+  "date": "2023-06-04",
+  "heure": "08:45",
+  "tri": "08:45",
+  "fuseau": "+02:00",
+  "pays": "me",
+  "ville": "Kotor",
+  "lat": 42.4247,
+  "lon": 18.7712,
+  "photos": [
+    {
+      "image": "kotor/benne",
+      "fr": {
+        "alt": "Un chat gris et blanc à poils longs assis sur une benne à ordures, les yeux mi-clos",
+        "legende": "Table avec vue."
+      },
+      "en": {
+        "alt": "A long-haired grey-and-white cat sitting on a rubbish container, eyes half closed",
+        "legende": "Table with a view."
+      },
+      "de": {
+        "alt": "Eine langhaarige graue Katze mit hellem Latz sitzt mit halb geschlossenen Augen auf einem Müllcontainer",
+        "legende": "Tisch mit Aussicht."
+      },
+      "it": {
+        "alt": "Un gatto grigio e bianco a pelo lungo seduto su un cassonetto, con gli occhi socchiusi",
+        "legende": "Tavolo con vista."
+      }
+    }
+  ],
+  "fr": {
+    "titre": "Le petit-déjeuner",
+    "lieu": "Kotor",
+    "moment": null,
+    "texte": [
+      "Les terrasses ne servent peut-être pas encore, mais celui-ci a ses habitudes ailleurs. La carte change tous les jours, et il est arrivé avant tout le monde."
+    ],
+    "adresse": "kotor-le-petit-dejeuner"
+  },
+  "en": {
+    "titre": "Breakfast",
+    "lieu": "Kotor",
+    "moment": null,
+    "texte": [
+      "The cafés may not be serving yet, but this one has his own regular haunt. The menu changes every day, and he got there first."
+    ],
+    "adresse": "kotor-breakfast"
+  },
+  "de": {
+    "titre": "Das Frühstück",
+    "lieu": "Kotor",
+    "moment": null,
+    "texte": [
+      "Vielleicht bedienen die Cafés noch nicht, aber diese Katze hat ihr eigenes Stammlokal. Die Karte wechselt täglich, und sie war als Erste da."
+    ],
+    "adresse": "kotor-das-fruhstuck"
+  },
+  "it": {
+    "titre": "La colazione",
+    "lieu": "Kotor",
+    "moment": null,
+    "texte": [
+      "Forse i locali all’aperto non servono ancora, ma questo ha le sue abitudini altrove. Il menu cambia ogni giorno, e lui è arrivato prima di tutti."
+    ],
+    "adresse": "kotor-la-colazione"
+  }
+}

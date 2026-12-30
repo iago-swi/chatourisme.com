@@ -1,0 +1,105 @@
+{
+  "date": "2023-06-04",
+  "heure": null,
+  "tri": "06:30",
+  "fuseau": "+02:00",
+  "pays": "me",
+  "ville": "Kotor",
+  "lat": 42.4247,
+  "lon": 18.7712,
+  "photos": [
+    {
+      "image": "kotor/terrasse",
+      "fr": {
+        "alt": "Un chat noir assis sur une table, au milieu d’une terrasse vide",
+        "legende": "La terrasse est complète."
+      },
+      "en": {
+        "alt": "A black cat sitting on a table in the middle of an empty terrace",
+        "legende": "The terrace is fully booked."
+      },
+      "de": {
+        "alt": "Eine schwarze Katze sitzt auf einem Tisch, mitten auf einer leeren Terrasse",
+        "legende": "Die Terrasse ist ausgebucht."
+      },
+      "it": {
+        "alt": "Un gatto nero seduto su un tavolo, in mezzo a una terrazza vuota",
+        "legende": "La terrazza è al completo."
+      }
+    },
+    {
+      "image": "kotor/tonneau",
+      "fr": {
+        "alt": "Un chat gris couché dans un tonneau",
+        "legende": "Le tonneau aussi."
+      },
+      "en": {
+        "alt": "A grey cat lying in a barrel",
+        "legende": "So is the barrel."
+      },
+      "de": {
+        "alt": "Eine graue Katze liegt in einem Fass",
+        "legende": "Das Fass auch."
+      },
+      "it": {
+        "alt": "Un gatto grigio sdraiato in una botte",
+        "legende": "Anche la botte."
+      }
+    },
+    {
+      "image": "kotor/chaise",
+      "fr": {
+        "alt": "Un chat tigré et blanc sur une chaise en osier, sous des volets verts",
+        "legende": "Sous surveillance vidéo, dit le panneau."
+      },
+      "en": {
+        "alt": "A tabby and white cat on a wicker chair under green shutters",
+        "legende": "Under video surveillance, says the sign."
+      },
+      "de": {
+        "alt": "Eine getigerte, hell gescheckte Katze auf einem Korbstuhl unter grünen Fensterläden",
+        "legende": "Videoüberwacht, sagt das Schild."
+      },
+      "it": {
+        "alt": "Un gatto tigrato e bianco su una sedia di vimini, sotto persiane verdi",
+        "legende": "Videosorvegliato, dice il cartello."
+      }
+    }
+  ],
+  "fr": {
+    "titre": "Avant les terrasses",
+    "lieu": "Kotor",
+    "moment": "tôt le matin",
+    "texte": [
+      "Presque toutes mes photos de Kotor sont prises entre l’aube et le petit-déjeuner. À cette heure-là, les terrasses sont vides, les ruelles aussi, et chaque chat a déjà choisi sa place&#8239;: une terrasse entière, un tonneau, une chaise sous des volets verts."
+    ],
+    "adresse": "kotor-avant-les-terrasses"
+  },
+  "en": {
+    "titre": "Before the terraces open",
+    "lieu": "Kotor",
+    "moment": "early morning",
+    "texte": [
+      "Almost all my photos of Kotor were taken between dawn and breakfast. At that hour the terraces are empty, so are the lanes, and every cat has already picked its spot: a whole terrace, a barrel, a chair under green shutters."
+    ],
+    "adresse": "kotor-before-the-terraces-open"
+  },
+  "de": {
+    "titre": "Vor den Terrassen",
+    "lieu": "Kotor",
+    "moment": "früh am Morgen",
+    "texte": [
+      "Fast alle meine Fotos von Kotor sind zwischen Morgendämmerung und Frühstück entstanden. Um diese Zeit sind die Terrassen leer, die Gassen auch, und jede Katze hat ihren Platz schon gewählt: eine ganze Terrasse, ein Fass, einen Stuhl unter grünen Fensterläden."
+    ],
+    "adresse": "kotor-vor-den-terrassen"
+  },
+  "it": {
+    "titre": "Prima dei tavolini",
+    "lieu": "Kotor",
+    "moment": "di primo mattino",
+    "texte": [
+      "Quasi tutte le mie foto di Kotor sono scattate tra l’alba e la colazione. A quell’ora le terrazze sono vuote, i vicoli anche, e ogni gatto ha già scelto il suo posto: un’intera terrazza, una botte, una sedia sotto le persiane verdi."
+    ],
+    "adresse": "kotor-prima-dei-tavolini"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "date": "2025-12-23",
+  "heure": "13:05",
+  "tri": "13:05",
+  "fuseau": "+03:00",
+  "pays": "tr",
+  "ville": "Istanbul",
+  "lat": 41.0305,
+  "lon": 28.944,
+  "photos": [
+    {
+      "image": "balat-fener/brocante-loin",
+      "fr": {
+        "alt": "Un chat noir presque caché parmi les colliers et les bibelots d’une boutique",
+        "legende": "Cherchez le vendeur."
+      },
+      "en": {
+        "alt": "A black cat almost hidden among the necklaces and trinkets of a shop",
+        "legende": "Find the shopkeeper."
+      },
+      "de": {
+        "alt": "Eine schwarze Katze, fast versteckt zwischen Halsketten und Krimskrams in einem Laden",
+        "legende": "Such die Verkäuferin."
+      },
+      "it": {
+        "alt": "Un gatto nero quasi nascosto tra le collane e i ninnoli di un negozio",
+        "legende": "Cercate il venditore."
+      }
+    }
+  ],
+  "fr": {
+    "titre": "Une boutique de bibelots",
+    "lieu": "Balat",
+    "moment": null,
+    "texte": [
+      "En descendant vers Balat, une boutique déborde de colliers, de lampes, de flacons et d’encens. Un seul article vous suit du regard."
+    ],
+    "adresse": "balat-une-boutique-de-bibelots"
+  },
+  "en": {
+    "titre": "A trinket shop",
+    "lieu": "Balat",
+    "moment": null,
+    "texte": [
+      "On the way down to Balat, a shop is overflowing with necklaces, lamps, bottles and incense. Only one item follows you with its eyes."
+    ],
+    "adresse": "balat-a-trinket-shop"
+  },
+  "de": {
+    "titre": "Ein Laden voller Krimskrams",
+    "lieu": "Balat",
+    "moment": null,
+    "texte": [
+      "Auf dem Weg hinunter nach Balat quillt ein Laden über vor Halsketten, Lampen, Fläschchen und Räucherstäbchen. Nur ein einziger Artikel folgt dir mit den Augen."
+    ],
+    "adresse": "balat-ein-laden-voller-krimskrams"
+  },
+  "it": {
+    "titre": "Un negozio di ninnoli",
+    "lieu": "Balat",
+    "moment": null,
+    "texte": [
+      "Scendendo verso Balat, un negozio trabocca di collane, lampade, boccette e incenso. Un solo articolo vi segue con lo sguardo."
+    ],
+    "adresse": "balat-un-negozio-di-ninnoli"
+  }
+}

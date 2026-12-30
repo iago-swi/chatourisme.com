@@ -1,3 +1,9 @@
 # Page affichée quand une adresse n'existe pas.
 # Le chemin part de la racine du domaine : le site doit donc être installé à la racine (chatourisme.com/).
 ErrorDocument 404 /404.html
+
+# Les anciens récits et la page « Carnets » sont devenus des articles : leurs adresses mènent à la liste.
+RedirectMatch 301 ^/fr/(blog/.*|montenegro/kotor\.html|carnets\.html)$ /fr/articles.html
+RedirectMatch 301 ^/en/(blog/.*|montenegro/kotor\.html|travel-notes\.html)$ /en/articles.html
+RedirectMatch 301 ^/de/(blog/.*|montenegro/kotor\.html|reisenotizen\.html)$ /de/artikel.html
+RedirectMatch 301 ^/it/(blog/.*|montenegro/kotor\.html|taccuini\.html)$ /it/articoli.html

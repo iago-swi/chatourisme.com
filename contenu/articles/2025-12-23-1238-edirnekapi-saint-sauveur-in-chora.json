@@ -1,0 +1,90 @@
+{
+  "date": "2025-12-23",
+  "heure": "12:38",
+  "tri": "12:38",
+  "fuseau": "+03:00",
+  "pays": "tr",
+  "ville": "Istanbul",
+  "lat": 41.0312,
+  "lon": 28.9392,
+  "photos": [
+    {
+      "image": "balat-fener/chora-noir",
+      "fr": {
+        "alt": "Un chat noir et blanc couché sur un meuble en bois, dans la nef de Saint-Sauveur-in-Chora",
+        "legende": "L’accueil."
+      },
+      "en": {
+        "alt": "A black-and-white cat lying on a piece of wooden furniture in the nave of the Chora Church",
+        "legende": "Reception."
+      },
+      "de": {
+        "alt": "Eine gescheckte Katze liegt auf einem Holzmöbel im Kirchenschiff der Chora-Kirche",
+        "legende": "Der Empfang."
+      },
+      "it": {
+        "alt": "Un gatto bianco e nero sdraiato su un mobile di legno, nella navata di San Salvatore in Chora",
+        "legende": "L’accoglienza."
+      }
+    },
+    {
+      "image": "balat-fener/chora-tapis",
+      "fr": {
+        "alt": "Un chat clair assis sur le tapis rose de Saint-Sauveur-in-Chora, les yeux vers le plafond",
+        "legende": "Le visiteur attentif."
+      },
+      "en": {
+        "alt": "A pale cat sitting on the pink carpet of the Chora Church, looking up at the ceiling",
+        "legende": "The attentive visitor."
+      },
+      "de": {
+        "alt": "Eine helle Katze sitzt auf dem rosa Teppich der Chora-Kirche und schaut zur Decke",
+        "legende": "Der aufmerksame Gast."
+      },
+      "it": {
+        "alt": "Un gatto chiaro seduto sul tappeto rosa di San Salvatore in Chora, con gli occhi rivolti al soffitto",
+        "legende": "Il visitatore attento."
+      }
+    }
+  ],
+  "fr": {
+    "titre": "Saint-Sauveur-in-Chora",
+    "lieu": "Edirnekapı",
+    "moment": null,
+    "texte": [
+      "Je monte à Saint-Sauveur-in-Chora, à moins d’un kilomètre de Balat. On y vient pour les fresques et les mosaïques byzantines.",
+      "Deux chats occupent les lieux, l’un sur un meuble en bois, l’autre au milieu du tapis, la queue enroulée sur les pattes. Tous les visiteurs lèvent les yeux vers le plafond. Lui aussi."
+    ],
+    "adresse": "edirnekapi-saint-sauveur-in-chora"
+  },
+  "en": {
+    "titre": "The Chora Church",
+    "lieu": "Edirnekapı",
+    "moment": null,
+    "texte": [
+      "I walk up to the Chora Church, less than a kilometre from Balat. People come for the Byzantine frescoes and mosaics.",
+      "Two cats are in residence, one on a piece of wooden furniture, the other in the middle of the carpet with its tail wrapped around its paws. All the visitors are looking up at the ceiling. So is the cat."
+    ],
+    "adresse": "edirnekapi-the-chora-church"
+  },
+  "de": {
+    "titre": "Die Chora-Kirche",
+    "lieu": "Edirnekapı",
+    "moment": null,
+    "texte": [
+      "Ich gehe hinauf zur Chora-Kirche, weniger als einen Kilometer von Balat entfernt. Man kommt wegen der byzantinischen Fresken und Mosaiken.",
+      "Zwei Katzen wohnen hier, die eine auf einem Holzmöbel, die andere mitten auf dem Teppich, den Schwanz um die Pfoten gelegt. Alle Gäste schauen zur Decke. Die Katze auch."
+    ],
+    "adresse": "edirnekapi-die-chora-kirche"
+  },
+  "it": {
+    "titre": "San Salvatore in Chora",
+    "lieu": "Edirnekapı",
+    "moment": null,
+    "texte": [
+      "Salgo a San Salvatore in Chora, a meno di un chilometro da Balat. Ci si viene per gli affreschi e i mosaici bizantini.",
+      "Due gatti occupano il posto, uno su un mobile di legno, l’altro in mezzo al tappeto, con la coda arrotolata sulle zampe. Tutti i visitatori alzano gli occhi al soffitto. Anche lui."
+    ],
+    "adresse": "edirnekapi-san-salvatore-in-chora"
+  }
+}

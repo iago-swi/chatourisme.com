@@ -1,0 +1,86 @@
+{
+  "date": "2023-06-20",
+  "heure": null,
+  "tri": "09:00",
+  "fuseau": "+02:00",
+  "pays": "me",
+  "ville": "Kotor",
+  "lat": 42.4247,
+  "lon": 18.7712,
+  "photos": [
+    {
+      "image": "kotor/clocher",
+      "fr": {
+        "alt": "Un clocher à coupole derrière des lauriers-roses, la montagne en fond",
+        "legende": "Clocher et lauriers-roses."
+      },
+      "en": {
+        "alt": "A domed bell tower behind oleanders, with the mountain beyond",
+        "legende": "Bell tower and oleanders."
+      },
+      "de": {
+        "alt": "Ein Glockenturm mit Kuppel hinter Oleander, dahinter der Berg",
+        "legende": "Glockenturm und Oleander."
+      },
+      "it": {
+        "alt": "Un campanile a cupola dietro gli oleandri, con la montagna sullo sfondo",
+        "legende": "Campanile e oleandri."
+      }
+    },
+    {
+      "image": "kotor/porte-verte",
+      "fr": {
+        "alt": "Un chat tigré et blanc assis devant une grande porte verte",
+        "legende": "Le portier."
+      },
+      "en": {
+        "alt": "A tabby and white cat sitting in front of a big green door",
+        "legende": "The doorman."
+      },
+      "de": {
+        "alt": "Eine getigerte, hell gescheckte Katze sitzt vor einer hohen grünen Tür",
+        "legende": "Der Portier."
+      },
+      "it": {
+        "alt": "Un gatto tigrato e bianco seduto davanti a una grande porta verde",
+        "legende": "Il portiere."
+      }
+    }
+  ],
+  "fr": {
+    "titre": "La porte verte",
+    "lieu": "Kotor",
+    "moment": "le matin",
+    "texte": [
+      "Un des derniers matins. Un clocher, des lauriers-roses, et un chat tigré et blanc devant une grande porte verte. Il n’attend pas qu’on lui ouvre."
+    ],
+    "adresse": "kotor-la-porte-verte"
+  },
+  "en": {
+    "titre": "The green door",
+    "lieu": "Kotor",
+    "moment": "morning",
+    "texte": [
+      "One of the last mornings. A bell tower, oleanders, and a tabby and white cat in front of a big green door. It is not waiting for anyone to open it."
+    ],
+    "adresse": "kotor-the-green-door"
+  },
+  "de": {
+    "titre": "Die grüne Tür",
+    "lieu": "Kotor",
+    "moment": "morgens",
+    "texte": [
+      "Einer der letzten Morgen. Ein Glockenturm, Oleander und eine getigerte, hell gescheckte Katze vor einer hohen grünen Tür. Sie wartet nicht darauf, dass jemand öffnet."
+    ],
+    "adresse": "kotor-die-grune-tur"
+  },
+  "it": {
+    "titre": "La porta verde",
+    "lieu": "Kotor",
+    "moment": "di mattina",
+    "texte": [
+      "Una delle ultime mattine. Un campanile, degli oleandri e un gatto tigrato e bianco davanti a una grande porta verde. Non aspetta che qualcuno gli apra."
+    ],
+    "adresse": "kotor-la-porta-verde"
+  }
+}

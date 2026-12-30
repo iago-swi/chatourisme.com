@@ -1,0 +1,67 @@
+{
+  "date": "2024-04-10",
+  "heure": "16:46",
+  "tri": "16:46",
+  "fuseau": "+03:00",
+  "pays": "tr",
+  "ville": "Istanbul",
+  "lat": 40.9801,
+  "lon": 29.027,
+  "photos": [
+    {
+      "image": "un-mois-a-istanbul/moda",
+      "fr": {
+        "alt": "Un chat roux et blanc assis sur un muret le long d’une grille, les yeux plissés par le soleil",
+        "legende": "16&nbsp;h&nbsp;46. Plein soleil."
+      },
+      "en": {
+        "alt": "A ginger-and-white cat sitting on a low wall by a railing, squinting in the sun",
+        "legende": "4:46&nbsp;pm. Full sun."
+      },
+      "de": {
+        "alt": "Eine rot gefleckte Katze sitzt auf einer Mauer neben einem Gitter und blinzelt in die Sonne",
+        "legende": "16.46&nbsp;Uhr. Volle Sonne."
+      },
+      "it": {
+        "alt": "Un gatto rosso e bianco seduto su un muretto lungo una cancellata, con gli occhi socchiusi per il sole",
+        "legende": "16:46. Pieno sole."
+      }
+    }
+  ],
+  "fr": {
+    "titre": "Moda",
+    "lieu": "Moda",
+    "moment": null,
+    "texte": [
+      "À Moda, sur la rive asiatique, un chat roux et blanc occupe le milieu d’un muret, là où tombe le soleil. Le soir, j’allais voir les autres sur les rochers d’İnciburnu."
+    ],
+    "adresse": "moda"
+  },
+  "en": {
+    "titre": "Moda",
+    "lieu": "Moda",
+    "moment": null,
+    "texte": [
+      "In Moda, on the Asian shore, a ginger-and-white cat holds the middle of a low wall, right where the sun falls. In the evenings I went to see the others on the rocks at İnciburnu."
+    ],
+    "adresse": "moda"
+  },
+  "de": {
+    "titre": "Moda",
+    "lieu": "Moda",
+    "moment": null,
+    "texte": [
+      "In Moda, am asiatischen Ufer, besetzt eine rot gefleckte Katze die Mitte einer Mauer, genau dort, wo die Sonne hinfällt. Abends ging ich zu den anderen auf die Felsen von İnciburnu."
+    ],
+    "adresse": "moda"
+  },
+  "it": {
+    "titre": "Moda",
+    "lieu": "Moda",
+    "moment": null,
+    "texte": [
+      "A Moda, sulla riva asiatica, un gatto rosso e bianco occupa il centro di un muretto, proprio dove batte il sole. La sera andavo a trovare gli altri sugli scogli di İnciburnu."
+    ],
+    "adresse": "moda"
+  }
+}

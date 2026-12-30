@@ -1,0 +1,67 @@
+{
+  "date": "2023-06-05",
+  "heure": "18:09",
+  "tri": "18:09",
+  "fuseau": "+02:00",
+  "pays": "me",
+  "ville": "Kotor",
+  "lat": 42.4247,
+  "lon": 18.7712,
+  "photos": [
+    {
+      "image": "kotor/enseigne",
+      "fr": {
+        "alt": "Une enseigne en bois en forme de chat pour la boutique Cats of Kotor",
+        "legende": "Le personnel de vente."
+      },
+      "en": {
+        "alt": "A wooden cat-shaped sign for the Cats of Kotor shop",
+        "legende": "The sales team."
+      },
+      "de": {
+        "alt": "Ein Holzschild in Katzenform für den Laden Cats of Kotor",
+        "legende": "Das Verkaufsteam."
+      },
+      "it": {
+        "alt": "Un’insegna di legno a forma di gatto per il negozio Cats of Kotor",
+        "legende": "Il personale di vendita."
+      }
+    }
+  ],
+  "fr": {
+    "titre": "Cats of Kotor",
+    "lieu": "Kotor",
+    "moment": null,
+    "texte": [
+      "La boutique Cats of Kotor vend des chats porte-bonheur, en souvenir uniquement. Une partie des recettes sert à nourrir et à soigner les vrais."
+    ],
+    "adresse": "cats-of-kotor"
+  },
+  "en": {
+    "titre": "Cats of Kotor",
+    "lieu": "Kotor",
+    "moment": null,
+    "texte": [
+      "The Cats of Kotor shop sells good luck cats, as souvenirs only. Part of the takings goes towards feeding and caring for the real ones."
+    ],
+    "adresse": "cats-of-kotor"
+  },
+  "de": {
+    "titre": "Cats of Kotor",
+    "lieu": "Kotor",
+    "moment": null,
+    "texte": [
+      "Der Laden Cats of Kotor verkauft Glückskatzen, allerdings nur als Souvenir. Ein Teil der Einnahmen hilft, die echten zu füttern und zu pflegen."
+    ],
+    "adresse": "cats-of-kotor"
+  },
+  "it": {
+    "titre": "Cats of Kotor",
+    "lieu": "Kotor",
+    "moment": null,
+    "texte": [
+      "Il negozio Cats of Kotor vende gatti portafortuna, solo come souvenir. Una parte del ricavato serve a nutrire e a curare quelli veri."
+    ],
+    "adresse": "cats-of-kotor"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "date": "2025-12-18",
+  "heure": "14:56",
+  "tri": "14:56",
+  "fuseau": "+03:00",
+  "pays": "tr",
+  "ville": "Istanbul",
+  "lat": 41.0106,
+  "lon": 28.9643,
+  "photos": [
+    {
+      "image": "istanbul-18-decembre/beyazit-porte",
+      "fr": {
+        "alt": "Un chat tigré et blanc devant une porte monumentale ornée d’un drapeau turc",
+        "legende": "La garde, place Beyazıt."
+      },
+      "en": {
+        "alt": "A tabby-and-white cat in front of a monumental gate hung with a Turkish flag",
+        "legende": "The guard, Beyazıt Square."
+      },
+      "de": {
+        "alt": "Eine getigerte Katze vor einem monumentalen Tor mit türkischer Flagge",
+        "legende": "Die Wache am Beyazıt-Platz."
+      },
+      "it": {
+        "alt": "Un gatto tigrato e bianco davanti a un portale monumentale ornato da una bandiera turca",
+        "legende": "La guardia, in piazza Beyazıt."
+      }
+    }
+  ],
+  "fr": {
+    "titre": "Place Beyazıt",
+    "lieu": "Beyazıt",
+    "moment": null,
+    "texte": [
+      "À deux pas du bazar des livres, il y a l’université, et devant l’université, un chat."
+    ],
+    "adresse": "place-beyazit"
+  },
+  "en": {
+    "titre": "Beyazıt Square",
+    "lieu": "Beyazıt",
+    "moment": null,
+    "texte": [
+      "A stone’s throw from the book bazaar is the university, and in front of the university, a cat."
+    ],
+    "adresse": "beyazit-square"
+  },
+  "de": {
+    "titre": "Beyazıt-Platz",
+    "lieu": "Beyazıt",
+    "moment": null,
+    "texte": [
+      "Ganz in der Nähe des Bücherbasars liegt die Universität, und vor der Universität sitzt eine Katze."
+    ],
+    "adresse": "beyazit-platz"
+  },
+  "it": {
+    "titre": "Piazza Beyazıt",
+    "lieu": "Beyazıt",
+    "moment": null,
+    "texte": [
+      "A due passi dal bazar dei libri c’è l’università, e davanti all’università un gatto."
+    ],
+    "adresse": "piazza-beyazit"
+  }
+}

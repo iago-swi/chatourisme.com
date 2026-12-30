@@ -1,0 +1,67 @@
+{
+  "date": "2025-12-18",
+  "heure": "16:04",
+  "tri": "16:04",
+  "fuseau": "+03:00",
+  "pays": "tr",
+  "ville": "Istanbul",
+  "lat": 41.0314,
+  "lon": 28.976,
+  "photos": [
+    {
+      "image": "istanbul-18-decembre/epicerie",
+      "fr": {
+        "alt": "Un chat tigré couché sur un carton dans une épicerie, à côté de bouteilles d’eau",
+        "legende": "L’inventaire, les yeux fermés."
+      },
+      "en": {
+        "alt": "A tabby cat lying on a cardboard box in a grocery shop, next to bottles of water",
+        "legende": "Stocktaking, eyes closed."
+      },
+      "de": {
+        "alt": "Eine getigerte Katze liegt in einem Laden auf einem Karton neben Wasserflaschen",
+        "legende": "Inventur mit geschlossenen Augen."
+      },
+      "it": {
+        "alt": "Un gatto tigrato sdraiato su un cartone in un negozio di alimentari, accanto a bottiglie d’acqua",
+        "legende": "L’inventario, a occhi chiusi."
+      }
+    }
+  ],
+  "fr": {
+    "titre": "Une épicerie de Beyoğlu",
+    "lieu": "Beyoğlu",
+    "moment": null,
+    "texte": [
+      "La journée finit entre l’eau minérale et le sucre. Le responsable du rayon était présent, mais pas disponible."
+    ],
+    "adresse": "une-epicerie-de-beyoglu"
+  },
+  "en": {
+    "titre": "A grocery shop in Beyoğlu",
+    "lieu": "Beyoğlu",
+    "moment": null,
+    "texte": [
+      "The day ends between the mineral water and the sugar. The head of department was present, but not available."
+    ],
+    "adresse": "a-grocery-shop-in-beyoglu"
+  },
+  "de": {
+    "titre": "Ein Lebensmittelladen in Beyoğlu",
+    "lieu": "Beyoğlu",
+    "moment": null,
+    "texte": [
+      "Der Tag endet zwischen Mineralwasser und Zucker. Die Abteilungsleiterin war anwesend, aber nicht zu sprechen."
+    ],
+    "adresse": "ein-lebensmittelladen-in-beyoglu"
+  },
+  "it": {
+    "titre": "Un negozio di alimentari di Beyoğlu",
+    "lieu": "Beyoğlu",
+    "moment": null,
+    "texte": [
+      "La giornata finisce tra l’acqua minerale e lo zucchero. Il responsabile del reparto era presente, ma non disponibile."
+    ],
+    "adresse": "un-negozio-di-alimentari-di-beyoglu"
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "date": "2024-04-10",
+  "heure": "18:52",
+  "tri": "18:52",
+  "fuseau": "+03:00",
+  "pays": "tr",
+  "ville": "Istanbul",
+  "lat": 40.9899,
+  "lon": 29.0174,
+  "photos": [
+    {
+      "image": "kadikoy-couchant/tube",
+      "fr": {
+        "alt": "Un chat noir et blanc renifle le rocher près d’un tube de pâté, la mer derrière lui",
+        "legende": "18&nbsp;h&nbsp;52. Le premier client."
+      },
+      "en": {
+        "alt": "A black-and-white cat sniffing the rock next to a tube of pâté, the sea behind",
+        "legende": "6:52&nbsp;pm. The first customer."
+      },
+      "de": {
+        "alt": "Eine gescheckte Katze schnuppert neben einer Tube Pastete am Felsen, dahinter das Meer",
+        "legende": "18.52&nbsp;Uhr. Die erste Kundin."
+      },
+      "it": {
+        "alt": "Un gatto bianco e nero annusa lo scoglio accanto a un tubetto di pâté, con il mare alle spalle",
+        "legende": "18:52. Il primo cliente."
+      }
+    },
+    {
+      "image": "kadikoy-couchant/voisin",
+      "fr": {
+        "alt": "Un chat à poils longs assis sur un rocher, la tête tournée vers la mer, le tube au premier plan",
+        "legende": "18&nbsp;h&nbsp;54. Le second n’a rien vu."
+      },
+      "en": {
+        "alt": "A long-haired cat sitting on a rock, head turned to the sea, the tube in the foreground",
+        "legende": "6:54&nbsp;pm. The second one saw nothing."
+      },
+      "de": {
+        "alt": "Eine langhaarige Katze sitzt auf einem Felsen und schaut zum Meer, vorne die Tube",
+        "legende": "18.54&nbsp;Uhr. Die zweite hat nichts gesehen."
+      },
+      "it": {
+        "alt": "Un gatto a pelo lungo seduto su uno scoglio, con la testa girata verso il mare e il tubetto in primo piano",
+        "legende": "18:54. Il secondo non ha visto niente."
+      }
+    }
+  ],
+  "fr": {
+    "titre": "Le goûter",
+    "lieu": "Kadıköy",
+    "moment": null,
+    "texte": [
+      "Je reviens sur les rochers d’İnciburnu avec un tube de pâté. Le noir et blanc s’en occupe tout de suite. Son voisin regarde la mer, par principe."
+    ],
+    "adresse": "kadikoy-le-gouter"
+  },
+  "en": {
+    "titre": "Snack time",
+    "lieu": "Kadıköy",
+    "moment": null,
+    "texte": [
+      "I come back to the rocks at İnciburnu with a tube of pâté. The black-and-white one gets straight to it. His neighbour looks out to sea, on principle."
+    ],
+    "adresse": "kadikoy-snack-time"
+  },
+  "de": {
+    "titre": "Die Zwischenmahlzeit",
+    "lieu": "Kadıköy",
+    "moment": null,
+    "texte": [
+      "Ich komme mit einer Tube Pastete zu den Felsen von İnciburnu zurück. Die Gescheckte kümmert sich sofort darum. Ihre Nachbarin schaut aufs Meer, aus Prinzip."
+    ],
+    "adresse": "kadikoy-die-zwischenmahlzeit"
+  },
+  "it": {
+    "titre": "La merenda",
+    "lieu": "Kadıköy",
+    "moment": null,
+    "texte": [
+      "Torno sugli scogli di İnciburnu con un tubetto di pâté. Il bianco e nero se ne occupa subito. Il suo vicino guarda il mare, per principio."
+    ],
+    "adresse": "kadikoy-la-merenda"
+  }
+}

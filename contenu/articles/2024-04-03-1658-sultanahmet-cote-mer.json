@@ -1,0 +1,86 @@
+{
+  "date": "2024-04-03",
+  "heure": "16:58",
+  "tri": "16:58",
+  "fuseau": "+03:00",
+  "pays": "tr",
+  "ville": "Istanbul",
+  "lat": 41.002,
+  "lon": 28.974,
+  "photos": [
+    {
+      "image": "un-mois-a-istanbul/marmara",
+      "fr": {
+        "alt": "Un chat tigré assis au bord de l’eau, tourné vers l’objectif, la mer de Marmara derrière lui",
+        "legende": "16&nbsp;h&nbsp;58. La vigie."
+      },
+      "en": {
+        "alt": "A tabby cat sitting by the water, looking at the camera, the Sea of Marmara behind",
+        "legende": "4:58&nbsp;pm. The lookout."
+      },
+      "de": {
+        "alt": "Eine getigerte Katze sitzt am Wasser und schaut in die Kamera, dahinter das Marmarameer",
+        "legende": "16.58&nbsp;Uhr. Der Ausguck."
+      },
+      "it": {
+        "alt": "Un gatto tigrato seduto in riva all’acqua, rivolto verso l’obiettivo, con il Mar di Marmara alle spalle",
+        "legende": "16:58. La vedetta."
+      }
+    },
+    {
+      "image": "un-mois-a-istanbul/kadirga",
+      "fr": {
+        "alt": "Un chat blanc et tigré à poils longs couché sur un mur de briques rouges",
+        "legende": "17&nbsp;h&nbsp;37. Le mur est pris."
+      },
+      "en": {
+        "alt": "A long-haired white-and-tabby cat lying on a red brick wall",
+        "legende": "5:37&nbsp;pm. The wall is taken."
+      },
+      "de": {
+        "alt": "Eine langhaarige, hell getigerte Katze liegt auf einer roten Backsteinmauer",
+        "legende": "17.37&nbsp;Uhr. Die Mauer ist besetzt."
+      },
+      "it": {
+        "alt": "Un gatto bianco e tigrato a pelo lungo sdraiato su un muro di mattoni rossi",
+        "legende": "17:37. Il muro è occupato."
+      }
+    }
+  ],
+  "fr": {
+    "titre": "Sultanahmet, côté mer",
+    "lieu": "Sultanahmet",
+    "moment": null,
+    "texte": [
+      "Au sud de Sultanahmet, au bord de la mer de Marmara, un chat tigré monte la garde. Un peu plus tard, dans le quartier de Kadırga, un autre a trouvé un mur de briques à sa taille."
+    ],
+    "adresse": "sultanahmet-cote-mer"
+  },
+  "en": {
+    "titre": "Sultanahmet, the sea side",
+    "lieu": "Sultanahmet",
+    "moment": null,
+    "texte": [
+      "South of Sultanahmet, on the edge of the Sea of Marmara, a tabby stands guard. A little later, in the Kadırga neighbourhood, another has found a brick wall just its size."
+    ],
+    "adresse": "sultanahmet-the-sea-side"
+  },
+  "de": {
+    "titre": "Sultanahmet, am Meer",
+    "lieu": "Sultanahmet",
+    "moment": null,
+    "texte": [
+      "Südlich von Sultanahmet, am Ufer des Marmarameers, hält eine Getigerte Wache. Etwas später, im Viertel Kadırga, hat eine andere eine Backsteinmauer in genau ihrer Breite gefunden."
+    ],
+    "adresse": "sultanahmet-am-meer"
+  },
+  "it": {
+    "titre": "Sultanahmet, lato mare",
+    "lieu": "Sultanahmet",
+    "moment": null,
+    "texte": [
+      "A sud di Sultanahmet, in riva al Mar di Marmara, un gatto tigrato fa la guardia. Poco dopo, nel quartiere di Kadırga, un altro ha trovato un muro di mattoni su misura."
+    ],
+    "adresse": "sultanahmet-lato-mare"
+  }
+}

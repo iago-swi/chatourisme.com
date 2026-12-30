@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nouvel article | Chatourisme</title>
+  <link rel="icon" href="/site/images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700&family=Yeseva+One&display=swap">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+  <link rel="stylesheet" href="/site/css/style.css">
+  <link rel="stylesheet" href="/saisie.css">
+</head>
+<body class="saisie">
+  <header class="outil-tete"><span class="marque">Chatourisme</span><span class="ici">Nouvel article</span><button type="button" id="recommencer">Tout effacer et recommencer</button></header>
+  <p class="bandeau-essai" id="essai" hidden>Mode essai : l’article sera fabriqué sur cet ordinateur, mais rien ne partira sur GitHub ni sur le serveur.</p>
+
+  <div class="outil">
+    <main>
+      <section class="pas" aria-labelledby="pas1">
+        <h2 id="pas1"><span class="num">1</span>Préparer</h2>
+        <p class="pas-but">Les photos, quelques notes, et l’endroit.</p>
+
+        <div class="depot" id="depot">
+          <label class="ajouter" id="ajouter"><b>Ajouter des photos</b>Glisser ici, ou choisir des fichiers<input type="file" id="fichiers" accept="image/jpeg,image/png,image/webp" multiple hidden></label>
+        </div>
+
+        <label class="champ"><span>Notes</span>
+          <textarea id="notes" rows="3" placeholder="Où, quoi, dans quelles circonstances. Quelques mots suffisent."></textarea>
+        </label>
+        <p class="aide">Rien ne sera inventé au-delà de ce que disent les notes et les photos.</p>
+
+        <div class="rangee">
+          <label class="champ"><span>Date</span><input type="date" id="date"></label>
+          <label class="champ"><span>Heure</span><input type="time" id="heure"></label>
+        </div>
+        <p class="aide">Lues dans la première photo, à l’heure du lieu. À corriger si l’appareil était mal réglé.</p>
+
+        <div class="champ">
+          <span class="legende-champ" id="lieu-titre">Endroit</span>
+          <div id="carte" class="carte-saisie" role="application" aria-labelledby="lieu-titre"></div>
+          <p class="aide" id="aide-carte">Cliquez sur la carte pour placer le repère.</p>
+        </div>
+        <div class="rangee">
+          <label class="champ"><span>Lieu</span><input type="text" id="lieu" autocomplete="off"></label>
+          <label class="champ"><span>Ville ou région</span><input type="text" id="ville" autocomplete="off"></label>
+          <label class="champ"><span>Pays</span><select id="pays"></select></label>
+        </div>
+        <p class="aide">Les noms sont proposés par OpenStreetMap d’après le repère, arrondi au quartier. Corrigez-les librement.</p>
+
+        <p class="actions-pas"><button type="button" class="bouton" id="rediger">Rédiger l’article</button></p>
+        <p class="etat" id="etat-rediger" role="status" aria-live="polite"></p>
+      </section>
+
+      <section class="pas inactif" id="relire" aria-labelledby="pas2">
+        <h2 id="pas2"><span class="num">2</span>Relire</h2>
+        <p class="pas-but">Le texte en français. Corrigez-le ici, l’aperçu suit.</p>
+
+        <label class="champ"><span>Titre</span><input type="text" id="titre" autocomplete="off"></label>
+        <label class="champ"><span>Texte</span><textarea id="texte" rows="7"></textarea></label>
+        <p class="aide">Une ligne vide sépare deux paragraphes.</p>
+        <div id="photos-champs"></div>
+      </section>
+
+      <section class="pas inactif" id="publier-pas" aria-labelledby="pas3">
+        <h2 id="pas3"><span class="num">3</span>Publier</h2>
+        <p class="pas-but">Un clic, puis l’outil fait le reste et dit où il en est.</p>
+        <ol class="pub-suite" id="suite"></ol>
+        <p class="actions-pas"><button type="button" class="bouton fort" id="publier">Publier</button></p>
+        <p class="etat" id="etat-publier" role="status" aria-live="polite"></p>
+        <p class="en-ligne" id="en-ligne" hidden></p>
+      </section>
+    </main>
+
+    <aside class="apercu" aria-labelledby="apercu-titre">
+      <h2 id="apercu-titre">Aperçu</h2>
+      <p class="aide">L’article tel qu’il paraîtra sur un téléphone.</p>
+      <iframe id="apercu" src="/apercu" title="Aperçu de l’article"></iframe>
+    </aside>
+  </div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+<script src="/saisie.js"></script>
+</body>
+</html>
