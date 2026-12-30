@@ -15,9 +15,8 @@ Puis ouvrir http://localhost:8140 dans un navigateur.
 ## Ce que contient ce dépôt
 
 - `site/` : le site, tel qu'il est mis en ligne.
-- `versions/` : une copie figée de chaque version publiée.
-- `archive/` : les anciennes versions et les pistes abandonnées.
-- `assets/` : les sources (photos originales, traces GPS, lieux). Elles sont privées et ne sont pas dans ce dépôt.
+- `archive/` : les anciennes versions (jusqu'à la 1.0) et les pistes abandonnées. Les versions suivantes se retrouvent par leur étiquette.
+- `assets/` : la matière première, privée et absente de ce dépôt. `assets/input/` contient ce que l'auteur fournit (photos originales, traces GPS, lieux), `assets/generated/` les originaux des images et vidéos générées.
 
 Le détail du rangement est dans [PROJECT_STRUCTURE.md](PROJECT_STRUCTURE.md), l'historique dans [CHANGELOG.md](CHANGELOG.md).
 
