@@ -1,8 +1,12 @@
 #!/usr/bin/env python3
 """L'outil de saisie : une page, sur cet ordinateur, pour ajouter un article au site.
 
-    python outils/saisie.py            ouvre la page http://localhost:8142
+    Le plus simple : l'icône « Chatourisme, nouvel article » du bureau. Elle ouvre une petite fenêtre de choix
+    (outils/lanceur.pyw : publier ou essai, reprendre le brouillon ou repartir de zéro), puis la page.
+    python outils/saisie.py            la même chose depuis un terminal : ouvre http://localhost:8142
     python outils/saisie.py --essai    tout fonctionne, sauf l'enregistrement sur GitHub et l'envoi sur le serveur
+
+Si le dépôt n'est pas sur sa branche principale (une version du site est en préparation), l'outil passe de lui-même en essai.
 
 Trois étapes dans la page :
   1. Préparer : des photos, quelques notes, l'endroit (lu dans la photo, à vérifier sur la carte).
@@ -47,11 +51,14 @@ ORIGINAUX = RACINE / "assets" / "input" / "photos" / "articles"
 PORT = 8142
 MODELE = "sonnet"
 ESSAI = False
+RAISON_ESSAI = ""
 fab.IMAGES.append(IMAGES_BROUILLON)
 
 ETAPES = ["Traduire en anglais, en allemand et en italien", "Mettre les photos en place",
           "Fabriquer les pages et mettre les listes à jour", "Enregistrer sur GitHub",
           "Envoyer sur le serveur, puis contrôler en ligne"]
+SANS_FENETRE = {"creationflags": subprocess.CREATE_NO_WINDOW} if os.name == "nt" else {}  # lancé par l'icône, l'outil n'a pas de terminal
+serveur = None
 publication = {"etapes": [], "fini": True, "erreur": None, "adresse": None}
 verrou = threading.Lock()
 
@@ -175,7 +182,7 @@ def claude(consigne, dossier, outils):
                 "--disable-slash-commands", "--no-session-persistence"] + (["--allowedTools", outils] if outils else [])
     try:
         r = subprocess.run(commande, input=consigne, capture_output=True, text=True, encoding="utf-8", cwd=dossier, env=env,
-                           timeout=300, shell=(os.name == "nt"))
+                           timeout=300, shell=(os.name == "nt"), **SANS_FENETRE)
         reponse = json.loads(r.stdout)
     except subprocess.TimeoutExpired:
         raise Refus("Claude n'a pas répondu en cinq minutes. Réessayez.")
@@ -325,7 +332,7 @@ def apercu():
 
 # ── Publier ───────────────────────────────────────────────────────────────────────────────────
 def git(*args, verifier=True):
-    r = subprocess.run(["git", "-C", str(RACINE), *args], capture_output=True, text=True, encoding="utf-8")
+    r = subprocess.run(["git", "-C", str(RACINE), *args], capture_output=True, text=True, encoding="utf-8", **SANS_FENETRE)
     if verifier and r.returncode:
         raise Refus(f"git {' '.join(args[:2])} a échoué : {(r.stderr or r.stdout).strip()[:300]}")
     return r.stdout.strip()
@@ -385,7 +392,7 @@ def publier():
             corps = f"Nouvel article, dans les quatre langues : {a['fr']['titre']}, {fab.lieu_complet(a, 'fr')}, le {a['date']} à {a['heure']}."
             for commande in (["gh", "pr", "create", "--base", "main", "--head", branche, "--title", message, "--body", corps],
                              ["gh", "pr", "merge", branche, "--merge", "--delete-branch"]):
-                r = subprocess.run(commande, cwd=RACINE, capture_output=True, text=True, encoding="utf-8")
+                r = subprocess.run(commande, cwd=RACINE, capture_output=True, text=True, encoding="utf-8", **SANS_FENETRE)
                 if r.returncode:
                     raise Refus(f"GitHub a refusé ({commande[2]}) : {(r.stderr or r.stdout).strip()[:300]}")
             git("switch", "--quiet", "main")
@@ -394,7 +401,7 @@ def publier():
 
             etape(4, "en cours")
             r = subprocess.run([sys.executable, str(RACINE / "outils" / "mettre-en-ligne.py"), "--envoyer"], capture_output=True, text=True,
-                               encoding="utf-8", env={**os.environ, "PYTHONIOENCODING": "utf-8"})
+                               encoding="utf-8", env={**os.environ, "PYTHONIOENCODING": "utf-8"}, **SANS_FENETRE)
             if r.returncode or "tout est à jour" not in r.stdout:
                 raise Refus("L'article est sur GitHub, mais l'envoi sur le serveur a échoué : " + (r.stderr or r.stdout).strip()[-300:])
             etape(4, "fait")
@@ -435,7 +442,7 @@ class Requete(BaseHTTPRequestHandler):
 
     def etat(self):
         b = lire()
-        return {**b, "pret": pret(b), "pays_possibles": {c: p["nom"]["fr"] for c, p in fab.PAYS.items()}, "essai": ESSAI}
+        return {**b, "pret": pret(b), "en_publication": not publication["fini"], "pays_possibles": {c: p["nom"]["fr"] for c, p in fab.PAYS.items()}, "essai": ESSAI, "raison_essai": RAISON_ESSAI}
 
     def do_GET(self):
         url = urllib.parse.urlparse(self.path)
@@ -490,6 +497,11 @@ class Requete(BaseHTTPRequestHandler):
                     rediger()
                 elif url.path == "/api/nouveau":
                     nouveau()
+                elif url.path == "/api/quitter":
+                    if not publication["fini"]:
+                        raise Refus("Une publication est en cours : attendez qu'elle se termine.")
+                    threading.Thread(target=serveur.shutdown, daemon=True).start()
+                    return self.repondre({"arrete": True})
                 elif url.path == "/api/publier":
                     if not publication["fini"]:
                         raise Refus("Une publication est déjà en cours.")
@@ -502,19 +514,47 @@ class Requete(BaseHTTPRequestHandler):
             self.repondre({"erreur": str(erreur)}, code=400)
 
 
+class Serveur(ThreadingHTTPServer):
+    allow_reuse_address = False  # sous Windows, sinon deux exemplaires de l'outil pourraient écouter en même temps
+
+
+def deja_ouvert():
+    try:
+        urllib.request.urlopen(f"http://localhost:{PORT}/api/etat", timeout=1.5).read()
+        return True
+    except Exception:
+        return False
+
+
 def main():
-    global ESSAI
+    global ESSAI, RAISON_ESSAI, serveur
     p = argparse.ArgumentParser(description="Outil de saisie des articles.")
     p.add_argument("--essai", action="store_true", help="ne rien enregistrer sur GitHub ni envoyer sur le serveur")
     p.add_argument("--sans-navigateur", action="store_true", help="ne pas ouvrir la page automatiquement")
+    p.add_argument("--nouveau", action="store_true", help="abandonner le brouillon en cours et repartir de zéro")
     args = p.parse_args()
-    ESSAI = args.essai
     BROUILLONS.mkdir(parents=True, exist_ok=True)
-    serveur = ThreadingHTTPServer(("127.0.0.1", PORT), Requete)
-    print(f"Outil de saisie : http://localhost:{PORT}" + ("  (essai : rien ne sera publié)" if ESSAI else ""))
-    print("Pour l'arrêter : Ctrl+C dans cette fenêtre.")
+    if sys.stdout is None:  # lancé par l'icône, sans terminal : les messages vont dans un journal
+        sys.stdout = sys.stderr = open(BROUILLONS / "journal.txt", "a", encoding="utf-8", buffering=1)
+    adresse = f"http://localhost:{PORT}"
+    if deja_ouvert():  # l'outil tourne déjà : on rouvre simplement sa page
+        if not args.sans_navigateur:
+            webbrowser.open(adresse)
+        return
+    serveur = Serveur(("127.0.0.1", PORT), Requete)
+    if args.nouveau:
+        nouveau()
+    ESSAI = args.essai
+    if ESSAI:
+        RAISON_ESSAI = "Mode essai : l’article sera fabriqué sur cet ordinateur, mais rien ne partira sur GitHub ni sur le serveur."
+    elif git("branch", "--show-current", verifier=False) != "main":
+        # Une nouvelle version du site est en préparation : publier maintenant l'enverrait en ligne avec l'article.
+        ESSAI = True
+        RAISON_ESSAI = "Mode essai : une nouvelle version du site est en préparation, on ne peut donc pas publier pour l’instant. L’article sera fabriqué sur cet ordinateur seulement."
+    print(f"Outil de saisie : {adresse}" + ("  (essai : rien ne sera publié)" if ESSAI else ""))
+    print("Pour l'arrêter : le bouton « Quitter » de la page, ou Ctrl+C dans cette fenêtre.")
     if not args.sans_navigateur:
-        webbrowser.open(f"http://localhost:{PORT}")
+        webbrowser.open(adresse)
     try:
         serveur.serve_forever()
     except KeyboardInterrupt:

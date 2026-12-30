@@ -48,7 +48,9 @@
 .apercu .aide { margin-bottom: 0.75rem; }
 .apercu iframe { display: block; width: 100%; height: min(72vh, 44rem); border: 1px solid #98A2B3; border-radius: 3px; background: var(--blanc); }
 .mini-carte .leaflet-tile-pane, .carte-saisie .leaflet-tile-pane { filter: saturate(0.45) contrast(0.95) brightness(1.04); }
-.outil-tete button { margin-left: auto; padding: 0; border: 0; background: none; color: inherit; font: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.3em; cursor: pointer; }
+.outil-actions { display: flex; flex-wrap: wrap; gap: 0.25rem 1.5rem; margin-left: auto; }
+.arrete { max-width: none; padding: 3rem var(--marge); font-size: 1.25rem; }
+.outil-tete button { padding: 0; border: 0; background: none; color: inherit; font: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.3em; cursor: pointer; }
 .bandeau-essai[hidden], .pas [hidden] { display: none; }
 .etat { margin-top: 1rem; max-width: none; min-height: 1.5em; color: var(--doux); }
 .etat.erreur { color: #A12A2A; font-weight: 500; }

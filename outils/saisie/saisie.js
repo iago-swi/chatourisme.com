@@ -70,7 +70,7 @@ function afficher(etat, remplir = true) {
   $("#relire").classList.toggle("inactif", !redige);
   $("#publier-pas").classList.toggle("inactif", !etat.pret);
   $("#rediger").textContent = redige ? "Rédiger à nouveau" : "Rédiger l’article";
-  $("#essai").hidden = !etat.essai;
+  $("#essai").hidden = !etat.essai; $("#essai").textContent = etat.raison_essai || "";
 }
 
 // ── Enregistrer à mesure ──
@@ -167,6 +167,13 @@ $("#recommencer").onclick = async () => {
   afficher(await api("/api/nouveau", { method: "POST" }));
   for (const z of ["#etat-rediger", "#etat-publier"]) dire($(z), "");
   $("#en-ligne").hidden = true; $("#apercu").src = "/apercu?" + Date.now();
+};
+
+$("#quitter").onclick = async () => {
+  try {
+    await api("/api/quitter", { method: "POST" });
+    document.body.innerHTML = '<p class="arrete">L’outil est arrêté. Vous pouvez fermer cet onglet. Pour le rouvrir, double-cliquez sur son icône.</p>';
+  } catch (erreur) { alert(erreur.message); }
 };
 
 api("/api/brouillon").then(etat => afficher(etat));
