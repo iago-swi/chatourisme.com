@@ -14,3 +14,6 @@ outils/*.local.toml
 
 # Brouillons de l'outil de saisie : travail en cours, avec des positions exactes
 contenu/brouillons/
+
+# Ce que Python fabrique en tournant
+__pycache__/

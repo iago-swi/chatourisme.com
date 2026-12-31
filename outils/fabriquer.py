@@ -17,6 +17,7 @@ import datetime as dt
 import html
 import json
 import re
+import time
 import unicodedata
 from pathlib import Path
 
@@ -130,6 +131,18 @@ def instant(a):
 
 
 # ── Les fiches ────────────────────────────────────────────────────────────────────────────────
+def ecrire(fichier, texte):
+    """Écrit un fichier. Sous Windows, un antivirus ou l'indexation peut le tenir un instant : on réessaie."""
+    for essai in range(5):
+        try:
+            fichier.write_text(texte, encoding="utf-8", newline="\n")
+            return
+        except OSError:
+            if essai == 4:
+                raise
+            time.sleep(0.4)
+
+
 def limace(texte):
     """« Débarcadère d’Üsküdar » → « debarcadere-d-uskudar » : le nom de fichier d'une page."""
     texte = unicodedata.normalize("NFKD", texte.replace("ı", "i").replace("İ", "I").replace("ß", "ss").replace("’", " ").replace("'", " "))
@@ -382,15 +395,15 @@ def accueil(articles, lang):
     if n != 1:
         raise SystemExit(f"{fichier.relative_to(RACINE)} : repères « articles:debut » et « articles:fin » introuvables.")
     if nouvelle != page:
-        fichier.write_text(nouvelle, encoding="utf-8", newline="\n")
+        ecrire(fichier, nouvelle)
 
 
 # ── Le plan du site ───────────────────────────────────────────────────────────────────────────
 def plan_du_site():
     pages = sorted(p.relative_to(SITE).as_posix() for p in SITE.rglob("*.html") if p.name != "404.html" and p.parent != SITE)
     lignes = [f"  <url><loc>{DOMAINE}/{p[:-10] if p.endswith('/index.html') else p}</loc></url>" for p in pages]
-    (SITE / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-                                      + "\n".join(lignes) + "\n</urlset>\n", encoding="utf-8", newline="\n")
+    ecrire(SITE / "sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+                                      + "\n".join(lignes) + "\n</urlset>\n")
     return len(pages)
 
 
@@ -401,11 +414,11 @@ def main():
         for lang in LANGUES:
             cible = SITE / a[lang]["url"]
             cible.parent.mkdir(parents=True, exist_ok=True)
-            cible.write_text(page_article(a, articles, lang), encoding="utf-8", newline="\n")
+            ecrire(cible, page_article(a, articles, lang))
             ecrites.add(cible)
     for lang in LANGUES:
         cible = SITE / lang / T[lang]["liste"]
-        cible.write_text(page_liste(articles, lang), encoding="utf-8", newline="\n")
+        ecrire(cible, page_liste(articles, lang))
         ecrites.add(cible)
         accueil(articles, lang)
     # Un article retiré ou renommé : sa page fabriquée disparaît. Les pages écrites à la main ne portent pas le repère.

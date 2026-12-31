@@ -12,18 +12,6 @@
         "site"
       ],
       "port": 8140
-    },
-    {
-      "name": "maquette",
-      "runtimeExecutable": "python",
-      "runtimeArgs": [
-        "-m",
-        "http.server",
-        "8141",
-        "--bind",
-        "127.0.0.1"
-      ],
-      "port": 8141
     }
   ]
 }
