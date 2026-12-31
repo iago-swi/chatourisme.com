@@ -1,0 +1,12 @@
+# Où couper une photo quand le recadrage automatique coupe le chat (outils/paquet.py).
+#
+# Les paquets mettent toutes les photos au format vertical 4:5. Une photo horizontale perd donc ses côtés,
+# une photo verticale une fine bande en haut et en bas. Par défaut, on garde le milieu.
+#
+# Pour déplacer la fenêtre, ajoutez une ligne : le nom de l'image, comme dans la fiche de l'article, et un
+# nombre de 0 à 1.
+#   photo horizontale : 0 = tout à gauche, 0.5 = le milieu, 1 = tout à droite
+#   photo verticale :   0 = tout en haut,  0.5 = le milieu, 1 = tout en bas
+#
+# Exemple :
+#   "kotor/parapluies" = 0.3

@@ -30,11 +30,20 @@ python outils/mettre-en-ligne.py
 
 Sans option, le script fait un essai à blanc : il compare le dossier `site/` du dernier commit avec le serveur et liste les différences, sans rien envoyer. Avec `--envoyer`, il envoie les fichiers nouveaux ou modifiés, puis relit le serveur pour contrôler. `--methode ftp` fait la même chose par FTP, en secours. Les accès sont dans `outils/acces.local.toml`, qui reste sur l'ordinateur (modèle : `outils/acces.exemple.toml`).
 
+## Publier un article sur Facebook et Instagram
+
+```
+python outils/paquet.py
+```
+
+Le script fabrique un « paquet à coller » pour le dernier article, ou pour celui dont on donne un bout du nom : les photos au format des réseaux, une image pour la story et les légendes en français puis en anglais. Il ne publie rien : on colle le paquet à la main dans Meta Business Suite. Le mode d'emploi est dans [social-media/LISEZ-MOI.md](social-media/LISEZ-MOI.md).
+
 ## Ce que contient ce dépôt
 
 - `site/` : le site, tel qu'il est mis en ligne.
 - `contenu/` : une fiche par article, d'où sont fabriquées les pages des articles.
-- `outils/` : les scripts du projet : saisie d'un article, fabrication des pages, mise en ligne.
+- `outils/` : les scripts du projet : saisie d'un article, fabrication des pages, mise en ligne, paquets pour les réseaux.
+- `social-media/` : la page Facebook et le compte Instagram : textes, images, réglages et mode d'emploi. Les paquets fabriqués n'y sont pas enregistrés.
 - `archive/` : les anciennes versions (jusqu'à la 1.0) et les pistes abandonnées. Les versions suivantes se retrouvent par leur étiquette.
 - `assets/` : la matière première, privée et absente de ce dépôt. `assets/input/` contient ce que l'auteur fournit (photos originales, traces GPS, lieux), `assets/generated/` les originaux des images et vidéos générées.
 
