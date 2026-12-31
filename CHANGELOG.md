@@ -1,5 +1,10 @@
 # Journal des versions
 
+## 2.1.0, 31 décembre 2026
+
+- Chatourisme est maintenant sur Instagram et sur Facebook. Les deux liens figurent au pied de chaque page, dans les quatre langues.
+- La page « À propos » le dit aussi. En allemand et en italien, elle précise que les publications y sont en français et en anglais.
+
 ## 2.0.0, 31 décembre 2026
 
 - Le site change de forme. Les récits de plusieurs jours laissent la place à des articles : un endroit, un pays, une date et une heure, quelques photos et un court texte. Les six récits d'Istanbul et de Kotor sont découpés en 48 articles, dans les quatre langues. « Syros, en attendant d'y aller » reste tel quel.
