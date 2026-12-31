@@ -1,0 +1,86 @@
+{
+  "date": "2024-04-29",
+  "heure": "20:52",
+  "tri": "20:52",
+  "fuseau": "+03:00",
+  "pays": "tr",
+  "ville": "Istanbul",
+  "lat": 41.0102,
+  "lon": 28.9652,
+  "photos": [
+    {
+      "image": "un-mois-a-istanbul/chaton-pluie",
+      "fr": {
+        "alt": "Un chaton roux assis au pied d’un mur, sur une place aux pavés mouillés et aux enseignes lumineuses",
+        "legende": "20&nbsp;h&nbsp;52. À l’abri."
+      },
+      "en": {
+        "alt": "A ginger kitten sitting at the foot of a wall, on a square with wet paving and neon signs",
+        "legende": "8:52&nbsp;pm. Sheltering."
+      },
+      "de": {
+        "alt": "Ein rotes Kätzchen sitzt am Rand einer Mauer, auf einem Platz mit nassem Pflaster und Leuchtreklamen",
+        "legende": "20.52&nbsp;Uhr. Im Trockenen."
+      },
+      "it": {
+        "alt": "Un gattino rosso seduto ai piedi di un muro, in una piazza dal selciato bagnato e dalle insegne luminose",
+        "legende": "20:52. Al riparo."
+      }
+    },
+    {
+      "image": "un-mois-a-istanbul/cour-la-nuit",
+      "fr": {
+        "alt": "Un chat roux à poils longs assis dans la cour d’une mosquée, la nuit, sur les dalles mouillées",
+        "legende": ""
+      },
+      "en": {
+        "alt": "A long-haired ginger cat sitting in a mosque courtyard at night, on wet flagstones",
+        "legende": ""
+      },
+      "de": {
+        "alt": "Eine langhaarige rote Katze sitzt nachts im Hof einer Moschee auf nassen Steinplatten",
+        "legende": ""
+      },
+      "it": {
+        "alt": "Un gatto rosso a pelo lungo seduto nel cortile di una moschea, di notte, sul selciato bagnato",
+        "legende": ""
+      }
+    }
+  ],
+  "fr": {
+    "titre": "Beyazıt, après la pluie",
+    "lieu": "Beyazıt",
+    "moment": null,
+    "texte": [
+      "Le soir, il a plu. À Beyazıt, un chaton roux s’est mis à l’abri contre un mur et regarde passer les lumières. Un peu plus tard, dans la cour d’une mosquée, un chat à poils longs s’assied au milieu des dalles mouillées."
+    ],
+    "adresse": "beyazit-apres-la-pluie"
+  },
+  "en": {
+    "titre": "Beyazıt after the rain",
+    "lieu": "Beyazıt",
+    "moment": null,
+    "texte": [
+      "In the evening it rained. In Beyazıt a ginger kitten has tucked itself against a wall and watches the lights go by. A little later, in a mosque courtyard, a long-haired cat sits down in the middle of the wet flagstones."
+    ],
+    "adresse": "beyazit-after-the-rain"
+  },
+  "de": {
+    "titre": "Beyazıt, nach dem Regen",
+    "lieu": "Beyazıt",
+    "moment": null,
+    "texte": [
+      "Am Abend hat es geregnet. In Beyazıt hat sich ein rotes Kätzchen an eine Mauer gedrückt und schaut den Lichtern nach. Etwas später setzt sich im Hof einer Moschee eine langhaarige Katze mitten auf die nassen Steinplatten."
+    ],
+    "adresse": "beyazit-nach-dem-regen"
+  },
+  "it": {
+    "titre": "Beyazıt, dopo la pioggia",
+    "lieu": "Beyazıt",
+    "moment": null,
+    "texte": [
+      "La sera ha piovuto. A Beyazıt un gattino rosso si è messo al riparo contro un muro e guarda passare le luci. Poco dopo, nel cortile di una moschea, un gatto a pelo lungo si siede in mezzo al selciato bagnato."
+    ],
+    "adresse": "beyazit-dopo-la-pioggia"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "date": "2025-12-18",
+  "heure": "13:22",
+  "tri": "13:22",
+  "fuseau": "+03:00",
+  "pays": "tr",
+  "ville": "Istanbul",
+  "lat": 41.0267,
+  "lon": 29.0151,
+  "photos": [
+    {
+      "image": "istanbul-18-decembre/uskudar-portillon",
+      "fr": {
+        "alt": "Un chat écaille de tortue couché sur un portillon du débarcadère d’Üsküdar",
+        "legende": "Titres de transport, s’il vous plaît."
+      },
+      "en": {
+        "alt": "A tortoiseshell cat lying on a turnstile at the Üsküdar ferry terminal",
+        "legende": "Tickets, please."
+      },
+      "de": {
+        "alt": "Eine Schildpattkatze liegt auf einem Drehkreuz am Fähranleger Üsküdar",
+        "legende": "Die Fahrkarten, bitte."
+      },
+      "it": {
+        "alt": "Un gatto tartarugato sdraiato su un tornello dell’imbarcadero di Üsküdar",
+        "legende": "Biglietti, prego."
+      }
+    }
+  ],
+  "fr": {
+    "titre": "Débarcadère d’Üsküdar",
+    "lieu": "Üsküdar",
+    "moment": null,
+    "texte": [
+      "Le prochain bateau pour Karaköy et Eminönü part à 13&nbsp;h&nbsp;40. En attendant, un chat écaille de tortue tient le portillon. Il fait bon dessus, apparemment. On passe par celui d’à côté."
+    ],
+    "adresse": "debarcadere-d-uskudar"
+  },
+  "en": {
+    "titre": "Üsküdar ferry terminal",
+    "lieu": "Üsküdar",
+    "moment": null,
+    "texte": [
+      "The next boat to Karaköy and Eminönü leaves at 1:40&nbsp;pm. In the meantime, a tortoiseshell cat is manning the turnstile. It seems to be comfortable up there. We use the one next to it."
+    ],
+    "adresse": "uskudar-ferry-terminal"
+  },
+  "de": {
+    "titre": "Fähranleger Üsküdar",
+    "lieu": "Üsküdar",
+    "moment": null,
+    "texte": [
+      "Das nächste Boot nach Karaköy und Eminönü fährt um 13.40&nbsp;Uhr. Bis dahin hält eine Schildpattkatze am Drehkreuz die Stellung. Offenbar ist es dort oben gemütlich. Man nimmt das Drehkreuz daneben."
+    ],
+    "adresse": "fahranleger-uskudar"
+  },
+  "it": {
+    "titre": "Imbarcadero di Üsküdar",
+    "lieu": "Üsküdar",
+    "moment": null,
+    "texte": [
+      "Il prossimo battello per Karaköy ed Eminönü parte alle 13:40. Nell’attesa, un gatto tartarugato presidia il tornello. A quanto pare, lì sopra si sta bene. Si passa da quello accanto."
+    ],
+    "adresse": "imbarcadero-di-uskudar"
+  }
+}

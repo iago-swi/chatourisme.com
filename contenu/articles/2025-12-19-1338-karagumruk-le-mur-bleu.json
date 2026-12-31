@@ -1,0 +1,67 @@
+{
+  "date": "2025-12-19",
+  "heure": "13:38",
+  "tri": "13:38",
+  "fuseau": "+03:00",
+  "pays": "tr",
+  "ville": "Istanbul",
+  "lat": 41.0262,
+  "lon": 28.9412,
+  "photos": [
+    {
+      "image": "balat-fener/bleu-face",
+      "fr": {
+        "alt": "Le même chat descend les marches et regarde l’objectif",
+        "legende": ""
+      },
+      "en": {
+        "alt": "The same cat coming down the steps and looking into the lens",
+        "legende": ""
+      },
+      "de": {
+        "alt": "Dieselbe Katze kommt die Stufen herunter und schaut in die Kamera",
+        "legende": ""
+      },
+      "it": {
+        "alt": "Lo stesso gatto scende i gradini e guarda l’obiettivo",
+        "legende": ""
+      }
+    }
+  ],
+  "fr": {
+    "titre": "Le mur bleu",
+    "lieu": "Karagümrük",
+    "moment": null,
+    "texte": [
+      "Les couleurs commencent avant même d’arriver à Balat. Dans l’avenue Salma Tomruk, un chat noir et blanc sort devant un mur bleu, s’arrête sur une marche et prend la pose."
+    ],
+    "adresse": "karagumruk-le-mur-bleu"
+  },
+  "en": {
+    "titre": "The blue wall",
+    "lieu": "Karagümrük",
+    "moment": null,
+    "texte": [
+      "The colours start before you even reach Balat. On Salma Tomruk avenue, a black-and-white cat steps out in front of a blue wall, stops on a step and strikes a pose."
+    ],
+    "adresse": "karagumruk-the-blue-wall"
+  },
+  "de": {
+    "titre": "Die blaue Wand",
+    "lieu": "Karagümrük",
+    "moment": null,
+    "texte": [
+      "Die Farben beginnen schon vor Balat. An der Salma Tomruk Caddesi tritt eine gescheckte Katze vor eine blaue Wand, bleibt auf einer Stufe stehen und setzt sich in Szene."
+    ],
+    "adresse": "karagumruk-die-blaue-wand"
+  },
+  "it": {
+    "titre": "Il muro blu",
+    "lieu": "Karagümrük",
+    "moment": null,
+    "texte": [
+      "I colori cominciano ancora prima di arrivare a Balat. In viale Salma Tomruk un gatto bianco e nero esce davanti a un muro blu, si ferma su un gradino e si mette in posa."
+    ],
+    "adresse": "karagumruk-il-muro-blu"
+  }
+}

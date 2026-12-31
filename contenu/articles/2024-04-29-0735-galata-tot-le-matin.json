@@ -1,0 +1,86 @@
+{
+  "date": "2024-04-29",
+  "heure": "07:35",
+  "tri": "07:35",
+  "fuseau": "+03:00",
+  "pays": "tr",
+  "ville": "Istanbul",
+  "lat": 41.0256,
+  "lon": 28.9741,
+  "photos": [
+    {
+      "image": "un-mois-a-istanbul/chaise",
+      "fr": {
+        "alt": "Un chat gris tigré couché sur le coussin d’une chaise en bois, les yeux mi-clos",
+        "legende": "7&nbsp;h&nbsp;35. La chaise est prise."
+      },
+      "en": {
+        "alt": "A grey tabby lying on the cushion of a wooden chair, eyes half closed",
+        "legende": "7:35&nbsp;am. The chair is taken."
+      },
+      "de": {
+        "alt": "Eine grau getigerte Katze liegt mit halb geschlossenen Augen auf dem Kissen eines Holzstuhls",
+        "legende": "7.35&nbsp;Uhr. Der Stuhl ist besetzt."
+      },
+      "it": {
+        "alt": "Un gatto grigio tigrato sdraiato sul cuscino di una sedia di legno, con gli occhi socchiusi",
+        "legende": "7:35. La sedia è occupata."
+      }
+    },
+    {
+      "image": "un-mois-a-istanbul/chaton-gris",
+      "fr": {
+        "alt": "Un chaton gris assis sur une terrasse en bois, la ville floue derrière lui",
+        "legende": "7&nbsp;h&nbsp;52. Déjà debout."
+      },
+      "en": {
+        "alt": "A grey kitten sitting on a wooden deck, the city out of focus behind",
+        "legende": "7:52&nbsp;am. Up already."
+      },
+      "de": {
+        "alt": "Ein graues Kätzchen sitzt auf einer Holzterrasse, dahinter verschwommen die Stadt",
+        "legende": "7.52&nbsp;Uhr. Schon wach."
+      },
+      "it": {
+        "alt": "Un gattino grigio seduto su una pedana di legno, con la città sfocata alle spalle",
+        "legende": "7:52. Già in piedi."
+      }
+    }
+  ],
+  "fr": {
+    "titre": "Tôt le matin",
+    "lieu": "Galata",
+    "moment": null,
+    "texte": [
+      "Dernière journée de photos, et je sors tôt. À sept heures et demie, un gros chat gris n’a pas encore quitté sa chaise. Un chaton, lui, est déjà debout sur une terrasse en bois."
+    ],
+    "adresse": "galata-tot-le-matin"
+  },
+  "en": {
+    "titre": "Early morning",
+    "lieu": "Galata",
+    "moment": null,
+    "texte": [
+      "The last day of photos, and I am out early. At half past seven a big grey cat has not left its chair yet. A kitten, meanwhile, is already up and about on a wooden deck."
+    ],
+    "adresse": "galata-early-morning"
+  },
+  "de": {
+    "titre": "Früh am Morgen",
+    "lieu": "Galata",
+    "moment": null,
+    "texte": [
+      "Letzter Fototag, und ich bin früh unterwegs. Um halb acht hat eine dicke graue Katze ihren Stuhl noch nicht verlassen. Ein Kätzchen dagegen ist schon auf einer Holzterrasse unterwegs."
+    ],
+    "adresse": "galata-fruh-am-morgen"
+  },
+  "it": {
+    "titre": "Di primo mattino",
+    "lieu": "Galata",
+    "moment": null,
+    "texte": [
+      "Ultima giornata di foto, ed esco presto. Alle sette e mezza un grosso gatto grigio non ha ancora lasciato la sua sedia. Un gattino, invece, è già in piedi su una pedana di legno."
+    ],
+    "adresse": "galata-di-primo-mattino"
+  }
+}

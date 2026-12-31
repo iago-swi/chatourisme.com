@@ -26,6 +26,7 @@ nom-du-projet/
 │   ├── facebook/
 │   └── youtube/           Miniatures, bannières, descriptions
 ├── newsletter/            (projets de marque) Modèles d'e-mail
+├── contenu/               (au besoin) Le contenu que des scripts transforment en pages : une fiche par article
 ├── outils/                (au besoin) Scripts du projet, par exemple la mise en ligne
 ├── skills/                (au besoin) Skills Claude rangés avec le projet, non installés
 ├── archive/               Ce qui ne sert plus : pistes abandonnées, maquettes, anciens paquets d'envoi
@@ -88,6 +89,7 @@ site/
 - Chacun fonctionne seul, comme `site/` : il contient ses pages et une copie réduite des images qu'il utilise (`images/`, ou `img/` pour un e-mail). Aucun chemin ne sort du dossier, sauf les liens du système de design vers les originaux dans `assets/` (`input/images/` ou `generated/images/`).
 - Ces dossiers ne vont pas sur le serveur du site.
 - Les images générées (par exemple avec Nano Banana) sont des sources : leurs originaux vont dans `assets/generated/images/`. Les documents de référence que je fournis vont dans `assets/input/documents/`.
+- `contenu/` contient le texte et les réglages des pages qu'un script fabrique (par exemple une fiche par article de blog). Les pages fabriquées vont dans `site/` ; on corrige la fiche, pas la page. Les brouillons de l'outil de saisie y restent sur l'ordinateur.
 - `outils/` contient les scripts qui servent le projet (mise en ligne, contrôles). Ils ne vont pas sur le serveur. Un fichier d'accès y porte l'extension `.local.toml` et n'est jamais publié.
 - `skills/` contient des skills Claude gardés avec le projet. Ils ne sont pas installés : pour en utiliser un, copier son dossier dans le dossier des skills de Claude.
 - Les outils peuvent créer un dossier de réglages à la racine, comme `.claude/` (par exemple `.impeccable/`). Il y reste.

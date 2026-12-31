@@ -1,0 +1,67 @@
+{
+  "date": "2024-04-13",
+  "heure": "19:25",
+  "tri": "19:25",
+  "fuseau": "+03:00",
+  "pays": "tr",
+  "ville": "Istanbul",
+  "lat": 40.9899,
+  "lon": 29.0174,
+  "photos": [
+    {
+      "image": "kadikoy-couchant/cargos",
+      "fr": {
+        "alt": "La silhouette d’un chat couché sur les rochers, le soleil au ras de la mer entre deux navires",
+        "legende": "19&nbsp;h&nbsp;25."
+      },
+      "en": {
+        "alt": "The silhouette of a cat lying on the rocks, the sun low over the sea between two ships",
+        "legende": "7:25&nbsp;pm."
+      },
+      "de": {
+        "alt": "Der Umriss einer liegenden Katze auf den Felsen, die Sonne knapp über dem Meer zwischen zwei Schiffen",
+        "legende": "19.25&nbsp;Uhr."
+      },
+      "it": {
+        "alt": "La sagoma di un gatto sdraiato sugli scogli, il sole basso sul mare tra due navi",
+        "legende": "19:25."
+      }
+    }
+  ],
+  "fr": {
+    "titre": "Le rideau",
+    "lieu": "Kadıköy",
+    "moment": null,
+    "texte": [
+      "Le soleil touche l’horizon entre deux cargos. Un chat reste jusqu’au bout. Ensuite il fait nuit, et je suppose qu’il rentre. Je n’ai pas vérifié."
+    ],
+    "adresse": "kadikoy-le-rideau"
+  },
+  "en": {
+    "titre": "Curtain",
+    "lieu": "Kadıköy",
+    "moment": null,
+    "texte": [
+      "The sun touches the horizon between two cargo ships. One cat stays to the very end. Then it gets dark, and I assume it goes home. I didn’t check."
+    ],
+    "adresse": "kadikoy-curtain"
+  },
+  "de": {
+    "titre": "Vorhang",
+    "lieu": "Kadıköy",
+    "moment": null,
+    "texte": [
+      "Die Sonne berührt den Horizont zwischen zwei Frachtern. Eine Katze bleibt bis zum Ende. Dann wird es dunkel, und ich nehme an, sie geht heim. Nachgeprüft habe ich es nicht."
+    ],
+    "adresse": "kadikoy-vorhang"
+  },
+  "it": {
+    "titre": "Il sipario",
+    "lieu": "Kadıköy",
+    "moment": null,
+    "texte": [
+      "Il sole tocca l’orizzonte tra due navi da carico. Un gatto resta fino alla fine. Poi fa buio, e suppongo che torni a casa. Non ho verificato."
+    ],
+    "adresse": "kadikoy-il-sipario"
+  }
+}

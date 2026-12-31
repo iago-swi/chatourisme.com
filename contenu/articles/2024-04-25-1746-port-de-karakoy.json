@@ -1,0 +1,67 @@
+{
+  "date": "2024-04-25",
+  "heure": "17:46",
+  "tri": "17:46",
+  "fuseau": "+03:00",
+  "pays": "tr",
+  "ville": "Istanbul",
+  "lat": 41.0219,
+  "lon": 28.9769,
+  "photos": [
+    {
+      "image": "un-mois-a-istanbul/pecheur",
+      "fr": {
+        "alt": "Le chat noir et blanc assis derrière un pêcheur vu de dos, un bateau au loin",
+        "legende": "17&nbsp;h&nbsp;47. Tournée d’inspection."
+      },
+      "en": {
+        "alt": "The black-and-white cat sitting behind an angler seen from behind, a boat in the distance",
+        "legende": "5:47&nbsp;pm. Inspection round."
+      },
+      "de": {
+        "alt": "Die gescheckte Katze sitzt hinter einem Angler, der von hinten zu sehen ist, in der Ferne ein Schiff",
+        "legende": "17.47&nbsp;Uhr. Kontrollgang."
+      },
+      "it": {
+        "alt": "Il gatto bianco e nero seduto dietro un pescatore visto di spalle, con un battello in lontananza",
+        "legende": "17:47. Giro d’ispezione."
+      }
+    }
+  ],
+  "fr": {
+    "titre": "Port de Karaköy",
+    "lieu": "Karaköy",
+    "moment": null,
+    "texte": [
+      "Sur le quai de Karaköy, les pêcheurs s’alignent face à l’eau. Un chat noir et blanc passe de l’un à l’autre, pour le cas où."
+    ],
+    "adresse": "port-de-karakoy"
+  },
+  "en": {
+    "titre": "Karaköy harbour",
+    "lieu": "Karaköy",
+    "moment": null,
+    "texte": [
+      "On the quay at Karaköy the anglers line up facing the water. A black-and-white cat goes from one to the next, just in case."
+    ],
+    "adresse": "karakoy-harbour"
+  },
+  "de": {
+    "titre": "Hafen von Karaköy",
+    "lieu": "Karaköy",
+    "moment": null,
+    "texte": [
+      "Am Kai von Karaköy stehen die Angler in einer Reihe am Wasser. Eine gescheckte Katze geht von einem zum nächsten, für alle Fälle."
+    ],
+    "adresse": "hafen-von-karakoy"
+  },
+  "it": {
+    "titre": "Porto di Karaköy",
+    "lieu": "Karaköy",
+    "moment": null,
+    "texte": [
+      "Sulla banchina di Karaköy i pescatori si allineano di fronte all’acqua. Un gatto bianco e nero passa dall’uno all’altro, non si sa mai."
+    ],
+    "adresse": "porto-di-karakoy"
+  }
+}

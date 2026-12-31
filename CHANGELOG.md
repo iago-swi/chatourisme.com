@@ -1,5 +1,18 @@
 # Journal des versions
 
+## 2.0.0, 31 décembre 2026
+
+- Le site change de forme. Les récits de plusieurs jours laissent la place à des articles : un endroit, un pays, une date et une heure, quelques photos et un court texte. Les six récits d'Istanbul et de Kotor sont découpés en 48 articles, dans les quatre langues. « Syros, en attendant d'y aller » reste tel quel.
+- La page « Carnets » devient « Articles » : tous les articles, les plus récents d'abord, rangés par mois, en mosaïque de photos non recadrées. Des boutons permettent de n'afficher qu'un pays.
+- Chaque article montre l'endroit sur une petite carte du quartier, propose les autres articles du même jour et de la même ville, et mène à l'article précédent et au suivant.
+- L'accueil montre les cinq derniers articles.
+- Deux articles sont nouveaux : « Les toits de Fener » et « Pjaca od drva », le chaton debout de Kotor. Les photos qui ouvraient les anciens récits ont rejoint l'article de leur lieu.
+- Les introductions des récits et les encadrés « Refaire la balade » et « Pourquoi tant de chats ? » ne sont plus en ligne.
+- Les anciennes adresses des récits et des carnets mènent à la liste des articles.
+- Partagé sur un réseau social, un article s'affiche avec sa photo.
+- Le site a un plan (`sitemap.xml`) pour les moteurs de recherche.
+- En coulisses : chaque article est une fiche, dont les pages sont fabriquées par un script, et un outil sur l'ordinateur de l'auteur permet d'en ajouter un en quelques minutes. Un nouvel article ne change pas le numéro de version (voir [VERSIONING.md](VERSIONING.md)).
+
 ## 1.8.2, 22 décembre 2026
 
 - Dans les récits d'Istanbul, un même chat n'est plus montré deux fois de suite. Douze photos presque identiques à leur voisine sont retirées, dont la seconde silhouette devant le soleil à Kadıköy.

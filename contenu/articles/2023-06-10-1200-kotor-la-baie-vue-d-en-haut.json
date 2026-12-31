@@ -1,0 +1,67 @@
+{
+  "date": "2023-06-10",
+  "heure": null,
+  "tri": "12:00",
+  "fuseau": "+02:00",
+  "pays": "me",
+  "ville": "Kotor",
+  "lat": 42.4225,
+  "lon": 18.7745,
+  "photos": [
+    {
+      "image": "kotor/baie",
+      "fr": {
+        "alt": "La baie de Kotor vue de la montagne, un paquebot blanc au milieu de l’eau",
+        "legende": "Un paquebot, tout petit."
+      },
+      "en": {
+        "alt": "The Bay of Kotor seen from the mountain, a white cruise ship in the middle of the water",
+        "legende": "A cruise ship, very small."
+      },
+      "de": {
+        "alt": "Die Bucht von Kotor vom Berg aus, mitten im Wasser ein helles Kreuzfahrtschiff",
+        "legende": "Ein Kreuzfahrtschiff, ganz klein."
+      },
+      "it": {
+        "alt": "La baia di Kotor vista dalla montagna, con una nave da crociera bianca in mezzo all’acqua",
+        "legende": "Una nave da crociera, piccolissima."
+      }
+    }
+  ],
+  "fr": {
+    "titre": "La baie, vue d’en haut",
+    "lieu": "Kotor",
+    "moment": null,
+    "texte": [
+      "De la montagne, on voit toute la baie de Kotor, qui ressemble à un fjord. Le point blanc au milieu est un paquebot&#8239;: il en vient beaucoup, et ils s’arrêtent devant la vieille ville. Les chats, eux, sont trop petits pour figurer sur la photo."
+    ],
+    "adresse": "kotor-la-baie-vue-d-en-haut"
+  },
+  "en": {
+    "titre": "The bay from above",
+    "lieu": "Kotor",
+    "moment": null,
+    "texte": [
+      "From the mountain you can see the whole Bay of Kotor, which looks like a fjord. The white dot in the middle is a cruise ship: many come, and they stop in front of the old town. The cats are too small to show in the picture."
+    ],
+    "adresse": "kotor-the-bay-from-above"
+  },
+  "de": {
+    "titre": "Die Bucht von oben",
+    "lieu": "Kotor",
+    "moment": null,
+    "texte": [
+      "Vom Berg aus sieht man die ganze Bucht von Kotor, die an einen Fjord erinnert. Der helle Punkt in der Mitte ist ein Kreuzfahrtschiff: Es kommen viele, und sie legen vor der Altstadt an. Die Katzen sind zu klein, um auf dem Bild zu erscheinen."
+    ],
+    "adresse": "kotor-die-bucht-von-oben"
+  },
+  "it": {
+    "titre": "La baia, vista dall’alto",
+    "lieu": "Kotor",
+    "moment": null,
+    "texte": [
+      "Dalla montagna si vede tutta la baia di Kotor, che somiglia a un fiordo. Il punto bianco al centro è una nave da crociera: ne arrivano molte, e si fermano davanti alla città vecchia. I gatti sono troppo piccoli per comparire nella foto."
+    ],
+    "adresse": "kotor-la-baia-vista-dall-alto"
+  }
+}

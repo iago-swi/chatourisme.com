@@ -1,0 +1,90 @@
+{
+  "date": "2025-12-23",
+  "heure": "13:15",
+  "tri": "13:15",
+  "fuseau": "+03:00",
+  "pays": "tr",
+  "ville": "Istanbul",
+  "lat": 41.031,
+  "lon": 28.9484,
+  "photos": [
+    {
+      "image": "balat-fener/facades",
+      "fr": {
+        "alt": "Une maison violette et une maison jaune côte à côte à Balat",
+        "legende": "13&nbsp;h&nbsp;15. Sans chat."
+      },
+      "en": {
+        "alt": "A purple house and a yellow house side by side in Balat",
+        "legende": "1:15&nbsp;pm. Without a cat."
+      },
+      "de": {
+        "alt": "Ein violettes und ein gelbes Haus nebeneinander in Balat",
+        "legende": "13.15&nbsp;Uhr. Ohne Katze."
+      },
+      "it": {
+        "alt": "Una casa viola e una casa gialla una accanto all’altra a Balat",
+        "legende": "13:15. Senza gatto."
+      }
+    },
+    {
+      "image": "balat-fener/lion",
+      "fr": {
+        "alt": "Une statue de lion dorée couchée sur un trottoir de Balat",
+        "legende": "13&nbsp;h&nbsp;18. Avec lion."
+      },
+      "en": {
+        "alt": "A golden lion statue lying on a pavement in Balat",
+        "legende": "1:18&nbsp;pm. With a lion."
+      },
+      "de": {
+        "alt": "Eine goldene Löwenstatue liegt auf einem Gehweg in Balat",
+        "legende": "13.18&nbsp;Uhr. Mit Löwe."
+      },
+      "it": {
+        "alt": "Una statua di leone dorata sdraiata su un marciapiede di Balat",
+        "legende": "13:18. Con leone."
+      }
+    }
+  ],
+  "fr": {
+    "titre": "Les façades de Balat",
+    "lieu": "Balat",
+    "moment": null,
+    "texte": [
+      "Voici les maisons que tout le monde vient photographier. Pas un chat devant.",
+      "Trois minutes plus tard, au bord du trottoir, le plus gros félin du quartier. Lui non plus ne bouge pas, mais il a une excuse."
+    ],
+    "adresse": "les-facades-de-balat"
+  },
+  "en": {
+    "titre": "The houses of Balat",
+    "lieu": "Balat",
+    "moment": null,
+    "texte": [
+      "These are the houses everyone comes to photograph. Not a cat in sight.",
+      "Three minutes later, at the edge of the pavement, the biggest feline in the neighbourhood. He isn’t moving either, but he has an excuse."
+    ],
+    "adresse": "the-houses-of-balat"
+  },
+  "de": {
+    "titre": "Die Fassaden von Balat",
+    "lieu": "Balat",
+    "moment": null,
+    "texte": [
+      "Das sind die Häuser, die alle fotografieren wollen. Weit und breit keine Katze.",
+      "Drei Minuten später liegt am Rand des Gehwegs das mächtigste Katzentier des Viertels. Es bewegt sich auch nicht, hat aber eine Ausrede."
+    ],
+    "adresse": "die-fassaden-von-balat"
+  },
+  "it": {
+    "titre": "Le facciate di Balat",
+    "lieu": "Balat",
+    "moment": null,
+    "texte": [
+      "Ecco le case che tutti vengono a fotografare. Nemmeno un gatto davanti.",
+      "Tre minuti dopo, sul bordo del marciapiede, il felino più grosso del quartiere. Nemmeno lui si muove, ma ha una scusa."
+    ],
+    "adresse": "le-facciate-di-balat"
+  }
+}

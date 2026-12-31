@@ -1,0 +1,86 @@
+{
+  "date": "2025-12-18",
+  "heure": "15:16",
+  "tri": "15:16",
+  "fuseau": "+03:00",
+  "pays": "tr",
+  "ville": "Istanbul",
+  "lat": 41.0136,
+  "lon": 28.9574,
+  "photos": [
+    {
+      "image": "istanbul-18-decembre/sehzade-pose",
+      "fr": {
+        "alt": "Le même chat, assis bien droit au sommet de la stèle",
+        "legende": "15&nbsp;h&nbsp;22."
+      },
+      "en": {
+        "alt": "The same cat, sitting upright on top of the gravestone",
+        "legende": "3:22&nbsp;pm."
+      },
+      "de": {
+        "alt": "Dieselbe Katze sitzt aufrecht oben auf dem Grabstein",
+        "legende": "15.22&nbsp;Uhr."
+      },
+      "it": {
+        "alt": "Lo stesso gatto, seduto ben dritto in cima alla stele",
+        "legende": "15:22."
+      }
+    },
+    {
+      "image": "istanbul-18-decembre/sehzade-patte",
+      "fr": {
+        "alt": "Une patte de chat dépasse d’une balustrade grise",
+        "legende": "Le voisin ne s’est pas réveillé."
+      },
+      "en": {
+        "alt": "A cat’s paw sticking out through a grey railing",
+        "legende": "The neighbour slept through it all."
+      },
+      "de": {
+        "alt": "Eine Katzenpfote ragt aus einem grauen Geländer",
+        "legende": "Die Nachbarin hat alles verschlafen."
+      },
+      "it": {
+        "alt": "Una zampa di gatto sporge da una balaustra grigia",
+        "legende": "Il vicino non si è svegliato."
+      }
+    }
+  ],
+  "fr": {
+    "titre": "Cimetière de la mosquée Şehzade",
+    "lieu": "Şehzadebaşı",
+    "moment": null,
+    "texte": [
+      "Les bonnes photos demandent parfois de la patience, ici six minutes. D’abord, il dort au sommet d’une stèle ottomane. Puis il se redresse, s’assied, regarde l’objectif et ne bouge plus."
+    ],
+    "adresse": "sehzadebasi-cimetiere-de-la-mosquee-sehzade"
+  },
+  "en": {
+    "titre": "Şehzade Mosque cemetery",
+    "lieu": "Şehzadebaşı",
+    "moment": null,
+    "texte": [
+      "Good photos sometimes take patience, in this case six minutes. First, the cat sleeps on top of an Ottoman gravestone. Then it straightens up, sits, looks into the lens and stops moving."
+    ],
+    "adresse": "sehzadebasi-sehzade-mosque-cemetery"
+  },
+  "de": {
+    "titre": "Friedhof der Şehzade-Moschee",
+    "lieu": "Şehzadebaşı",
+    "moment": null,
+    "texte": [
+      "Gute Fotos brauchen manchmal Geduld, hier sechs Minuten. Zuerst schläft die Katze oben auf einem osmanischen Grabstein. Dann richtet sie sich auf, setzt sich hin, schaut in die Kamera und rührt sich nicht mehr."
+    ],
+    "adresse": "sehzadebasi-friedhof-der-sehzade-moschee"
+  },
+  "it": {
+    "titre": "Cimitero della moschea Şehzade",
+    "lieu": "Şehzadebaşı",
+    "moment": null,
+    "texte": [
+      "Le belle foto a volte richiedono pazienza: qui, sei minuti. Prima dorme in cima a una stele ottomana. Poi si tira su, si siede, guarda l’obiettivo e non si muove più."
+    ],
+    "adresse": "sehzadebasi-cimitero-della-moschea-sehzade"
+  }
+}

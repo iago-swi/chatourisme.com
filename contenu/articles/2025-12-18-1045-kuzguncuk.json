@@ -1,0 +1,128 @@
+{
+  "date": "2025-12-18",
+  "heure": "10:45",
+  "tri": "10:45",
+  "fuseau": "+03:00",
+  "pays": "tr",
+  "ville": "Istanbul",
+  "lat": 41.0361,
+  "lon": 29.0373,
+  "photos": [
+    {
+      "image": "istanbul-18-decembre/kuzguncuk-panneau",
+      "fr": {
+        "alt": "Panneau routier avec un point d’exclamation, une silhouette de chat et les mots Kedi Çıkabilir",
+        "legende": "10&nbsp;h&nbsp;45. Vous êtes prévenu."
+      },
+      "en": {
+        "alt": "Road sign with an exclamation mark, the outline of a cat and the words Kedi Çıkabilir",
+        "legende": "10:45&nbsp;am. You have been warned."
+      },
+      "de": {
+        "alt": "Verkehrsschild mit Ausrufezeichen, Katzensilhouette und den Worten Kedi Çıkabilir",
+        "legende": "10.45&nbsp;Uhr. Du bist gewarnt."
+      },
+      "it": {
+        "alt": "Cartello stradale con un punto esclamativo, la sagoma di un gatto e la scritta Kedi Çıkabilir",
+        "legende": "10:45. Siete avvisati."
+      }
+    },
+    {
+      "image": "istanbul-18-decembre/kuzguncuk-tigre",
+      "fr": {
+        "alt": "Un chat tigré assis sur un coffret électrique, contre un mur rouge",
+        "legende": "10&nbsp;h&nbsp;47. Deux minutes plus tard."
+      },
+      "en": {
+        "alt": "A tabby cat sitting on an electricity box against a red wall",
+        "legende": "10:47&nbsp;am. Two minutes later."
+      },
+      "de": {
+        "alt": "Eine getigerte Katze sitzt auf einem Stromkasten vor einer roten Wand",
+        "legende": "10.47&nbsp;Uhr. Zwei Minuten später."
+      },
+      "it": {
+        "alt": "Un gatto tigrato seduto su una cassetta elettrica, contro un muro rosso",
+        "legende": "10:47. Due minuti dopo."
+      }
+    },
+    {
+      "image": "istanbul-18-decembre/kuzguncuk-portrait",
+      "fr": {
+        "alt": "Portrait d’un chat noir à plastron blanc, les yeux mi-clos",
+        "legende": "Très concerné par la photo."
+      },
+      "en": {
+        "alt": "Portrait of a black cat with a white bib, eyes half closed",
+        "legende": "Deeply interested in the photo."
+      },
+      "de": {
+        "alt": "Porträt einer schwarzen Katze mit hellem Latz und halb geschlossenen Augen",
+        "legende": "Vom Fotografieren tief beeindruckt."
+      },
+      "it": {
+        "alt": "Ritratto di un gatto nero con il petto bianco, gli occhi socchiusi",
+        "legende": "Molto coinvolto dalla foto."
+      }
+    },
+    {
+      "image": "istanbul-18-decembre/kuzguncuk-fenetre",
+      "fr": {
+        "alt": "Un chat roux et blanc derrière la grille d’une fenêtre, en plein soleil",
+        "legende": "11&nbsp;h&nbsp;07. Une chambre bien exposée."
+      },
+      "en": {
+        "alt": "A ginger-and-white cat behind a window grille, in full sun",
+        "legende": "11:07&nbsp;am. A room with plenty of sun."
+      },
+      "de": {
+        "alt": "Eine rot gescheckte Katze hinter einem Fenstergitter in der prallen Sonne",
+        "legende": "11.07&nbsp;Uhr. Ein Zimmer mit viel Sonne."
+      },
+      "it": {
+        "alt": "Un gatto rosso e bianco dietro l’inferriata di una finestra, in pieno sole",
+        "legende": "11:07. Una camera ben esposta."
+      }
+    }
+  ],
+  "fr": {
+    "titre": "Kuzguncuk",
+    "lieu": "Kuzguncuk",
+    "moment": null,
+    "texte": [
+      "Un bateau traverse le Bosphore et me dépose en Asie. Dans la rue İcadiye, un panneau routier annonce la couleur&#8239;: «&#8239;Kedi Çıkabilir&#8239;», un chat peut surgir.",
+      "C’est exact. Il y en a un sur le coffret électrique, un dans l’herbe, un à la fenêtre. Aucun ne surgit vraiment. Ils sont plutôt du genre à rester assis."
+    ],
+    "adresse": "kuzguncuk"
+  },
+  "en": {
+    "titre": "Kuzguncuk",
+    "lieu": "Kuzguncuk",
+    "moment": null,
+    "texte": [
+      "A boat crosses the Bosphorus and drops me in Asia. On İcadiye street, a road sign puts it plainly: <i lang=\"tr\">Kedi Çıkabilir</i>, a cat may appear.",
+      "It’s true. There is one on the electricity box, one on the grass and one at the window. None of them actually leaps out. They are more the sitting kind."
+    ],
+    "adresse": "kuzguncuk"
+  },
+  "de": {
+    "titre": "Kuzguncuk",
+    "lieu": "Kuzguncuk",
+    "moment": null,
+    "texte": [
+      "Ein Boot bringt mich über den Bosporus nach Asien. An der İcadiye Caddesi sagt ein Verkehrsschild, wie es ist: <i lang=\"tr\">Kedi Çıkabilir</i>, hier kann eine Katze auftauchen.",
+      "Es stimmt. Eine sitzt auf dem Stromkasten, eine im Gras, eine am Fenster. Plötzlich aufgetaucht ist keine. Sie sind eher der sitzende Typ."
+    ],
+    "adresse": "kuzguncuk"
+  },
+  "it": {
+    "titre": "Kuzguncuk",
+    "lieu": "Kuzguncuk",
+    "moment": null,
+    "texte": [
+      "Un battello attraversa il Bosforo e mi lascia in Asia. In via İcadiye un cartello stradale mette le cose in chiaro: «Kedi Çıkabilir», può sbucare un gatto.",
+      "È vero. Ce n’è uno sulla cassetta elettrica, uno nell’erba, uno alla finestra. Nessuno sbuca davvero. Sono piuttosto tipi da restare seduti."
+    ],
+    "adresse": "kuzguncuk"
+  }
+}

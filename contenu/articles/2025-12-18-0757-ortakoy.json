@@ -1,0 +1,109 @@
+{
+  "date": "2025-12-18",
+  "heure": "07:57",
+  "tri": "07:57",
+  "fuseau": "+03:00",
+  "pays": "tr",
+  "ville": "Istanbul",
+  "lat": 41.0474,
+  "lon": 29.0263,
+  "photos": [
+    {
+      "image": "istanbul-18-decembre/ortakoy-aube",
+      "fr": {
+        "alt": "La mosquée d’Ortaköy éclairée, sous un ciel rose, au bord du Bosphore",
+        "legende": ""
+      },
+      "en": {
+        "alt": "Ortaköy Mosque lit up under a pink sky, on the shore of the Bosphorus",
+        "legende": ""
+      },
+      "de": {
+        "alt": "Die beleuchtete Moschee von Ortaköy unter rosa Himmel am Ufer des Bosporus",
+        "legende": ""
+      },
+      "it": {
+        "alt": "La moschea di Ortaköy illuminata, sotto un cielo rosa, in riva al Bosforo",
+        "legende": ""
+      }
+    },
+    {
+      "image": "istanbul-18-decembre/ortakoy-place",
+      "fr": {
+        "alt": "Un chat noir et blanc assis seul sur une grande place, devant la mosquée d’Ortaköy",
+        "legende": "8&nbsp;h&nbsp;14. La place est à lui."
+      },
+      "en": {
+        "alt": "A black-and-white cat sitting alone on a large square in front of Ortaköy Mosque",
+        "legende": "8:14&nbsp;am. Sole owner of the square."
+      },
+      "de": {
+        "alt": "Eine gescheckte Katze sitzt allein auf einem weiten Platz vor der Moschee von Ortaköy",
+        "legende": "8.14&nbsp;Uhr. Der Platz gehört ihr."
+      },
+      "it": {
+        "alt": "Un gatto bianco e nero seduto da solo in una grande piazza, davanti alla moschea di Ortaköy",
+        "legende": "8:14. La piazza è sua."
+      }
+    },
+    {
+      "image": "istanbul-18-decembre/ortakoy-pecheurs",
+      "fr": {
+        "alt": "Un chat couché sur le toit d’une cabane, au-dessus de deux pêcheurs vus de dos, avec le pont du Bosphore",
+        "legende": "8&nbsp;h&nbsp;20. Le poste d’observation."
+      },
+      "en": {
+        "alt": "A cat lying on the roof of a hut above two anglers seen from behind, with the Bosphorus Bridge",
+        "legende": "8:20&nbsp;am. The lookout."
+      },
+      "de": {
+        "alt": "Eine Katze liegt auf dem Dach einer Hütte, darunter zwei Angler von hinten, dahinter die Bosporus-Brücke",
+        "legende": "8.20&nbsp;Uhr. Der Beobachtungsposten."
+      },
+      "it": {
+        "alt": "Un gatto sdraiato sul tetto di un capanno, sopra due pescatori visti di spalle, con il ponte sul Bosforo",
+        "legende": "8:20. Il posto di osservazione."
+      }
+    }
+  ],
+  "fr": {
+    "titre": "Ortaköy",
+    "lieu": "Ortaköy",
+    "moment": null,
+    "texte": [
+      "La mosquée est encore éclairée et le ciel vire au rose. Sur la place, il n’y a qu’un chat noir et blanc.",
+      "Au bord de l’eau, deux hommes surveillent leurs lignes. Depuis le toit de la cabane, un chat surveille les deux hommes. Quand un poisson sortira de l’eau, il sera le premier au courant."
+    ],
+    "adresse": "ortakoy"
+  },
+  "en": {
+    "titre": "Ortaköy",
+    "lieu": "Ortaköy",
+    "moment": null,
+    "texte": [
+      "The mosque is still lit up and the sky is turning pink. There is no one on the square but a black-and-white cat.",
+      "By the water, two men are watching their lines. From the roof of the hut, a cat is watching the two men. When a fish comes out of the water, the cat will be the first to know."
+    ],
+    "adresse": "ortakoy"
+  },
+  "de": {
+    "titre": "Ortaköy",
+    "lieu": "Ortaköy",
+    "moment": null,
+    "texte": [
+      "Die Moschee ist noch beleuchtet, und der Himmel färbt sich rosa. Auf dem Platz ist niemand, nur eine gescheckte Katze.",
+      "Am Wasser behalten zwei Männer ihre Angeln im Auge. Vom Dach der Hütte aus behält eine Katze die zwei Männer im Auge. Sobald ein Fisch aus dem Wasser kommt, wird sie es als Erste erfahren."
+    ],
+    "adresse": "ortakoy"
+  },
+  "it": {
+    "titre": "Ortaköy",
+    "lieu": "Ortaköy",
+    "moment": null,
+    "texte": [
+      "La moschea è ancora illuminata e il cielo vira al rosa. Nella piazza c’è soltanto un gatto bianco e nero.",
+      "In riva all’acqua due uomini sorvegliano le lenze. Dal tetto del capanno un gatto sorveglia i due uomini. Quando un pesce uscirà dall’acqua, sarà il primo a saperlo."
+    ],
+    "adresse": "ortakoy"
+  }
+}

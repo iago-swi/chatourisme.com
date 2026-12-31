@@ -1,0 +1,124 @@
+{
+  "date": "2024-04-19",
+  "heure": "14:25",
+  "tri": "14:25",
+  "fuseau": "+03:00",
+  "pays": "tr",
+  "ville": "Istanbul",
+  "lat": 41.0442,
+  "lon": 28.9919,
+  "photos": [
+    {
+      "image": "un-mois-a-istanbul/gris",
+      "fr": {
+        "alt": "Un chat gris à poils longs traverse une allée du parc et regarde l’objectif",
+        "legende": "14&nbsp;h&nbsp;25. Le gris traverse."
+      },
+      "en": {
+        "alt": "A long-haired grey cat crossing a path in the park, looking at the camera",
+        "legende": "2:25&nbsp;pm. The grey one crosses."
+      },
+      "de": {
+        "alt": "Eine langhaarige graue Katze überquert einen Parkweg und schaut in die Kamera",
+        "legende": "14.25&nbsp;Uhr. Die Graue kreuzt den Weg."
+      },
+      "it": {
+        "alt": "Un gatto grigio a pelo lungo attraversa un vialetto del parco e guarda l’obiettivo",
+        "legende": "14:25. Il grigio attraversa."
+      }
+    },
+    {
+      "image": "un-mois-a-istanbul/roux",
+      "fr": {
+        "alt": "Un chat roux assis dans l’herbe parsemée de pétales mauves",
+        "legende": "14&nbsp;h&nbsp;51. Le roux, sur un tapis de pétales."
+      },
+      "en": {
+        "alt": "A ginger cat sitting on grass strewn with mauve petals",
+        "legende": "2:51&nbsp;pm. The ginger one, on a carpet of petals."
+      },
+      "de": {
+        "alt": "Eine rote Katze sitzt im Gras, das mit lila Blütenblättern übersät ist",
+        "legende": "14.51&nbsp;Uhr. Die Rote auf einem Teppich aus Blüten."
+      },
+      "it": {
+        "alt": "Un gatto rosso seduto nell’erba cosparsa di petali lilla",
+        "legende": "14:51. Il rosso, su un tappeto di petali."
+      }
+    },
+    {
+      "image": "un-mois-a-istanbul/escalier",
+      "fr": {
+        "alt": "Un chat tigré assis seul au milieu d’un large escalier de pierre",
+        "legende": "14&nbsp;h&nbsp;52. Un escalier pour lui seul."
+      },
+      "en": {
+        "alt": "A tabby cat sitting alone in the middle of a wide stone staircase",
+        "legende": "2:52&nbsp;pm. A staircase all to itself."
+      },
+      "de": {
+        "alt": "Eine getigerte Katze sitzt allein mitten auf einer breiten Steintreppe",
+        "legende": "14.52&nbsp;Uhr. Eine Treppe für sie allein."
+      },
+      "it": {
+        "alt": "Un gatto tigrato seduto da solo in mezzo a un’ampia scalinata di pietra",
+        "legende": "14:52. Una scalinata tutta per lui."
+      }
+    },
+    {
+      "image": "un-mois-a-istanbul/portrait",
+      "fr": {
+        "alt": "Gros plan sur la tête d’un chat blanc à poils longs, masque et oreilles noirs",
+        "legende": "15&nbsp;h&nbsp;06. De très près."
+      },
+      "en": {
+        "alt": "Close-up of the head of a long-haired white cat with a black mask and ears",
+        "legende": "3:06&nbsp;pm. Very close up."
+      },
+      "de": {
+        "alt": "Nahaufnahme vom Kopf einer hellen, langhaarigen Katze mit dunkler Maske und dunklen Ohren",
+        "legende": "15.06&nbsp;Uhr. Aus nächster Nähe."
+      },
+      "it": {
+        "alt": "Primo piano della testa di un gatto bianco a pelo lungo, con maschera e orecchie nere",
+        "legende": "15:06. Da vicinissimo."
+      }
+    }
+  ],
+  "fr": {
+    "titre": "Parc de Maçka",
+    "lieu": "Maçka",
+    "moment": null,
+    "texte": [
+      "Un après-midi au parc de Maçka. Les habitants viennent y nourrir les chats, et ça se voit&#8239;: il y en a un sur chaque pelouse, un par escalier, un par muret."
+    ],
+    "adresse": "parc-de-macka"
+  },
+  "en": {
+    "titre": "Maçka Park",
+    "lieu": "Maçka",
+    "moment": null,
+    "texte": [
+      "An afternoon in Maçka Park. Locals come here to feed the cats, and it shows: there is one on every lawn, one per staircase, one per wall."
+    ],
+    "adresse": "macka-park"
+  },
+  "de": {
+    "titre": "Maçka-Park",
+    "lieu": "Maçka",
+    "moment": null,
+    "texte": [
+      "Ein Nachmittag im Maçka-Park. Die Leute aus der Gegend füttern hier die Katzen, und das sieht man: eine auf jedem Rasen, eine pro Treppe, eine pro Mauer."
+    ],
+    "adresse": "macka-park"
+  },
+  "it": {
+    "titre": "Parco di Maçka",
+    "lieu": "Maçka",
+    "moment": null,
+    "texte": [
+      "Un pomeriggio al parco di Maçka. Gli abitanti vengono a dare da mangiare ai gatti, e si vede: ce n’è uno su ogni prato, uno per scalinata, uno per muretto."
+    ],
+    "adresse": "parco-di-macka"
+  }
+}

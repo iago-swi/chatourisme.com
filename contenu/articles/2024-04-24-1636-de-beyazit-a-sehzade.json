@@ -1,0 +1,105 @@
+{
+  "date": "2024-04-24",
+  "heure": "16:36",
+  "tri": "16:36",
+  "fuseau": "+03:00",
+  "pays": "tr",
+  "ville": "Istanbul",
+  "lat": 41.0102,
+  "lon": 28.9661,
+  "photos": [
+    {
+      "image": "un-mois-a-istanbul/muret",
+      "fr": {
+        "alt": "Un jeune chat tigré assis au bord d’un mur de pierre, la tête penchée",
+        "legende": "16&nbsp;h&nbsp;36. Près du bazar des livres."
+      },
+      "en": {
+        "alt": "A young tabby sitting on the edge of a stone wall, head tilted",
+        "legende": "4:36&nbsp;pm. Near the book bazaar."
+      },
+      "de": {
+        "alt": "Eine junge getigerte Katze sitzt am Rand einer Steinmauer, den Kopf geneigt",
+        "legende": "16.36&nbsp;Uhr. Beim Bücherbasar."
+      },
+      "it": {
+        "alt": "Un giovane gatto tigrato seduto sul bordo di un muro di pietra, con la testa inclinata",
+        "legende": "16:36. Vicino al bazar dei libri."
+      }
+    },
+    {
+      "image": "un-mois-a-istanbul/escalier-blanc",
+      "fr": {
+        "alt": "Un chat blanc aux oreilles rousses assis seul sur les marches d’un grand escalier de pierre",
+        "legende": "18&nbsp;h&nbsp;52. Escalier complet."
+      },
+      "en": {
+        "alt": "A white cat with ginger ears sitting alone on the steps of a large stone staircase",
+        "legende": "6:52&nbsp;pm. Staircase fully booked."
+      },
+      "de": {
+        "alt": "Eine helle Katze mit roten Ohren sitzt allein auf den Stufen einer breiten Steintreppe",
+        "legende": "18.52&nbsp;Uhr. Treppe ausgebucht."
+      },
+      "it": {
+        "alt": "Un gatto bianco con le orecchie rosse seduto da solo sui gradini di una grande scalinata di pietra",
+        "legende": "18:52. Scalinata al completo."
+      }
+    },
+    {
+      "image": "un-mois-a-istanbul/steles",
+      "fr": {
+        "alt": "Un chat tigré assis sur une tombe, parmi les stèles ottomanes et les herbes",
+        "legende": "19&nbsp;h&nbsp;05. Cimetière de Şehzade."
+      },
+      "en": {
+        "alt": "A tabby cat sitting on a tomb among Ottoman gravestones and weeds",
+        "legende": "7:05&nbsp;pm. Şehzade cemetery."
+      },
+      "de": {
+        "alt": "Eine getigerte Katze sitzt auf einem Grab zwischen osmanischen Grabsteinen und Gräsern",
+        "legende": "19.05&nbsp;Uhr. Friedhof von Şehzade."
+      },
+      "it": {
+        "alt": "Un gatto tigrato seduto su una tomba, tra le stele ottomane e l’erba",
+        "legende": "19:05. Cimitero di Şehzade."
+      }
+    }
+  ],
+  "fr": {
+    "titre": "De Beyazıt à Şehzade",
+    "lieu": "Beyazıt",
+    "moment": null,
+    "texte": [
+      "Près du bazar des livres, un jeune tigré pose sur un muret. Plus loin, un chat blanc a réservé tout un escalier. Au cimetière de la mosquée Şehzade, un troisième s’est assis parmi les stèles. J’y reviendrai en décembre 2025."
+    ],
+    "adresse": "de-beyazit-a-sehzade"
+  },
+  "en": {
+    "titre": "From Beyazıt to Şehzade",
+    "lieu": "Beyazıt",
+    "moment": null,
+    "texte": [
+      "Near the book bazaar a young tabby poses on a low wall. Further on, a white cat has reserved an entire staircase. In the cemetery of Şehzade Mosque a third has sat down among the gravestones. I would be back there in December 2025."
+    ],
+    "adresse": "from-beyazit-to-sehzade"
+  },
+  "de": {
+    "titre": "Von Beyazıt nach Şehzade",
+    "lieu": "Beyazıt",
+    "moment": null,
+    "texte": [
+      "Beim Bücherbasar posiert eine junge Getigerte auf einer Mauer. Weiter vorn hat eine helle Katze eine ganze Treppe reserviert. Auf dem Friedhof der Şehzade-Moschee hat sich eine dritte zwischen die Grabsteine gesetzt. Im Dezember 2025 komme ich wieder hierher."
+    ],
+    "adresse": "von-beyazit-nach-sehzade"
+  },
+  "it": {
+    "titre": "Da Beyazıt a Şehzade",
+    "lieu": "Beyazıt",
+    "moment": null,
+    "texte": [
+      "Vicino al bazar dei libri un giovane tigrato posa su un muretto. Più avanti un gatto bianco ha prenotato un’intera scalinata. Nel cimitero della moschea Şehzade un terzo si è seduto tra le stele. Ci tornerò nel dicembre 2025."
+    ],
+    "adresse": "da-beyazit-a-sehzade"
+  }
+}

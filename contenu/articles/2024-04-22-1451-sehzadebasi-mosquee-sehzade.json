@@ -1,0 +1,86 @@
+{
+  "date": "2024-04-22",
+  "heure": "14:51",
+  "tri": "14:51",
+  "fuseau": "+03:00",
+  "pays": "tr",
+  "ville": "Istanbul",
+  "lat": 41.0136,
+  "lon": 28.9574,
+  "photos": [
+    {
+      "image": "un-mois-a-istanbul/cour",
+      "fr": {
+        "alt": "Un chat tigré endormi en boule sur les dalles de la cour, sous les arcades de la mosquée",
+        "legende": "14&nbsp;h&nbsp;51. Au centre de la cour."
+      },
+      "en": {
+        "alt": "A tabby cat asleep in a ball on the courtyard flagstones, beneath the mosque’s arcades",
+        "legende": "2:51&nbsp;pm. In the middle of the courtyard."
+      },
+      "de": {
+        "alt": "Eine getigerte Katze schläft eingerollt auf den Steinplatten des Hofs, unter den Arkaden der Moschee",
+        "legende": "14.51&nbsp;Uhr. Mitten im Hof."
+      },
+      "it": {
+        "alt": "Un gatto tigrato addormentato a palla sul selciato del cortile, sotto i portici della moschea",
+        "legende": "14:51. Al centro del cortile."
+      }
+    },
+    {
+      "image": "un-mois-a-istanbul/chasse",
+      "fr": {
+        "alt": "Un chat tigré assis dans l’herbe, une patte levée, concentré sur le sol",
+        "legende": "15&nbsp;h&nbsp;08. La chasse à l’invisible."
+      },
+      "en": {
+        "alt": "A tabby cat sitting in the grass, one paw raised, focused on the ground",
+        "legende": "3:08&nbsp;pm. Hunting the invisible."
+      },
+      "de": {
+        "alt": "Eine getigerte Katze sitzt im Gras, eine Pfote erhoben, den Blick auf den Boden gerichtet",
+        "legende": "15.08&nbsp;Uhr. Jagd auf das Unsichtbare."
+      },
+      "it": {
+        "alt": "Un gatto tigrato seduto nell’erba, con una zampa alzata, concentrato sul terreno",
+        "legende": "15:08. A caccia dell’invisibile."
+      }
+    }
+  ],
+  "fr": {
+    "titre": "Mosquée Şehzade",
+    "lieu": "Şehzadebaşı",
+    "moment": null,
+    "texte": [
+      "Dans la cour de la mosquée Şehzade, un chat dort en rond au milieu des dalles. Sur la pelouse d’à côté, un autre chasse quelque chose que je ne vois pas."
+    ],
+    "adresse": "sehzadebasi-mosquee-sehzade"
+  },
+  "en": {
+    "titre": "Şehzade Mosque",
+    "lieu": "Şehzadebaşı",
+    "moment": null,
+    "texte": [
+      "In the courtyard of Şehzade Mosque a cat sleeps curled up in the middle of the flagstones. On the lawn next door another is hunting something I can’t see."
+    ],
+    "adresse": "sehzadebasi-sehzade-mosque"
+  },
+  "de": {
+    "titre": "Şehzade-Moschee",
+    "lieu": "Şehzadebaşı",
+    "moment": null,
+    "texte": [
+      "Im Hof der Şehzade-Moschee schläft eine Katze eingerollt mitten auf den Steinplatten. Auf dem Rasen nebenan jagt eine andere etwas, das ich nicht sehe."
+    ],
+    "adresse": "sehzadebasi-sehzade-moschee"
+  },
+  "it": {
+    "titre": "Moschea Şehzade",
+    "lieu": "Şehzadebaşı",
+    "moment": null,
+    "texte": [
+      "Nel cortile della moschea Şehzade un gatto dorme acciambellato in mezzo al selciato. Sul prato accanto un altro dà la caccia a qualcosa che non vedo."
+    ],
+    "adresse": "sehzadebasi-moschea-sehzade"
+  }
+}

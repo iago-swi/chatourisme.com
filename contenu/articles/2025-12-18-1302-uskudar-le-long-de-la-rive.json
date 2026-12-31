@@ -1,0 +1,67 @@
+{
+  "date": "2025-12-18",
+  "heure": "13:02",
+  "tri": "13:02",
+  "fuseau": "+03:00",
+  "pays": "tr",
+  "ville": "Istanbul",
+  "lat": 41.033,
+  "lon": 29.0215,
+  "photos": [
+    {
+      "image": "istanbul-18-decembre/rive-maison",
+      "fr": {
+        "alt": "Un chat gris, de dos, assis à côté d’une petite maison en bois turquoise",
+        "legende": "Logement fourni, locataire dehors."
+      },
+      "en": {
+        "alt": "A grey cat, seen from behind, sitting beside a small turquoise wooden house",
+        "legende": "Housing provided, tenant outside."
+      },
+      "de": {
+        "alt": "Eine graue Katze sitzt, von hinten gesehen, neben einem türkisfarbenen Holzhäuschen",
+        "legende": "Wohnung vorhanden, Mieterin im Freien."
+      },
+      "it": {
+        "alt": "Un gatto grigio, di spalle, seduto accanto a una casetta di legno turchese",
+        "legende": "Alloggio fornito, inquilino fuori."
+      }
+    }
+  ],
+  "fr": {
+    "titre": "Le long de la rive",
+    "lieu": "Üsküdar",
+    "moment": null,
+    "texte": [
+      "On trouve partout en ville des cabanes pour les chats. Celle-ci a un toit, une porte ronde et une plaque à l’entrée. Son occupant préfère le trottoir, côté soleil."
+    ],
+    "adresse": "uskudar-le-long-de-la-rive"
+  },
+  "en": {
+    "titre": "Along the shore",
+    "lieu": "Üsküdar",
+    "moment": null,
+    "texte": [
+      "There are little houses for cats all over the city. This one has a roof, a round door and a nameplate. Its occupant prefers the pavement, on the sunny side."
+    ],
+    "adresse": "uskudar-along-the-shore"
+  },
+  "de": {
+    "titre": "Am Ufer entlang",
+    "lieu": "Üsküdar",
+    "moment": null,
+    "texte": [
+      "Überall in der Stadt stehen kleine Häuser für Katzen. Dieses hier hat ein Dach, eine runde Tür und ein Namensschild. Die Bewohnerin bevorzugt den Gehweg, auf der Sonnenseite."
+    ],
+    "adresse": "uskudar-am-ufer-entlang"
+  },
+  "it": {
+    "titre": "Lungo la riva",
+    "lieu": "Üsküdar",
+    "moment": null,
+    "texte": [
+      "In città si trovano ovunque casette per i gatti. Questa ha un tetto, una porta rotonda e una targa all’ingresso. Il suo inquilino preferisce il marciapiede, lato sole."
+    ],
+    "adresse": "uskudar-lungo-la-riva"
+  }
+}

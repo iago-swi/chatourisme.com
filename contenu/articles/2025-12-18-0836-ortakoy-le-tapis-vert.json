@@ -1,0 +1,67 @@
+{
+  "date": "2025-12-18",
+  "heure": "08:36",
+  "tri": "08:36",
+  "fuseau": "+03:00",
+  "pays": "tr",
+  "ville": "Istanbul",
+  "lat": 41.048,
+  "lon": 29.0256,
+  "photos": [
+    {
+      "image": "istanbul-18-decembre/ortakoy-tapis",
+      "fr": {
+        "alt": "Un chat noir et blanc assis sur un tapis vert devant une porte fermée",
+        "legende": "Premier arrivé, premier servi."
+      },
+      "en": {
+        "alt": "A black-and-white cat sitting on a green mat in front of a closed door",
+        "legende": "First come, first seated."
+      },
+      "de": {
+        "alt": "Eine gescheckte Katze sitzt auf einer grünen Matte vor einer geschlossenen Tür",
+        "legende": "Wer zuerst kommt, sitzt zuerst."
+      },
+      "it": {
+        "alt": "Un gatto bianco e nero seduto su un tappeto verde davanti a una porta chiusa",
+        "legende": "Chi prima arriva, meglio alloggia."
+      }
+    }
+  ],
+  "fr": {
+    "titre": "Le tapis vert",
+    "lieu": "Ortaköy",
+    "moment": null,
+    "texte": [
+      "Le rideau est encore baissé, mais le tapis est déjà occupé. Pour moi, ce sera un gözleme et un thé, un peu plus loin."
+    ],
+    "adresse": "ortakoy-le-tapis-vert"
+  },
+  "en": {
+    "titre": "The green mat",
+    "lieu": "Ortaköy",
+    "moment": null,
+    "texte": [
+      "The shutter is still down, but the mat is already taken. For me, it’s gözleme and tea, a little further on."
+    ],
+    "adresse": "ortakoy-the-green-mat"
+  },
+  "de": {
+    "titre": "Die grüne Matte",
+    "lieu": "Ortaköy",
+    "moment": null,
+    "texte": [
+      "Der Rollladen ist noch unten, aber die Matte ist schon besetzt. Für mich gibt es Gözleme und Tee, ein Stück weiter."
+    ],
+    "adresse": "ortakoy-die-grune-matte"
+  },
+  "it": {
+    "titre": "Il tappeto verde",
+    "lieu": "Ortaköy",
+    "moment": null,
+    "texte": [
+      "La saracinesca è ancora abbassata, ma il tappeto è già occupato. Per me, un gözleme e un tè, un po’ più in là."
+    ],
+    "adresse": "ortakoy-il-tappeto-verde"
+  }
+}

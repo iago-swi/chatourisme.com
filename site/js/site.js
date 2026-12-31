@@ -43,7 +43,7 @@ if (photos.length) {
     n = (i + photos.length) % photos.length;
     image.src = photos[n].src;
     image.alt = photos[n].alt;
-    legende.textContent = photos[n].closest("figure").querySelector("figcaption").textContent;
+    legende.textContent = photos[n].closest("figure").querySelector("figcaption")?.textContent ?? "";
   };
   vue.append(image, legende, bouton("avant", "‹", t[1], () => montrer(n - 1)), bouton("apres", "›", t[2], () => montrer(n + 1)), bouton("fermer", "×", t[0], () => vue.close()));
   vue.onclick = e => { if (e.target === vue || e.target === image) vue.close(); };
@@ -56,3 +56,19 @@ if (photos.length) {
     b.append(p);
   });
 }
+
+// Article : la petite carte du lieu, sans zoom ni déplacement. Leaflet n'est chargé que sur ces pages.
+for (const mini of window.L ? document.querySelectorAll(".mini-carte") : []) {
+  const ici = [+mini.dataset.lat, +mini.dataset.lon];
+  const carte = L.map(mini, { zoomControl: false, dragging: false, scrollWheelZoom: false, doubleClickZoom: false, touchZoom: false, boxZoom: false, keyboard: false }).setView(ici, 13);
+  L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", { maxZoom: 19, attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>' }).addTo(carte);
+  const patte = '<svg viewBox="-22 -24 44 44" aria-hidden="true"><ellipse cx="0" cy="7" rx="13" ry="11"/><ellipse cx="-15" cy="-6" rx="5" ry="7"/><ellipse cx="-5.5" cy="-14" rx="5" ry="7.5"/><ellipse cx="5.5" cy="-14" rx="5" ry="7.5"/><ellipse cx="15" cy="-6" rx="5" ry="7"/></svg>';
+  L.marker(ici, { interactive: false, keyboard: false, icon: L.divIcon({ className: "repere repere-chats", html: patte, iconSize: [36, 36] }) }).addTo(carte);
+}
+
+// Liste des articles : n'afficher qu'un pays.
+const filtres = document.querySelectorAll(".filtres-pays button");
+filtres.forEach(bouton => bouton.onclick = () => {
+  filtres.forEach(b => { b.classList.toggle("actif", b === bouton); b.setAttribute("aria-pressed", b === bouton); });
+  document.querySelectorAll(".mois").forEach(m => m.hidden = !!bouton.dataset.pays && m.dataset.pays !== bouton.dataset.pays);
+});

@@ -1,0 +1,86 @@
+{
+  "date": "2024-04-11",
+  "heure": "17:22",
+  "tri": "17:22",
+  "fuseau": "+03:00",
+  "pays": "tr",
+  "ville": "Istanbul",
+  "lat": 41.0168,
+  "lon": 29.0184,
+  "photos": [
+    {
+      "image": "un-mois-a-istanbul/grille",
+      "fr": {
+        "alt": "Un chat tigré regarde l’objectif entre les volutes d’une grille peinte en bleu-vert",
+        "legende": "17&nbsp;h&nbsp;22. Contrôle à l’entrée."
+      },
+      "en": {
+        "alt": "A tabby cat looking at the camera between the scrolls of a blue-green railing",
+        "legende": "5:22&nbsp;pm. Checks at the entrance."
+      },
+      "de": {
+        "alt": "Eine getigerte Katze schaut zwischen den Schnörkeln eines blaugrünen Gitters in die Kamera",
+        "legende": "17.22&nbsp;Uhr. Einlasskontrolle."
+      },
+      "it": {
+        "alt": "Un gatto tigrato guarda l’obiettivo tra le volute di una cancellata verde-azzurra",
+        "legende": "17:22. Controllo all’ingresso."
+      }
+    },
+    {
+      "image": "un-mois-a-istanbul/pilier",
+      "fr": {
+        "alt": "Un chat tigré à poils longs couché sur un pilier de pierre, les yeux dans l’objectif",
+        "legende": "17&nbsp;h&nbsp;24. Le portrait officiel."
+      },
+      "en": {
+        "alt": "A long-haired tabby lying on a stone pillar, looking straight at the camera",
+        "legende": "5:24&nbsp;pm. The official portrait."
+      },
+      "de": {
+        "alt": "Eine langhaarige getigerte Katze liegt auf einem Steinpfeiler und schaut direkt in die Kamera",
+        "legende": "17.24&nbsp;Uhr. Das offizielle Porträt."
+      },
+      "it": {
+        "alt": "Un gatto tigrato a pelo lungo sdraiato su un pilastro di pietra, con gli occhi nell’obiettivo",
+        "legende": "17:24. Il ritratto ufficiale."
+      }
+    }
+  ],
+  "fr": {
+    "titre": "Üsküdar",
+    "lieu": "Üsküdar",
+    "moment": null,
+    "texte": [
+      "À Üsküdar, sur la rive asiatique, près du mausolée de Yusuf Fahir Baba, un chat m’observe à travers une grille. Un autre, à poils longs, a choisi un pilier&#8239;: on le voit mieux."
+    ],
+    "adresse": "uskudar"
+  },
+  "en": {
+    "titre": "Üsküdar",
+    "lieu": "Üsküdar",
+    "moment": null,
+    "texte": [
+      "In Üsküdar, on the Asian shore, by the tomb of Yusuf Fahir Baba, a cat watches me through a railing. Another, long-haired, has chosen a pillar: you get a better view of it."
+    ],
+    "adresse": "uskudar"
+  },
+  "de": {
+    "titre": "Üsküdar",
+    "lieu": "Üsküdar",
+    "moment": null,
+    "texte": [
+      "In Üsküdar, am asiatischen Ufer, beim Grabmal von Yusuf Fahir Baba, beobachtet mich eine Katze durch ein Gitter. Eine andere, langhaarig, hat sich einen Pfeiler ausgesucht: Dort sieht man sie besser."
+    ],
+    "adresse": "uskudar"
+  },
+  "it": {
+    "titre": "Üsküdar",
+    "lieu": "Üsküdar",
+    "moment": null,
+    "texte": [
+      "A Üsküdar, sulla riva asiatica, vicino al mausoleo di Yusuf Fahir Baba, un gatto mi osserva attraverso una cancellata. Un altro, a pelo lungo, ha scelto un pilastro: lo si vede meglio."
+    ],
+    "adresse": "uskudar"
+  }
+}

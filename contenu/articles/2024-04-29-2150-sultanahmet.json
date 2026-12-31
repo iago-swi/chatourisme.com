@@ -1,0 +1,67 @@
+{
+  "date": "2024-04-29",
+  "heure": "21:50",
+  "tri": "21:50",
+  "fuseau": "+03:00",
+  "pays": "tr",
+  "ville": "Istanbul",
+  "lat": 41.0054,
+  "lon": 28.9768,
+  "photos": [
+    {
+      "image": "un-mois-a-istanbul/mosquee-bleue",
+      "fr": {
+        "alt": "La Mosquée bleue illuminée en rose, la nuit, reflétée dans un bassin",
+        "legende": "Reflet compris."
+      },
+      "en": {
+        "alt": "The Blue Mosque lit in pink at night, reflected in a pool",
+        "legende": "Reflection included."
+      },
+      "de": {
+        "alt": "Die Blaue Moschee, nachts rosa beleuchtet, spiegelt sich in einem Wasserbecken",
+        "legende": "Samt Spiegelung."
+      },
+      "it": {
+        "alt": "La Moschea Blu illuminata di rosa, di notte, riflessa in una vasca",
+        "legende": "Riflesso compreso."
+      }
+    }
+  ],
+  "fr": {
+    "titre": "Sultanahmet",
+    "lieu": "Sultanahmet",
+    "moment": null,
+    "texte": [
+      "La pluie a cessé. La Mosquée bleue se reflète dans le bassin du parc, sous un ciel rose. Pas un chat sur la photo, ou alors bien caché."
+    ],
+    "adresse": "sultanahmet"
+  },
+  "en": {
+    "titre": "Sultanahmet",
+    "lieu": "Sultanahmet",
+    "moment": null,
+    "texte": [
+      "The rain has stopped. The Blue Mosque is reflected in the park’s pool, under a pink sky. Not a cat in the picture, or a very well hidden one."
+    ],
+    "adresse": "sultanahmet"
+  },
+  "de": {
+    "titre": "Sultanahmet",
+    "lieu": "Sultanahmet",
+    "moment": null,
+    "texte": [
+      "Der Regen hat aufgehört. Die Blaue Moschee spiegelt sich im Becken des Parks, unter einem rosa Himmel. Keine Katze auf dem Bild, oder sie ist sehr gut versteckt."
+    ],
+    "adresse": "sultanahmet"
+  },
+  "it": {
+    "titre": "Sultanahmet",
+    "lieu": "Sultanahmet",
+    "moment": null,
+    "texte": [
+      "Ha smesso di piovere. La Moschea Blu si riflette nella vasca del parco, sotto un cielo rosa. Nessun gatto nella foto, oppure è nascosto molto bene."
+    ],
+    "adresse": "sultanahmet"
+  }
+}

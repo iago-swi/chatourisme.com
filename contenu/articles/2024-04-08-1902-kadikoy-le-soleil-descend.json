@@ -1,0 +1,124 @@
+{
+  "date": "2024-04-08",
+  "heure": "19:02",
+  "tri": "19:02",
+  "fuseau": "+03:00",
+  "pays": "tr",
+  "ville": "Istanbul",
+  "lat": 40.9899,
+  "lon": 29.0174,
+  "photos": [
+    {
+      "image": "kadikoy-couchant/ballons",
+      "fr": {
+        "alt": "Des rangées de ballons colorés tendues devant la mer, au coucher du soleil",
+        "legende": "19&nbsp;h&nbsp;02. Le stand de tir."
+      },
+      "en": {
+        "alt": "Rows of coloured balloons strung up in front of the sea at sunset",
+        "legende": "7:02&nbsp;pm. The shooting stand."
+      },
+      "de": {
+        "alt": "Reihen bunter Ballons vor dem Meer, bei Sonnenuntergang",
+        "legende": "19.02&nbsp;Uhr. Der Ballonstand."
+      },
+      "it": {
+        "alt": "File di palloncini colorati tese davanti al mare, al tramonto",
+        "legende": "19:02. Il tiro a segno."
+      }
+    },
+    {
+      "image": "kadikoy-couchant/pecheur",
+      "fr": {
+        "alt": "Un chat à contre-jour sur un rocher, tourné vers un pêcheur et le soleil couchant",
+        "legende": "19&nbsp;h&nbsp;05. Chacun son poste."
+      },
+      "en": {
+        "alt": "A backlit cat on a rock, turned towards an angler and the setting sun",
+        "legende": "7:05&nbsp;pm. Each at their post."
+      },
+      "de": {
+        "alt": "Eine Katze im Gegenlicht auf einem Felsen, dem Angler und der untergehenden Sonne zugewandt",
+        "legende": "19.05&nbsp;Uhr. Jeder an seinem Platz."
+      },
+      "it": {
+        "alt": "Un gatto in controluce su uno scoglio, rivolto verso un pescatore e il sole che tramonta",
+        "legende": "19:05. Ognuno al suo posto."
+      }
+    },
+    {
+      "image": "kadikoy-couchant/silhouette",
+      "fr": {
+        "alt": "La silhouette d’un chat assis sur un rocher, face à la vieille ville dans la brume",
+        "legende": "19&nbsp;h&nbsp;10. Face à la vieille ville."
+      },
+      "en": {
+        "alt": "The silhouette of a cat sitting on a rock, facing the old city in the haze",
+        "legende": "7:10&nbsp;pm. Facing the old city."
+      },
+      "de": {
+        "alt": "Der Umriss einer Katze, die auf einem Felsen sitzt und zur Altstadt im Dunst schaut",
+        "legende": "19.10&nbsp;Uhr. Blick zur Altstadt."
+      },
+      "it": {
+        "alt": "La sagoma di un gatto seduto su uno scoglio, di fronte alla città vecchia nella foschia",
+        "legende": "19:10. Di fronte alla città vecchia."
+      }
+    },
+    {
+      "image": "kadikoy-couchant/couchant",
+      "fr": {
+        "alt": "Un chat couché sur les rochers au coucher du soleil, la vieille ville d’Istanbul à l’horizon",
+        "legende": ""
+      },
+      "en": {
+        "alt": "A cat lying on the rocks at sunset, with Istanbul’s old city on the horizon",
+        "legende": ""
+      },
+      "de": {
+        "alt": "Eine Katze liegt bei Sonnenuntergang auf den Felsen, am Horizont die Altstadt von Istanbul",
+        "legende": ""
+      },
+      "it": {
+        "alt": "Un gatto sdraiato sugli scogli al tramonto, con la città vecchia di Istanbul all’orizzonte",
+        "legende": ""
+      }
+    }
+  ],
+  "fr": {
+    "titre": "Le soleil descend",
+    "lieu": "Kadıköy",
+    "moment": null,
+    "texte": [
+      "Le soleil se couche sur la mer de Marmara. À droite, la vieille ville se découpe sur l’horizon, avec ses coupoles et ses minarets. Sur la promenade, un stand de tir aux ballons attend les clients. Tout le monde regarde dans la même direction, les chats aussi."
+    ],
+    "adresse": "kadikoy-le-soleil-descend"
+  },
+  "en": {
+    "titre": "The sun goes down",
+    "lieu": "Kadıköy",
+    "moment": null,
+    "texte": [
+      "The sun sets over the Sea of Marmara. To the right, the old city stands out on the horizon with its domes and minarets. On the promenade a balloon-shooting stand waits for customers. Everyone is looking the same way, cats included."
+    ],
+    "adresse": "kadikoy-the-sun-goes-down"
+  },
+  "de": {
+    "titre": "Die Sonne sinkt",
+    "lieu": "Kadıköy",
+    "moment": null,
+    "texte": [
+      "Die Sonne geht über dem Marmarameer unter. Rechts zeichnet sich die Altstadt am Horizont ab, mit ihren Kuppeln und Minaretten. An der Promenade wartet ein Stand mit bunten Ballons auf Schützen. Alle schauen in dieselbe Richtung, auch die Katzen."
+    ],
+    "adresse": "kadikoy-die-sonne-sinkt"
+  },
+  "it": {
+    "titre": "Il sole scende",
+    "lieu": "Kadıköy",
+    "moment": null,
+    "texte": [
+      "Il sole tramonta sul Mar di Marmara. A destra la città vecchia si staglia all’orizzonte, con le sue cupole e i suoi minareti. Sulla passeggiata un tiro a segno con i palloncini aspetta i clienti. Tutti guardano nella stessa direzione, anche i gatti."
+    ],
+    "adresse": "kadikoy-il-sole-scende"
+  }
+}

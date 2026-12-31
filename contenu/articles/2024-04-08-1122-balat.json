@@ -1,0 +1,86 @@
+{
+  "date": "2024-04-08",
+  "heure": "11:22",
+  "tri": "11:22",
+  "fuseau": "+03:00",
+  "pays": "tr",
+  "ville": "Istanbul",
+  "lat": 41.031,
+  "lon": 28.9484,
+  "photos": [
+    {
+      "image": "un-mois-a-istanbul/grille-rouge",
+      "fr": {
+        "alt": "Un chat roux et blanc assis devant une grille rouge, la tête tournée vers l’objectif",
+        "legende": "11&nbsp;h&nbsp;22. Assorti à la porte."
+      },
+      "en": {
+        "alt": "A ginger-and-white cat sitting by a red gate, head turned to the camera",
+        "legende": "11:22&nbsp;am. Matching the door."
+      },
+      "de": {
+        "alt": "Eine rot gefleckte Katze sitzt vor einem roten Gitter und dreht den Kopf zur Kamera",
+        "legende": "11.22&nbsp;Uhr. Passend zur Tür."
+      },
+      "it": {
+        "alt": "Un gatto rosso e bianco seduto davanti a un cancello rosso, con la testa girata verso l’obiettivo",
+        "legende": "11:22. In tinta con la porta."
+      }
+    },
+    {
+      "image": "un-mois-a-istanbul/borne",
+      "fr": {
+        "alt": "Un chat tigré à poils longs assis sur une borne de pierre, en plein soleil",
+        "legende": "12&nbsp;h&nbsp;13. Bain de soleil."
+      },
+      "en": {
+        "alt": "A long-haired tabby sitting on a stone post in full sun",
+        "legende": "12:13&nbsp;pm. Sunbathing."
+      },
+      "de": {
+        "alt": "Eine langhaarige getigerte Katze sitzt in der prallen Sonne auf einem Steinsockel",
+        "legende": "12.13&nbsp;Uhr. Sonnenbad."
+      },
+      "it": {
+        "alt": "Un gatto tigrato a pelo lungo seduto su un cippo di pietra, in pieno sole",
+        "legende": "12:13. Bagno di sole."
+      }
+    }
+  ],
+  "fr": {
+    "titre": "Balat",
+    "lieu": "Balat",
+    "moment": null,
+    "texte": [
+      "À Balat, tout est coloré, les chats compris. Un roux s’est assis devant une grille rouge. Un tigré à poils longs prend le soleil sur une borne blanche."
+    ],
+    "adresse": "balat"
+  },
+  "en": {
+    "titre": "Balat",
+    "lieu": "Balat",
+    "moment": null,
+    "texte": [
+      "In Balat everything is colourful, cats included. A ginger one has sat down in front of a red gate. A long-haired tabby is sunning itself on a white post."
+    ],
+    "adresse": "balat"
+  },
+  "de": {
+    "titre": "Balat",
+    "lieu": "Balat",
+    "moment": null,
+    "texte": [
+      "In Balat ist alles bunt, auch die Katzen. Eine Rote hat sich vor ein rotes Gitter gesetzt. Eine langhaarige Getigerte sonnt sich auf einem hellen Steinsockel."
+    ],
+    "adresse": "balat"
+  },
+  "it": {
+    "titre": "Balat",
+    "lieu": "Balat",
+    "moment": null,
+    "texte": [
+      "A Balat tutto è colorato, gatti compresi. Un rosso si è seduto davanti a un cancello rosso. Un tigrato a pelo lungo prende il sole su un cippo bianco."
+    ],
+    "adresse": "balat"
+  }
+}

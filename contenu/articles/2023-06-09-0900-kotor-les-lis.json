@@ -1,0 +1,67 @@
+{
+  "date": "2023-06-09",
+  "heure": null,
+  "tri": "09:00",
+  "fuseau": "+02:00",
+  "pays": "me",
+  "ville": "Kotor",
+  "lat": 42.4247,
+  "lon": 18.7712,
+  "photos": [
+    {
+      "image": "kotor/lis",
+      "fr": {
+        "alt": "Un jeune chat gris assis devant des lis orange, les yeux fermés",
+        "legende": "Pose longue."
+      },
+      "en": {
+        "alt": "A young grey cat sitting in front of orange lilies, eyes closed",
+        "legende": "Long exposure."
+      },
+      "de": {
+        "alt": "Eine junge graue Katze sitzt mit geschlossenen Augen vor orangefarbenen Lilien",
+        "legende": "Langzeitbelichtung."
+      },
+      "it": {
+        "alt": "Un giovane gatto grigio seduto davanti a gigli arancioni, con gli occhi chiusi",
+        "legende": "Posa lunga."
+      }
+    }
+  ],
+  "fr": {
+    "titre": "Les lis",
+    "lieu": "Kotor",
+    "moment": "le matin",
+    "texte": [
+      "Un jeune chat gris s’est assis devant des lis orange et ferme les yeux. Je n’ai rien arrangé, lui non plus."
+    ],
+    "adresse": "kotor-les-lis"
+  },
+  "en": {
+    "titre": "The lilies",
+    "lieu": "Kotor",
+    "moment": "morning",
+    "texte": [
+      "A young grey cat has sat down in front of orange lilies and closed its eyes. I arranged nothing, and neither did it."
+    ],
+    "adresse": "kotor-the-lilies"
+  },
+  "de": {
+    "titre": "Die Lilien",
+    "lieu": "Kotor",
+    "moment": "morgens",
+    "texte": [
+      "Eine junge graue Katze hat sich vor orangefarbene Lilien gesetzt und macht die Augen zu. Ich habe nichts arrangiert, sie auch nicht."
+    ],
+    "adresse": "kotor-die-lilien"
+  },
+  "it": {
+    "titre": "I gigli",
+    "lieu": "Kotor",
+    "moment": "di mattina",
+    "texte": [
+      "Un giovane gatto grigio si è seduto davanti a dei gigli arancioni e chiude gli occhi. Io non ho sistemato niente, e nemmeno lui."
+    ],
+    "adresse": "kotor-i-gigli"
+  }
+}

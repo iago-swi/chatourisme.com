@@ -1,0 +1,86 @@
+{
+  "date": "2023-06-18",
+  "heure": null,
+  "tri": "09:00",
+  "fuseau": "+02:00",
+  "pays": "me",
+  "ville": "Kotor",
+  "lat": 42.4247,
+  "lon": 18.7712,
+  "photos": [
+    {
+      "image": "kotor/pot",
+      "fr": {
+        "alt": "Un chat blanc et tigré assis dans un pot de fleurs, au milieu d’une plante verte",
+        "legende": "Plante d’intérieur."
+      },
+      "en": {
+        "alt": "A white and tabby cat sitting in a flowerpot, in the middle of a green plant",
+        "legende": "House plant."
+      },
+      "de": {
+        "alt": "Eine hell gescheckte Tigerkatze sitzt in einem Blumentopf, mitten in einer grünen Pflanze",
+        "legende": "Zimmerpflanze."
+      },
+      "it": {
+        "alt": "Un gatto bianco e tigrato seduto in un vaso, in mezzo a una pianta verde",
+        "legende": "Pianta da appartamento."
+      }
+    },
+    {
+      "image": "kotor/table",
+      "fr": {
+        "alt": "Un chat noir et blanc assis sur une table de terrasse, la cathédrale derrière lui",
+        "legende": "Table avec vue."
+      },
+      "en": {
+        "alt": "A black and white cat sitting on a terrace table, the cathedral behind it",
+        "legende": "Table with a view."
+      },
+      "de": {
+        "alt": "Eine schwarz gescheckte Katze sitzt auf einem Terrassentisch, dahinter die Kathedrale",
+        "legende": "Tisch mit Aussicht."
+      },
+      "it": {
+        "alt": "Un gatto bianco e nero seduto su un tavolo all’aperto, con la cattedrale alle spalle",
+        "legende": "Tavolo con vista."
+      }
+    }
+  ],
+  "fr": {
+    "titre": "Places réservées",
+    "lieu": "Kotor",
+    "moment": "le matin",
+    "texte": [
+      "Deux façons d’occuper un lieu. L’un s’est installé dans un pot de fleurs, au milieu de la plante. L’autre préfère la terrasse, avec vue sur la cathédrale."
+    ],
+    "adresse": "kotor-places-reservees"
+  },
+  "en": {
+    "titre": "Reserved seats",
+    "lieu": "Kotor",
+    "moment": "morning",
+    "texte": [
+      "Two ways of occupying a place. One has settled in a flowerpot, right in the middle of the plant. The other prefers the terrace, with a view of the cathedral."
+    ],
+    "adresse": "kotor-reserved-seats"
+  },
+  "de": {
+    "titre": "Reservierte Plätze",
+    "lieu": "Kotor",
+    "moment": "morgens",
+    "texte": [
+      "Zwei Arten, einen Ort zu besetzen. Die eine hat sich in einem Blumentopf eingerichtet, mitten in der Pflanze. Die andere bevorzugt die Terrasse, mit Blick auf die Kathedrale."
+    ],
+    "adresse": "kotor-reservierte-platze"
+  },
+  "it": {
+    "titre": "Posti riservati",
+    "lieu": "Kotor",
+    "moment": "di mattina",
+    "texte": [
+      "Due modi di occupare un luogo. Uno si è sistemato in un vaso, in mezzo alla pianta. L’altro preferisce la terrazza, con vista sulla cattedrale."
+    ],
+    "adresse": "kotor-posti-riservati"
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "date": "2024-04-27",
+  "heure": "15:39",
+  "tri": "15:39",
+  "fuseau": "+03:00",
+  "pays": "tr",
+  "ville": "Istanbul",
+  "lat": 41.0222,
+  "lon": 29.0143,
+  "photos": [
+    {
+      "image": "un-mois-a-istanbul/fenetre",
+      "fr": {
+        "alt": "Un chat noir et blanc à poils longs couché sur un rebord, contre une fenêtre à barreaux",
+        "legende": "15&nbsp;h&nbsp;39. Le gardien."
+      },
+      "en": {
+        "alt": "A long-haired black-and-white cat lying on a ledge against a barred window",
+        "legende": "3:39&nbsp;pm. The guard."
+      },
+      "de": {
+        "alt": "Eine langhaarige gescheckte Katze liegt auf einem Sims vor einem vergitterten Fenster",
+        "legende": "15.39&nbsp;Uhr. Die Wächterin."
+      },
+      "it": {
+        "alt": "Un gatto bianco e nero a pelo lungo sdraiato su un davanzale, contro una finestra con le sbarre",
+        "legende": "15:39. Il guardiano."
+      }
+    },
+    {
+      "image": "un-mois-a-istanbul/minaret",
+      "fr": {
+        "alt": "Un chat tigré assis sur un rebord au soleil, un minaret et une mosquée derrière lui",
+        "legende": "16&nbsp;h&nbsp;22. Le minaret est derrière."
+      },
+      "en": {
+        "alt": "A tabby cat sitting on a sunny ledge, a minaret and a mosque behind it",
+        "legende": "4:22&nbsp;pm. The minaret is behind."
+      },
+      "de": {
+        "alt": "Eine getigerte Katze sitzt auf einem sonnigen Sims, dahinter ein Minarett und eine Moschee",
+        "legende": "16.22&nbsp;Uhr. Das Minarett ist hinter ihr."
+      },
+      "it": {
+        "alt": "Un gatto tigrato seduto su un davanzale al sole, con un minareto e una moschea alle spalle",
+        "legende": "16:22. Il minareto è dietro."
+      }
+    },
+    {
+      "image": "un-mois-a-istanbul/babines",
+      "fr": {
+        "alt": "Un chat tigré et blanc à poils longs assis sur une marche, la langue sur les babines",
+        "legende": "17&nbsp;h&nbsp;01. Après le repas, sans doute."
+      },
+      "en": {
+        "alt": "A long-haired tabby-and-white cat sitting on a step, tongue on its lips",
+        "legende": "5:01&nbsp;pm. After a meal, presumably."
+      },
+      "de": {
+        "alt": "Eine langhaarige, hell getigerte Katze sitzt auf einer Stufe und leckt sich das Maul",
+        "legende": "17.01&nbsp;Uhr. Wohl nach dem Essen."
+      },
+      "it": {
+        "alt": "Un gatto tigrato e bianco a pelo lungo seduto su un gradino, con la lingua sui baffi",
+        "legende": "17:01. Dopo pranzo, probabilmente."
+      }
+    }
+  ],
+  "fr": {
+    "titre": "Retour à Üsküdar",
+    "lieu": "Üsküdar",
+    "moment": null,
+    "texte": [
+      "Un chat noir et blanc garde une fenêtre grillagée. Près de la mosquée Aziz Mahmud Hüdayi, un tigré tourne le dos au minaret. Plus haut dans le quartier, un troisième se lèche les babines."
+    ],
+    "adresse": "retour-a-uskudar"
+  },
+  "en": {
+    "titre": "Back in Üsküdar",
+    "lieu": "Üsküdar",
+    "moment": null,
+    "texte": [
+      "A black-and-white cat guards a barred window. Near the Aziz Mahmud Hüdayi Mosque a tabby turns its back on the minaret. Higher up in the neighbourhood a third is licking its chops."
+    ],
+    "adresse": "back-in-uskudar"
+  },
+  "de": {
+    "titre": "Wieder in Üsküdar",
+    "lieu": "Üsküdar",
+    "moment": null,
+    "texte": [
+      "Eine gescheckte Katze bewacht ein vergittertes Fenster. Bei der Aziz-Mahmud-Hüdayi-Moschee kehrt eine Getigerte dem Minarett den Rücken zu. Weiter oben im Viertel leckt sich eine dritte das Maul."
+    ],
+    "adresse": "wieder-in-uskudar"
+  },
+  "it": {
+    "titre": "Ritorno a Üsküdar",
+    "lieu": "Üsküdar",
+    "moment": null,
+    "texte": [
+      "Un gatto bianco e nero fa la guardia a una finestra con l’inferriata. Vicino alla moschea Aziz Mahmud Hüdayi un tigrato volta le spalle al minareto. Più su nel quartiere un terzo si lecca i baffi."
+    ],
+    "adresse": "ritorno-a-uskudar"
+  }
+}

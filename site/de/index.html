@@ -24,7 +24,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700&family=Yeseva+One&display=swap">
-  <link rel="stylesheet" href="../css/style.css?v=1.8.2">
+  <link rel="stylesheet" href="../css/style.css?v=2.0.0">
 </head>
 <body>
 
@@ -37,12 +37,12 @@
     <video class="film" data-src="../images/affiche/jour" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
     <div class="traversee"><div class="bateau"><img src="../images/affiche/bateau-jour.webp" width="991" height="388" alt=""></div></div>
   </div>
-  <div class="entete"><a class="marque" href="./">Tourismiau</a><nav class="menu" aria-label="Hauptmenü"><a href="./reisenotizen.html">Reisenotizen</a><a href="./karte.html">Karte</a><a href="./ueber-mich.html">Über mich</a></nav><nav class="langues" aria-label="Sprachen" data-ici="DE" tabindex="0"><span class="patte"><a href="../fr/" lang="fr" hreflang="fr"><span class="nom">Français</span><span class="sigle" aria-hidden="true">FR</span></a> <a href="../en/" lang="en" hreflang="en"><span class="nom">English</span><span class="sigle" aria-hidden="true">EN</span></a> <span class="ici" lang="de" aria-current="true"><span class="nom">Deutsch</span><span class="sigle" aria-hidden="true">DE</span></span> <a href="../it/" lang="it" hreflang="it"><span class="nom">Italiano</span><span class="sigle" aria-hidden="true">IT</span></a> <span class="coussin" aria-hidden="true"></span></span></nav></div>
+  <div class="entete"><a class="marque" href="./">Tourismiau</a><nav class="menu" aria-label="Hauptmenü"><a href="./artikel.html">Artikel</a><a href="./karte.html">Karte</a><a href="./ueber-mich.html">Über mich</a></nav><nav class="langues" aria-label="Sprachen" data-ici="DE" tabindex="0"><span class="patte"><a href="../fr/" lang="fr" hreflang="fr"><span class="nom">Français</span><span class="sigle" aria-hidden="true">FR</span></a> <a href="../en/" lang="en" hreflang="en"><span class="nom">English</span><span class="sigle" aria-hidden="true">EN</span></a> <span class="ici" lang="de" aria-current="true"><span class="nom">Deutsch</span><span class="sigle" aria-hidden="true">DE</span></span> <a href="../it/" lang="it" hreflang="it"><span class="nom">Italiano</span><span class="sigle" aria-hidden="true">IT</span></a> <span class="coussin" aria-hidden="true"></span></span></nav></div>
   <div class="hero-texte">
     <h1>Tourismiau</h1>
     <p class="hero-accroche">Weit reisen, nur um Katzen zu sehen. Sie streicheln, wenn sie einverstanden sind. Sie fotografieren, auch wenn es ihnen egal ist.</p>
   </div>
-  <p class="actions"><a class="bouton clair" href="#carnets">Reisenotizen lesen</a><a class="lien" href="karte.html">Karte öffnen</a></p>
+  <p class="actions"><a class="bouton clair" href="#carnets">Artikel lesen</a><a class="lien" href="karte.html">Karte öffnen</a></p>
   <button type="button" class="pause" hidden data-pause="Animation anhalten" data-lire="Animation abspielen" aria-label="Animation anhalten"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M2 1h3.4v12H2zM8.6 1H12v12H8.6z"/></svg></button>
 </header>
 
@@ -141,51 +141,17 @@
 
   <section class="carnets" id="carnets">
     <div class="cadre">
-      <h2>Reisenotizen</h2>
-      <div class="recits">
-        <a class="recit" href="blog/ein-monat-in-istanbul.html">
-          <div class="recit-texte">
-            <p class="recit-date"><img class="drapeau" src="../images/drapeaux/tr.svg" width="21" height="14" alt="Türkei">April 2024</p>
-            <h3>Ein Monat in Istanbul, drei Viertel</h3>
-            <p>April 2024, von Sultanahmet nach Kadıköy, dann nach Galata. Ein ganzer Monat und sehr viele Katzen.</p>
-          </div>
-          <div class="planche">
-            <img src="../images/un-mois-a-istanbul/suleymaniye-v.webp" width="638" height="480" style="--r:1.329" alt="Die Süleymaniye-Moschee über dem Goldenen Horn bei klarem Wetter" loading="lazy">
-            <img src="../images/un-mois-a-istanbul/grille-rouge-v.webp" width="361" height="480" style="--r:0.752" alt="Eine rot gefleckte Katze sitzt vor einem roten Gitter und dreht den Kopf zur Kamera" loading="lazy">
-            <img class="en-plus" src="../images/un-mois-a-istanbul/pilier-v.webp" width="321" height="480" style="--r:0.669" alt="Eine langhaarige getigerte Katze liegt auf einem Steinpfeiler und schaut direkt in die Kamera" loading="lazy">
-            <img class="en-plus" src="../images/un-mois-a-istanbul/roux-v.webp" width="321" height="480" style="--r:0.669" alt="Eine rote Katze sitzt im Gras, das mit lila Blütenblättern übersät ist" loading="lazy">
-            <img src="../images/un-mois-a-istanbul/minaret-v.webp" width="361" height="480" style="--r:0.752" alt="Eine getigerte Katze sitzt auf einem sonnigen Sims, dahinter ein Minarett und eine Moschee" loading="lazy">
-          </div>
-        </a>
-        <a class="recit" href="griechenland/syros.html">
-          <div class="recit-texte">
-            <p class="recit-date"><img class="drapeau" src="../images/drapeaux/gr.svg" width="21" height="14" alt="Griechenland">Erfundener Beitrag</p>
-            <h3>Syros, bis ich hinfahre</h3>
-            <p>Griechenland, Kykladen. Eine Insel, rund 3000 Katzen und eine Reise, die ich noch nicht gemacht habe.</p>
-          </div>
-          <div class="planche">
-            <img src="../images/syros/marches-v.webp" width="360" height="480" style="--r:0.750" alt="Eine rot gescheckte Katze sitzt auf Marmorstufen vor klassizistischen Häusern in Pastelltönen (von einer KI erzeugtes Bild)" loading="lazy">
-            <img src="../images/syros/ruelle-v.webp" width="360" height="480" style="--r:0.750" alt="Eine grau getigerte Katze liegt auf den Stufen einer hell gekalkten Gasse, neben einer blauen Tür (von einer KI erzeugtes Bild)" loading="lazy">
-            <img class="en-plus" src="../images/syros/port-v.webp" width="720" height="480" style="--r:1.500" alt="Eine schwarz gescheckte Katze sitzt auf der Hafenmauer neben gelben Netzen, dahinter drei Fischerboote (von einer KI erzeugtes Bild)" loading="lazy">
-            <img src="../images/syros/couchant-v.webp" width="360" height="480" style="--r:0.750" alt="Eine dreifarbige Katze sitzt bei Sonnenuntergang auf einer Steinbrüstung, vor dem Meer und einer Kirche mit blauer Kuppel (von einer KI erzeugtes Bild)" loading="lazy">
-          </div>
-        </a>
-        <a class="recit" href="montenegro/kotor.html">
-          <div class="recit-texte">
-            <p class="recit-date"><img class="drapeau" src="../images/drapeaux/me.svg" width="21" height="14" alt="Montenegro">Juni 2023</p>
-            <h3>In Kotor hat sogar das Ladenschild Schnurrhaare</h3>
-            <p>Montenegro. Drei Wochen gegenüber einer Altstadt, die für ihre Katzen bekannt ist.</p>
-          </div>
-          <div class="planche">
-            <img src="../images/kotor/chaton-debout-v.webp" width="295" height="480" style="--r:0.615" alt="Ein Schildpattkätzchen steht aufgerichtet an einer Mauer und schaut in die Kamera" loading="lazy">
-            <img src="../images/kotor/baie-v.webp" width="720" height="480" style="--r:1.500" alt="Die Bucht von Kotor vom Berg aus, mitten im Wasser ein helles Kreuzfahrtschiff" loading="lazy">
-            <img src="../images/kotor/lis-v.webp" width="320" height="480" style="--r:0.667" alt="Eine junge graue Katze sitzt mit geschlossenen Augen vor orangefarbenen Lilien" loading="lazy">
-            <img class="en-plus" src="../images/kotor/remparts-v.webp" width="320" height="480" style="--r:0.667" alt="Die beleuchteten Mauern am Hang, nachts, über nassem Kopfsteinpflaster" loading="lazy">
-            <img class="en-plus" src="../images/kotor/enseigne-v.webp" width="362" height="480" style="--r:0.754" alt="Ein Holzschild in Katzenform für den Laden Cats of Kotor" loading="lazy">
-          </div>
-        </a>
+      <!-- articles:debut -->
+      <h2>Neueste Artikel</h2>
+      <div class="mosaique">
+        <a class="vignette" href="tuerkei/die-fassaden-von-balat.html" style="--r:0.668"><img src="../images/balat-fener/facades-800.webp" width="800" height="1198" alt="Ein violettes und ein gelbes Haus nebeneinander in Balat" loading="lazy"><span class="v-quand">23. Dez. · 13.15&nbsp;Uhr</span><span class="v-titre">Die Fassaden von Balat</span></a>
+        <a class="vignette" href="tuerkei/balat-ein-laden-voller-krimskrams.html" style="--r:0.703"><img src="../images/balat-fener/brocante-loin-800.webp" width="800" height="1138" alt="Eine schwarze Katze, fast versteckt zwischen Halsketten und Krimskrams in einem Laden" loading="lazy"><span class="v-quand">23. Dez. · 13.05&nbsp;Uhr</span><span class="v-titre">Ein Laden voller Krimskrams</span></a>
+        <a class="vignette" href="tuerkei/edirnekapi-die-chora-kirche.html" style="--r:0.733"><img src="../images/balat-fener/chora-noir-800.webp" width="800" height="1091" alt="Eine gescheckte Katze liegt auf einem Holzmöbel im Kirchenschiff der Chora-Kirche" loading="lazy"><span class="v-quand">23. Dez. · 12.38&nbsp;Uhr</span><span class="v-titre">Die Chora-Kirche</span></a>
+        <a class="vignette" href="tuerkei/die-dacher-von-fener.html" style="--r:2.373"><img src="../images/balat-fener/corne-d-or-800.webp" width="800" height="337" alt="Blick über die Dächer von Fener und das Goldene Horn unter bewölktem Himmel" loading="lazy"><span class="v-quand">23. Dez. · 11.04&nbsp;Uhr</span><span class="v-titre">Die Dächer von Fener</span></a>
+        <a class="vignette" href="tuerkei/fahranleger-fener.html" style="--r:0.753"><img src="../images/balat-fener/fener-roux-800.webp" width="800" height="1063" alt="Eine rote Katze schläft auf dem Sims, die Beine baumeln herunter" loading="lazy"><span class="v-quand">19. Dez. · 14.48&nbsp;Uhr</span><span class="v-titre">Fähranleger Fener</span></a>
       </div>
-      <p class="tous"><a class="bouton" href="reisenotizen.html">Alle Reisenotizen</a></p>
+      <p class="tous"><a class="bouton" href="artikel.html">Alle Artikel</a></p>
+      <!-- articles:fin -->
     </div>
   </section>
 
@@ -201,10 +167,10 @@
     <h2>Bis bald</h2>
     <p>Weitere Beiträge kommen. Mach es bis dahin wie die Katze.</p>
   </div>
-  <p class="fin-bas"><a href="reisenotizen.html">Reisenotizen</a> <a href="karte.html">Karte</a> <a href="ueber-mich.html">Über mich</a> <span>chatourisme.com v1.8.2, 2026</span></p>
+  <p class="fin-bas"><a href="artikel.html">Artikel</a> <a href="karte.html">Karte</a> <a href="ueber-mich.html">Über mich</a> <span>chatourisme.com v2.0.0, 2026</span></p>
   <button type="button" class="pause" hidden data-pause="Animation anhalten" data-lire="Animation abspielen" aria-label="Animation anhalten"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M2 1h3.4v12H2zM8.6 1H12v12H8.6z"/></svg></button>
 </footer>
 
-<script src="../js/site.js?v=1.8.2"></script>
+<script src="../js/site.js?v=2.0.0"></script>
 </body>
 </html>

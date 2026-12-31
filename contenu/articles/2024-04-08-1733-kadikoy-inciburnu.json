@@ -1,0 +1,86 @@
+{
+  "date": "2024-04-08",
+  "heure": "17:33",
+  "tri": "17:33",
+  "fuseau": "+03:00",
+  "pays": "tr",
+  "ville": "Istanbul",
+  "lat": 40.9899,
+  "lon": 29.0174,
+  "photos": [
+    {
+      "image": "kadikoy-couchant/sieste",
+      "fr": {
+        "alt": "Un chat blanc et noir endormi de tout son long sur un rocher",
+        "legende": "17&nbsp;h&nbsp;33. La sieste."
+      },
+      "en": {
+        "alt": "A black-and-white cat asleep, stretched out on a rock",
+        "legende": "5:33&nbsp;pm. Nap time."
+      },
+      "de": {
+        "alt": "Eine gescheckte Katze schläft ausgestreckt auf einem Felsen",
+        "legende": "17.33&nbsp;Uhr. Mittagsschlaf."
+      },
+      "it": {
+        "alt": "Un gatto bianco e nero addormentato, disteso su uno scoglio",
+        "legende": "17:33. La siesta."
+      }
+    },
+    {
+      "image": "kadikoy-couchant/ville",
+      "fr": {
+        "alt": "Un chat blanc et tigré couché sur les rochers, les tours de la ville au loin",
+        "legende": "17&nbsp;h&nbsp;47. Vue sur la ville."
+      },
+      "en": {
+        "alt": "A white-and-tabby cat lying on the rocks, with the city’s towers in the distance",
+        "legende": "5:47&nbsp;pm. View of the city."
+      },
+      "de": {
+        "alt": "Eine hell getigerte Katze liegt auf den Felsen, in der Ferne die Hochhäuser der Stadt",
+        "legende": "17.47&nbsp;Uhr. Blick auf die Stadt."
+      },
+      "it": {
+        "alt": "Un gatto bianco e tigrato sdraiato sugli scogli, in lontananza i grattacieli della città",
+        "legende": "17:47. Vista sulla città."
+      }
+    }
+  ],
+  "fr": {
+    "titre": "İnciburnu",
+    "lieu": "Kadıköy",
+    "moment": null,
+    "texte": [
+      "À İnciburnu, le bord de mer est une ligne de gros rochers, face à la mer de Marmara. Les pêcheurs y lancent leurs lignes, et les chats y attendent les pêcheurs. À cette heure-ci, certains font encore la sieste."
+    ],
+    "adresse": "kadikoy-inciburnu"
+  },
+  "en": {
+    "titre": "İnciburnu",
+    "lieu": "Kadıköy",
+    "moment": null,
+    "texte": [
+      "At İnciburnu the shore is a line of big rocks facing the Sea of Marmara. Anglers cast their lines here, and cats wait for the anglers. At this hour some are still napping."
+    ],
+    "adresse": "kadikoy-inciburnu"
+  },
+  "de": {
+    "titre": "İnciburnu",
+    "lieu": "Kadıköy",
+    "moment": null,
+    "texte": [
+      "In İnciburnu besteht das Ufer aus einer Reihe mächtiger Felsbrocken am Marmarameer. Die Angler werfen hier ihre Leinen aus, und die Katzen warten auf die Angler. Um diese Zeit halten einige noch Mittagsschlaf."
+    ],
+    "adresse": "kadikoy-inciburnu"
+  },
+  "it": {
+    "titre": "İnciburnu",
+    "lieu": "Kadıköy",
+    "moment": null,
+    "texte": [
+      "A İnciburnu la riva è una fila di grossi scogli, di fronte al Mar di Marmara. I pescatori lanciano le lenze, e i gatti aspettano i pescatori. A quest’ora alcuni fanno ancora la siesta."
+    ],
+    "adresse": "kadikoy-inciburnu"
+  }
+}
