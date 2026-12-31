@@ -1,4 +1,4 @@
-/* Chatourisme 2.0.0 : l'affiche de voyage */
+/* Chatourisme 2.1.0 : l'affiche de voyage */
 :root {
   --encre: #1D2740;        /* mur du quai, texte */
   --doux: #58627A;         /* texte secondaire */
@@ -43,7 +43,7 @@ img { display: block; max-width: 100%; height: auto; }
 .entete a { color: inherit; text-decoration: none; text-underline-offset: 0.35em; }
 .entete a:hover { text-decoration: underline; text-decoration-thickness: 1px; }
 .marque { font-family: var(--titre); font-weight: 400; font-size: 1.3rem; }
-.menu, .langues { display: flex; gap: 1.5rem; }
+.menu, .reseaux, .langues { display: flex; gap: 1.5rem; }
 .langues { margin-left: auto; }
 /* Dans l'en-tête, les langues forment une patte de chat : quatre doigts, un par langue (celui de la page en roux),
    et le grand coussinet dessous, sans rien d'écrit. Au repos, on ne voit que le sigle de la langue en cours et une petite patte ;
@@ -334,6 +334,8 @@ img { display: block; max-width: 100%; height: auto; }
 .portrait figcaption { margin-top: 0.5rem; font-size: 1rem; color: var(--doux); }
 .apropos h1 { margin-bottom: 1.25rem; font-size: clamp(2.1rem, 4vw, 3.4rem); line-height: 1.07; }
 .apropos-grille p + p { margin-top: 0.9rem; }
+.apropos-grille p:not(.liens) a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 0.25em; }
+.apropos-grille p:not(.liens) a:hover { color: var(--roux); }
 .liens { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.75rem 1.5rem; }
 .apropos-grille .liens { margin-top: 1.75rem; }
 
@@ -368,7 +370,7 @@ img { display: block; max-width: 100%; height: auto; }
   .hero .scene > picture > img { object-position: 50% 100%; }
   .hero .pause { bottom: 5rem; }
   .entete { gap: 0.1rem 1.25rem; }
-  .menu, .langues { gap: 1.1rem; }
+  .menu, .reseaux, .langues { gap: 1.1rem; }
   .fin .scene { --cadrage: 0.79; --depart: -14s; }
   .fin .scene > img { object-position: 79% 100%; }
   .mot .cadre, .ecran-grille, .escale-grille, .recit, .etape, .apropos-grille { grid-template-columns: minmax(0, 1fr); }
@@ -414,6 +416,7 @@ img { display: block; max-width: 100%; height: auto; }
   /* Pages intérieures : le nom du site et les langues sur une ligne, le menu dessous */
   :not(.hero) > .entete .langues { order: 2; }
   :not(.hero) > .entete .menu { order: 3; flex-basis: 100%; }
+  :not(.hero) > .entete .reseaux { order: 4; flex-basis: 100%; }
 }
 /* Petits téléphones : on resserre pour que le menu de l'accueil tienne sur une ligne */
 @media (max-width: 26rem) {

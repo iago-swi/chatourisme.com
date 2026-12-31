@@ -31,6 +31,8 @@ LANGUES = ["fr", "en", "de", "it"]
 VERSION = re.search(r"Chatourisme ([\d.]+)", (SITE / "css" / "style.css").read_text(encoding="utf-8")).group(1)
 # Où chercher les images : celles du site, puis (pour l'aperçu d'un brouillon) celles que l'outil de saisie prépare.
 IMAGES = [SITE / "images"]
+# Les comptes de chatourisme sur les réseaux : les mêmes dans les quatre langues, au pied de chaque page.
+RESEAUX = '<a href="https://www.instagram.com/chatourisme/" rel="me noopener">Instagram</a><a href="https://www.facebook.com/chatourisme" rel="me noopener">Facebook</a>'
 REPERE = "<!-- Page fabriquée par outils/fabriquer.py à partir de contenu/articles : ne pas la modifier à la main. -->"
 PATTE = ('<span class="patte"><span class="ici" lang="{ici}" aria-current="true"><span class="nom">{nom_ici}</span>'
          '<span class="sigle" aria-hidden="true">{sigle_ici}</span></span>{autres} <span class="coussin" aria-hidden="true"></span></span>')
@@ -47,7 +49,7 @@ PAYS = {
 
 T = {
     "fr": dict(marque="Chatourisme", locale="fr_FR", liste="articles.html", carte="carte.html", apropos="a-propos.html",
-               m_articles="Articles", m_carte="Carte", m_apropos="À propos", aria_menu="Menu principal", aria_langues="Langues",
+               m_articles="Articles", m_carte="Carte", m_apropos="À propos", aria_menu="Menu principal", aria_langues="Langues", aria_reseaux="Réseaux sociaux",
                h1="Articles", chapo="Un endroit, une date, quelques photos. Les plus récents d’abord.", tous="Tous",
                desc_liste="Tous les articles de chatourisme : un endroit, une date, quelques photos de chats.",
                meme_jour="Le même jour", aussi="Aussi à {ville}", suivant="Article suivant", precedent="Article précédent",
@@ -57,7 +59,7 @@ T = {
                mois=["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"],
                mois_c=["janv.", "févr.", "mars", "avr.", "mai", "juin", "juil.", "août", "sept.", "oct.", "nov.", "déc."]),
     "en": dict(marque="Tourismeow", locale="en_GB", liste="articles.html", carte="map.html", apropos="about.html",
-               m_articles="Articles", m_carte="Map", m_apropos="About", aria_menu="Main menu", aria_langues="Languages",
+               m_articles="Articles", m_carte="Map", m_apropos="About", aria_menu="Main menu", aria_langues="Languages", aria_reseaux="Social media",
                h1="Articles", chapo="One place, one date, a few photos. Newest first.", tous="All",
                desc_liste="Every Tourismeow article: one place, one date, a few photos of cats.",
                meme_jour="The same day", aussi="Also in {ville}", suivant="Next article", precedent="Previous article",
@@ -67,7 +69,7 @@ T = {
                mois=["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"],
                mois_c=["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]),
     "de": dict(marque="Tourismiau", locale="de_DE", liste="artikel.html", carte="karte.html", apropos="ueber-mich.html",
-               m_articles="Artikel", m_carte="Karte", m_apropos="Über mich", aria_menu="Hauptmenü", aria_langues="Sprachen",
+               m_articles="Artikel", m_carte="Karte", m_apropos="Über mich", aria_menu="Hauptmenü", aria_langues="Sprachen", aria_reseaux="Soziale Netzwerke",
                h1="Artikel", chapo="Ein Ort, ein Datum, ein paar Fotos. Die neuesten zuerst.", tous="Alle",
                desc_liste="Alle Artikel von Tourismiau: ein Ort, ein Datum, ein paar Katzenfotos.",
                meme_jour="Am selben Tag", aussi="Auch in {ville}", suivant="Nächster Artikel", precedent="Vorheriger Artikel",
@@ -77,7 +79,7 @@ T = {
                mois=["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November", "Dezember"],
                mois_c=["Jan.", "Feb.", "März", "Apr.", "Mai", "Juni", "Juli", "Aug.", "Sept.", "Okt.", "Nov.", "Dez."]),
     "it": dict(marque="Turismiao", locale="it_IT", liste="articoli.html", carte="mappa.html", apropos="chi-sono.html",
-               m_articles="Articoli", m_carte="Mappa", m_apropos="Chi sono", aria_menu="Menu principale", aria_langues="Lingue",
+               m_articles="Articoli", m_carte="Mappa", m_apropos="Chi sono", aria_menu="Menu principale", aria_langues="Lingue", aria_reseaux="Social network",
                h1="Articoli", chapo="Un luogo, una data, qualche foto. I più recenti per primi.", tous="Tutti",
                desc_liste="Tutti gli articoli di Turismiao: un luogo, una data, qualche foto di gatti.",
                meme_jour="Lo stesso giorno", aussi="Anche a {ville}", suivant="Articolo successivo", precedent="Articolo precedente",
@@ -189,11 +191,12 @@ def entete(lang, vers_langue, autres_langues, pied=False):
     t = T[lang]
     liens = "".join(f' <a href="{autres_langues[l]}" lang="{l}" hreflang="{l}"><span class="nom">{NOMS_LANGUES[l]}</span>'
                     f'<span class="sigle" aria-hidden="true">{l.upper()}</span></a>' for l in LANGUES if l != lang)
+    reseaux = f'<nav class="reseaux" aria-label="{t["aria_reseaux"]}">{RESEAUX}</nav>' if pied else ""
     patte = PATTE.format(ici=lang, nom_ici=NOMS_LANGUES[lang], sigle_ici=lang.upper(), autres=liens)
     return (f'<div class="entete"><a class="marque" href="{vers_langue}">{t["marque"]}</a>'
             f'<nav class="menu" aria-label="{t["aria_menu"]}"><a href="{vers_langue}{t["liste"]}">{t["m_articles"]}</a>'
             f'<a href="{vers_langue}{t["carte"]}">{t["m_carte"]}</a><a href="{vers_langue}{t["apropos"]}">{t["m_apropos"]}</a></nav>'
-            f'<nav class="langues" aria-label="{t["aria_langues"]}" data-ici="{lang.upper()}"{"" if pied else " tabindex=\"0\""}>{patte}</nav></div>')
+            f'{reseaux}<nav class="langues" aria-label="{t["aria_langues"]}" data-ici="{lang.upper()}"{"" if pied else " tabindex=\"0\""}>{patte}</nav></div>')
 
 
 def tete(lang, titre, description, url, autres_urls, racine, extra=""):
