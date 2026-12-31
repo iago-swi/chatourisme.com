@@ -15,5 +15,8 @@ outils/*.local.toml
 # Brouillons de l'outil de saisie : travail en cours, avec des positions exactes
 contenu/brouillons/
 
+# Paquets à coller pour Facebook et Instagram : refabriqués à la demande par outils/paquet.py
+social-media/paquets/
+
 # Ce que Python fabrique en tournant
 __pycache__/

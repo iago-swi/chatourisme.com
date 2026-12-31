@@ -1,0 +1,16 @@
+# Les mots-dièse des paquets à coller (outils/paquet.py).
+# Un post en porte cinq au plus : ceux de « toujours », puis ceux de la ville, puis ceux du pays.
+# Ce qui dépasse cinq est laissé de côté : mettez donc les plus utiles en premier.
+
+toujours = ["#chatourisme", "#tourismeow"]
+
+# Le nom de la ville, écrit comme dans la fiche de l'article (« ville »).
+[villes]
+Istanbul = ["#catsofistanbul", "#chatsdistanbul", "#istanbul"]
+Kotor = ["#catsofkotor", "#kotor", "#montenegro"]
+
+# Le code du pays, comme dans la fiche de l'article (« pays ») : tr, gr, me.
+[pays]
+tr = ["#turquie"]
+gr = ["#grece", "#catsofgreece"]
+me = ["#montenegro"]
